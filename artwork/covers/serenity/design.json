@@ -11,25 +11,26 @@
   "label_font_sha256": "8134dbcd09e7b123c9a7f229d49cffbcb01352cc72ea5e1076b65d0dca9f73cd",
   "title_size": 152,
   "title_xy": [
-    124,
-    1690
+    128,
+    1688
   ],
   "title_color": "#f3efe2",
   "wordmark": "subwoofer lullabies",
   "wordmark_xy": [
-    130,
-    119
+    128,
+    120
   ],
-  "wordmark_size": 32,
-  "tracking": 5,
+  "wordmark_size": 48,
+  "tracking": 0,
   "caption": "nothing needs to hurry",
   "caption_xy": [
-    131,
-    1890
+    128,
+    1888
   ],
-  "caption_size": 25,
+  "caption_size": 40,
   "accent": "#98d1c8",
   "image_source": "scene.png",
   "font_provenance": "Installed Windows Segoe UI; rasterized text only, no font redistribution.",
-  "font_policy": "https://learn.microsoft.com/en-us/typography/fonts/font-faq"
+  "font_policy": "https://learn.microsoft.com/en-us/typography/fonts/font-faq",
+  "caption_tracking": 0
 }

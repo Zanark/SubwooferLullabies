@@ -1,0 +1,44 @@
+{
+  "title": "Tell Me Everything",
+  "renderer": "tools/circular_covers.py",
+  "renderer_sha256": "bf4207b6049c250100bfeb3314bd969941910045d7fec680f00527ff0843e5e9",
+  "scene_sha256": "ba40e61c1a409233482f41330153df9ca38f5358648d01a6e9fa05f93fd940ea",
+  "text_bounds": [
+    {
+      "text": "Tell Me Everything",
+      "font_size": 144,
+      "placement": "upper_arc",
+      "bounds": [
+        452,
+        49,
+        1576,
+        324
+      ],
+      "baseline_radius": 879.25,
+      "arc_degrees": 72.0718,
+      "edge_clearance_px": 46.0693,
+      "black_rim_clearance_px": 5.0693
+    },
+    {
+      "text": "SUBWOOFER LULLABIES",
+      "font_size": 60,
+      "placement": "lower_arc",
+      "bounds": [
+        712,
+        1911,
+        1335,
+        2001
+      ],
+      "baseline_radius": 977.25,
+      "arc_degrees": 37.7437,
+      "edge_clearance_px": 46.0202,
+      "black_rim_clearance_px": 5.0202
+    }
+  ],
+  "export_sha256": "51eff81ca35bbacfc8fdc2177d5343b6404be8348b54859f5cc62d39340db7c0",
+  "size": [
+    2048,
+    2048
+  ],
+  "mode": "RGBA"
+}

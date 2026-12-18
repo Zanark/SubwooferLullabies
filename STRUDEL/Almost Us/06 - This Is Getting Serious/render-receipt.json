@@ -1,0 +1,18 @@
+{
+  "peak": 0.5902102589607239,
+  "rms": 0.04827608724200225,
+  "frames": 8640000,
+  "sampleRate": 48000,
+  "nonfinite": 0,
+  "events": 1166,
+  "title": "This Is Getting Serious",
+  "seconds": 180,
+  "rendered_at": "2026-10-12T21:13:34.626Z",
+  "file": "06 - This Is Getting Serious.wav",
+  "score_sha256": "6f38a6084ce498f79f3a66c88a3b7cf536a511f7ab888afd5ee0b7f0d45ce70c",
+  "engine_sha256": "f2cdd64fd9295b482f5ae6f89d6b4f35be9d1aa1ec09e2016726d2d86f3ebb2e",
+  "bank_sha256": "a4ebea273902d44c5dee72f9e77a79e5a0337fe77f5747a500d590d906978c5c",
+  "wav_sha256": "ce0bb636810c8f914a84a935dd66cce22a51dab494b9366081bfe61c7a698c2c",
+  "engine": "@strudel/core1.2.6 + superdough1.3.0",
+  "render": "Finite Strudel Haps through SuperDough, chunked48kHz stereo OfflineAudioContext; deterministic Web Audio room sends; no compressor/limiter."
+}

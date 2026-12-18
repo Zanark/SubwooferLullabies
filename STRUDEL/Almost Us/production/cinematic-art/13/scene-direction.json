@@ -1,0 +1,21 @@
+{
+  "concept": "Abundance without an audience: a crooked, asymmetrical living tree on a continuous limestone headland, its emerald canopy edged by a small golden sunrise over mint coastal mist.",
+  "alt": "A lush solitary tree spreads thousands of distinct green leaves above a sunlit limestone cliff. Its exposed roots grip cracked rock among dewy ferns, grasses, moss and tiny pale wildflowers. A small bright sun and soft cloud layers rise behind the right canopy, casting amber leaf rims and shafts through cool mint coastal mist.",
+  "title_position": "bottom",
+  "title_color": "#EFEEDA",
+  "exposure": 0.64,
+  "id": 13,
+  "title": "Alone, But Not Empty",
+  "color": "#aed0b4",
+  "size": 3000,
+  "engine": "BLENDER_EEVEE_NEXT",
+  "samples": 128,
+  "people": false,
+  "blender_version": "4.5.14 LTS",
+  "source_sha256": {
+    "artlib.py": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de",
+    "render_cover.py": "1fd3dcca130af2b286e662df1ffacca2c250105f7ca70bf789664e1f1228f6fe",
+    "scenes_after.py": "67c3824a989776e03d8a230880be336cbcc5c9139f0ed749bd19fead7f1de092"
+  },
+  "origin": "Original procedural3D artwork; no external photography, stock images or human models."
+}

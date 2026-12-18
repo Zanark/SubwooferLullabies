@@ -1,0 +1,490 @@
+{
+  "revision": "cinematic-20261013",
+  "artwork_revision": "cinematic-covers-20261001",
+  "files": [
+    {
+      "id": 1,
+      "format": "wav",
+      "duration": 168,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 167.75
+    },
+    {
+      "id": 1,
+      "format": "mp3",
+      "duration": 168.024,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 167.774
+    },
+    {
+      "id": 2,
+      "format": "wav",
+      "duration": 174,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 173.75
+    },
+    {
+      "id": 2,
+      "format": "mp3",
+      "duration": 174.024,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 173.774
+    },
+    {
+      "id": 3,
+      "format": "wav",
+      "duration": 180,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 179.75
+    },
+    {
+      "id": 3,
+      "format": "mp3",
+      "duration": 180.024,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 179.774
+    },
+    {
+      "id": 4,
+      "format": "wav",
+      "duration": 204,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 203.75
+    },
+    {
+      "id": 4,
+      "format": "mp3",
+      "duration": 204.024,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 203.774
+    },
+    {
+      "id": 5,
+      "format": "wav",
+      "duration": 184,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 183.75
+    },
+    {
+      "id": 5,
+      "format": "mp3",
+      "duration": 184.032,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 183.782
+    },
+    {
+      "id": 6,
+      "format": "wav",
+      "duration": 180,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 179.75
+    },
+    {
+      "id": 6,
+      "format": "mp3",
+      "duration": 180.024,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 179.774
+    },
+    {
+      "id": 7,
+      "format": "wav",
+      "duration": 192,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 191.75
+    },
+    {
+      "id": 7,
+      "format": "mp3",
+      "duration": 192.024,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 191.774
+    },
+    {
+      "id": 8,
+      "format": "wav",
+      "duration": 168,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 167.75
+    },
+    {
+      "id": 8,
+      "format": "mp3",
+      "duration": 168.024,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 167.774
+    },
+    {
+      "id": 9,
+      "format": "wav",
+      "duration": 174,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 173.75
+    },
+    {
+      "id": 9,
+      "format": "mp3",
+      "duration": 174.024,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 173.774
+    },
+    {
+      "id": 10,
+      "format": "wav",
+      "duration": 156,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 155.75
+    },
+    {
+      "id": 10,
+      "format": "mp3",
+      "duration": 156.024,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 155.774
+    },
+    {
+      "id": 11,
+      "format": "wav",
+      "duration": 204,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 203.75
+    },
+    {
+      "id": 11,
+      "format": "mp3",
+      "duration": 204.024,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 203.774
+    },
+    {
+      "id": 12,
+      "format": "wav",
+      "duration": 162,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 161.75
+    },
+    {
+      "id": 12,
+      "format": "mp3",
+      "duration": 162.024,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 161.774
+    },
+    {
+      "id": 13,
+      "format": "wav",
+      "duration": 198,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 197.75
+    },
+    {
+      "id": 13,
+      "format": "mp3",
+      "duration": 198.024,
+      "advanced": true,
+      "readyState": 4,
+      "endPosition": 197.774
+    }
+  ],
+  "covers": [
+    {
+      "id": 1,
+      "filename": "cover.png",
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": 1,
+      "filename": "cover.jpg",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": 1,
+      "filename": "cover-thumb.jpg",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": 2,
+      "filename": "cover.png",
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": 2,
+      "filename": "cover.jpg",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": 2,
+      "filename": "cover-thumb.jpg",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": 3,
+      "filename": "cover.png",
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": 3,
+      "filename": "cover.jpg",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": 3,
+      "filename": "cover-thumb.jpg",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": 4,
+      "filename": "cover.png",
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": 4,
+      "filename": "cover.jpg",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": 4,
+      "filename": "cover-thumb.jpg",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": 5,
+      "filename": "cover.png",
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": 5,
+      "filename": "cover.jpg",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": 5,
+      "filename": "cover-thumb.jpg",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": 6,
+      "filename": "cover.png",
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": 6,
+      "filename": "cover.jpg",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": 6,
+      "filename": "cover-thumb.jpg",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": 7,
+      "filename": "cover.png",
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": 7,
+      "filename": "cover.jpg",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": 7,
+      "filename": "cover-thumb.jpg",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": 8,
+      "filename": "cover.png",
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": 8,
+      "filename": "cover.jpg",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": 8,
+      "filename": "cover-thumb.jpg",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": 9,
+      "filename": "cover.png",
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": 9,
+      "filename": "cover.jpg",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": 9,
+      "filename": "cover-thumb.jpg",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": 10,
+      "filename": "cover.png",
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": 10,
+      "filename": "cover.jpg",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": 10,
+      "filename": "cover-thumb.jpg",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": 11,
+      "filename": "cover.png",
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": 11,
+      "filename": "cover.jpg",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": 11,
+      "filename": "cover-thumb.jpg",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": 12,
+      "filename": "cover.png",
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": 12,
+      "filename": "cover.jpg",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": 12,
+      "filename": "cover-thumb.jpg",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": 13,
+      "filename": "cover.png",
+      "width": 3000,
+      "height": 3000
+    },
+    {
+      "id": 13,
+      "filename": "cover.jpg",
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": 13,
+      "filename": "cover-thumb.jpg",
+      "width": 480,
+      "height": 480
+    }
+  ],
+  "layouts": [
+    {
+      "width": 1440,
+      "document": 1425,
+      "body": 1425,
+      "tracks": 13,
+      "paused": true
+    },
+    {
+      "width": 390,
+      "document": 390,
+      "body": 390,
+      "tracks": 13,
+      "paused": true
+    }
+  ],
+  "actual_listening": false,
+  "transport": {
+    "title": "I Think I'm Falling",
+    "playing": true,
+    "chapters": 9,
+    "scene_seek": 112
+  },
+  "selected_art": {
+    "source": "07%20-%20I%20Think%20I'm%20Falling/cover.jpg",
+    "alt": "A gently tilted grand piano hangs weightlessly above amber clouds: its curved raised lid, exposed brass strings, eighty-eight keys, pierced music desk, three turned legs and pedals are visible. Rose-gold silk and golden petals drift around it. No people.",
+    "full": "07%20-%20I%20Think%20I'm%20Falling/cover.png"
+  },
+  "gallery": [
+    {
+      "width": 1440,
+      "document": 1425,
+      "covers": 13
+    },
+    {
+      "width": 390,
+      "document": 390,
+      "covers": 13
+    }
+  ]
+}

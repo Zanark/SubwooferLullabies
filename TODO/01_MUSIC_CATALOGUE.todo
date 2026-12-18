@@ -1,0 +1,29 @@
+Original music catalogue and rights record
+Workstream-ID: sl-01
+GitHub-Issue: https://github.com/Zanark/SubwooferLullabies/issues/1
+
+Status: DONE
+Milestone: Fourteen-song authored collection
+Dependencies: None
+Purpose: Establish the finite original song catalogue, source files, cover references, and rights notes.
+
+Tasks:
+- [x] Add fourteen authored Strudel song sources and catalogue metadata.
+- [x] Add per-track cover artwork references and collection documentation.
+- [x] Record authorship and usage boundaries without claiming third-party rights.
+- [x] Keep the catalogue usable by later website and album-packaging work.
+
+Acceptance criteria:
+- Fourteen distinct original tracks are represented with stable metadata.
+- Each track has an artwork reference usable by the catalogue.
+- Rights documentation distinguishes owned project material from external services and dependencies.
+
+Completion evidence:
+- Commit `12715474` introduced the fourteen-song Strudel collection, covers, and rights notes.
+- Commit `9cf3980` refreshed the cover presentation and collection documentation.
+- Current repository documentation describes the resulting catalogue.
+- This workstream history was backfilled from commits; GitHub creation dates remain actual sync dates.
+
+Completion log:
+- 2026-09-24: Original fourteen-song collection and rights record added.
+- 2026-09-25: Cover presentation and collection documentation refined.

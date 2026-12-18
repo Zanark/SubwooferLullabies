@@ -1,0 +1,15 @@
+{
+  "file": "06 - This Is Getting Serious.mp3",
+  "encoder": "lamejs1.2.1",
+  "kbps": 192,
+  "sampleRate": 48000,
+  "channels": 2,
+  "wav_sha256": "ce0bb636810c8f914a84a935dd66cce22a51dab494b9366081bfe61c7a698c2c",
+  "mp3_sha256": "cc82da9c2ba3a0d81b76d901bbaa5ebb349b941ed06e7b523d13e6883527356e",
+  "bytes": 4320746,
+  "created": "2026-10-12T21:28:20.663Z",
+  "gapless": false,
+  "encoder_sha256": "891234b06a1e4bb91d73584d0083b42d14eb82057639c460978a4c33ea702979",
+  "album": "Almost Us",
+  "note": "Full-length derivative; MP3 encoder delay/padding applies. WAV is the exact-time master."
+}

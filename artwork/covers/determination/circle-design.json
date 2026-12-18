@@ -1,0 +1,29 @@
+{
+  "version": 3,
+  "size": 2048,
+  "transparent_outside": true,
+  "spindle_hole": false,
+  "scene_crop": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "artwork_center": [
+    0.5,
+    0.5
+  ],
+  "vignette_start": 0.64,
+  "vignette_strength": 0.96,
+  "edge_clearance_px": 46,
+  "rim_width_px": 41,
+  "title_size": 144,
+  "wordmark_size": 60,
+  "max_arc_degrees": 150,
+  "texture_mapping": "Full image bounds span the full disc diameter; retain PNG alpha.",
+  "rim_fade_px": 64,
+  "groove_pitch_px": 8,
+  "groove_depth": 0.03,
+  "groove_start": 0.3,
+  "groove_fade": 0.12
+}

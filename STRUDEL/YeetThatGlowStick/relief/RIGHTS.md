@@ -1,9 +1,9 @@
 # relief - upload and copyright risk note
 
 **Reviewed:** 2026-09-24  
-**Track:** Surface ending / formerly *Sky, At Last*  
+**Track:** Surface ending / album arrangement / formerly *Sky, At Last*  
 **Source file:** `relief.strudel`  
-**Source SHA-256:** `9f1887dde017ff6c4fda352aec0f82f7de6e272ab072dfeebd705d49f3a7c9ac`
+**Source SHA-256:** `8cf586f78027f08eaad31ea13ca171616f620ec29932e810de8546c6317bbf24`
 
 Blim reaches ordinary daylight and completes a climb the unseen Guide could not.
 

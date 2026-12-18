@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-10-01T00:05:07.161942+00:00",
+  "status": "passed",
+  "descriptor_path": "C:\\devdesk\\homedesk\\SongsWorkspace\\Almost Us - Confession Edition\\production\\acoustic-sources\\bowed-recordings\\bowed-recordings.json",
+  "descriptor_sha256": "4bd9350073c227f3be9fddf43cc7c8af1cff6c2eedca47c13bf546bf6d3a75f5",
+  "envelope_handoff_addendum": {
+    "strings_max_hold_plus_release_seconds": 11.6,
+    "cello_max_hold_plus_release_seconds": 8.3,
+    "note_duration_coverage_does_not_guarantee_release_coverage": true,
+    "original_wav_sha256_reverified_count": 18,
+    "published_loop_count": 0,
+    "crossfaded_extensions_created": false
+  },
+  "pinned_commit": "6dd651d55dde97fd4028699be9d4481f26917891",
+  "sample_count": 18,
+  "source_documents_count": 6,
+  "checked_original_files": [
+    {
+      "local_path": "originals\\LICENSE",
+      "bytes": 6555,
+      "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\README.md",
+      "bytes": 445,
+      "sha256": "7390b92b9d58c88e5a96f2be50c5551072c57a457275b5de2ef46a2a2fea71a0",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Readme.txt",
+      "bytes": 1883,
+      "sha256": "e0c398cff9660ccc52588b8e4e1554941709996488805f04298bd6e0a7993fcf",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\CelloEnsSusVib-Quiet.sfz",
+      "bytes": 1617,
+      "sha256": "387a04fda4b56f2ddda0f402cb7093e092c3ae97edbbae1263eebbcce9ac5821",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\ViolaEnsSusVib-Quiet.sfz",
+      "bytes": 1631,
+      "sha256": "99ca4342aa259202d7fcaabf412ec48ac3a1feef21b988885c3d2de383f8585c",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\ViolinEnsSusVib-Quiet.sfz",
+      "bytes": 1368,
+      "sha256": "4716680aae0affbf427f55ab5d1301ced2a43245714db7bef4bc9f742de41734",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_G1_v1_1.wav",
+      "bytes": 2161700,
+      "sha256": "9e5d24e8e28d6c7f650f9bb2b33d43c13e341a8bd33124c64e23881378b181ba",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_B1_v1_1.wav",
+      "bytes": 2372492,
+      "sha256": "4f95c087c4b8d87ee591e9d39c3c9caf085c6f1b9125eac3ca9e4e637da628ee",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_C2_v1_1.wav",
+      "bytes": 2642360,
+      "sha256": "8b4e0e0985d245ac9ddc39cdd06cec5bd74fa80056c074736d6eb38fdccfe636",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_D2_v1_1.wav",
+      "bytes": 2359898,
+      "sha256": "49b09bcaec177f67382644913da5ca5582fe1d1d74a9f097edb6e0b5db43d35f",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_E2_v1_1.wav",
+      "bytes": 2520044,
+      "sha256": "5c4c636583ce43b694583e8cbf7a14d1f3efcb0e871fe7dedff8a6b354c432bf",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_G2_v1_1.wav",
+      "bytes": 2001644,
+      "sha256": "557c2e033951015c30765bf18266bce0dd0412e3ca646dd1a225c32422c60662",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_B2_v1_1.wav",
+      "bytes": 2861510,
+      "sha256": "ad96d747c5125adec8f069c49091ee3ba937efd4a5b909d3c4938f17e3c8513d",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_D3_v1.wav",
+      "bytes": 2061808,
+      "sha256": "583e660bc5daa4e094aef5fc014fbb92751040be8741ed7a16847306a1fe0a99",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_F#3_v1.wav",
+      "bytes": 1585612,
+      "sha256": "8dc13d197373f0d1fe1b0744de57796800bde372906d3667398c55d473a383ea",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_A3_v1.wav",
+      "bytes": 1890316,
+      "sha256": "72817a53dfd2eb61eca94658c14e1cab6017629ca2f27bab8e394c6675bfaad7",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_C4_v1.wav",
+      "bytes": 2063320,
+      "sha256": "c07edd5b2119fa1da2207aba996961b50dd616f69bbcf2300ab271bc6c16239f",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_E4_v1.wav",
+      "bytes": 2315540,
+      "sha256": "787fb4bcfb47d5c88ee1573c8db15f32d345386301be4a8eea6a825847413ae2",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_G4_v1.wav",
+      "bytes": 2330236,
+      "sha256": "ed2a89cf254432d2af073699fa43ebfa16cfbc5552c7fc964a184fc434eaaa39",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_D2_v1_1.wav",
+      "bytes": 2550956,
+      "sha256": "e8640dec9febc6e39fcf06b19d2c95a85d5ff8c38f13c9879e69f551eaf38ab8",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_F2_v1_1.wav",
+      "bytes": 2186012,
+      "sha256": "162054eab4ba118924f8f8986cf1b17ccfd65211d1945743ffbae30b4953f901",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_A2_v1_1.wav",
+      "bytes": 2336738,
+      "sha256": "c97a003184fdcb153d6b6c0bae8d82a90592a1b04b06bd7caaeda8b9776d5284",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_C3_v1_1.wav",
+      "bytes": 2444174,
+      "sha256": "a614ee7ca821b44660236e47b89620cf914ec6ad27a99bc0d9764f47dbe512e1",
+      "original_git_blob_match": true
+    },
+    {
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_E3_v1_1.wav",
+      "bytes": 2456672,
+      "sha256": "d2f961e30bf64021cf4acbd88e0e7a1fd1840943ae78c62a711bcce3d109216e",
+      "original_git_blob_match": true
+    }
+  ],
+  "publisher_page_sha256": "90da80dd636b8a08a84f1fc0cd01a08b88fbdb4aa4e46d5a3c51a9216741ae9c",
+  "publisher_links_to_source_repository": true,
+  "pcm_checks": [
+    {
+      "sample_id": "cello-43",
+      "peak_linear": 0.12083709239959717,
+      "rms_linear": 0.026586086987441634,
+      "decoded_frames": 360276,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "cello-47",
+      "peak_linear": 0.10081303119659424,
+      "rms_linear": 0.026354208279777268,
+      "decoded_frames": 395408,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "viola-48",
+      "peak_linear": 0.04534447193145752,
+      "rms_linear": 0.009301487141008872,
+      "decoded_frames": 440386,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "viola-50",
+      "peak_linear": 0.06650197505950928,
+      "rms_linear": 0.010859701049312123,
+      "decoded_frames": 393309,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "viola-52",
+      "peak_linear": 0.04795706272125244,
+      "rms_linear": 0.010548849463848216,
+      "decoded_frames": 420000,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "viola-55",
+      "peak_linear": 0.08196640014648438,
+      "rms_linear": 0.0124281482090064,
+      "decoded_frames": 333600,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "viola-59",
+      "peak_linear": 0.05455911159515381,
+      "rms_linear": 0.00939753241453971,
+      "decoded_frames": 476911,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "violin-62",
+      "peak_linear": 0.081817626953125,
+      "rms_linear": 0.014192123847438265,
+      "decoded_frames": 515441,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "violin-66",
+      "peak_linear": 0.066436767578125,
+      "rms_linear": 0.014092379908180614,
+      "decoded_frames": 396392,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "violin-69",
+      "peak_linear": 0.107574462890625,
+      "rms_linear": 0.018572173375759067,
+      "decoded_frames": 472568,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "violin-72",
+      "peak_linear": 0.123138427734375,
+      "rms_linear": 0.025950205659376308,
+      "decoded_frames": 515819,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "violin-76",
+      "peak_linear": 0.08282470703125,
+      "rms_linear": 0.013537966091334752,
+      "decoded_frames": 578874,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "violin-79",
+      "peak_linear": 0.1214599609375,
+      "rms_linear": 0.016810073697969746,
+      "decoded_frames": 582548,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "cello-50",
+      "peak_linear": 0.1276237964630127,
+      "rms_linear": 0.026541829769429436,
+      "decoded_frames": 425152,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "cello-53",
+      "peak_linear": 0.0809483528137207,
+      "rms_linear": 0.016818638897029073,
+      "decoded_frames": 364328,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "cello-57",
+      "peak_linear": 0.06381022930145264,
+      "rms_linear": 0.017177150989669886,
+      "decoded_frames": 389449,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "cello-60",
+      "peak_linear": 0.09290528297424316,
+      "rms_linear": 0.019579378875487455,
+      "decoded_frames": 407355,
+      "provided_loop_count": 0
+    },
+    {
+      "sample_id": "cello-64",
+      "peak_linear": 0.11831450462341309,
+      "rms_linear": 0.01946799390701111,
+      "decoded_frames": 409438,
+      "provided_loop_count": 0
+    }
+  ],
+  "mapped_instrument_keys": 37,
+  "maximum_abs_transposition_semitones": 2,
+  "declared_original_key_range_extensions": [
+    {
+      "instrument": "strings",
+      "midi": 67,
+      "sample_id": "violin-69",
+      "extension_semitones": 1
+    }
+  ],
+  "all_required_key_file_durations_covered": true,
+  "sustain_limit": "Full-file duration includes acoustic release/room tail; continuous flat sustain is not guaranteed. No source loops are supplied.",
+  "downloaded_wav_bytes": 41141032,
+  "folder_bytes_before_receipt": 41432556,
+  "audition_performed": false,
+  "original_files_modified": false,
+  "dependencies_installed": false,
+  "sample_bank_integrated": false
+}

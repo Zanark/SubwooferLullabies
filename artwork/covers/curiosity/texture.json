@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "title": "curiosity",
+  "medium": "pixel",
+  "light": [
+    90,
+    88,
+    170
+  ],
+  "layers": [
+    "texture-dither",
+    "texture-hatching"
+  ],
+  "regions": [
+    {
+      "name": "warm brick faces",
+      "layer": "architecture",
+      "shape": {
+        "rect": [
+          0,
+          22,
+          255,
+          201
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.55
+      },
+      "strength": 0.8,
+      "spacing": 6
+    },
+    {
+      "name": "cassette lower shell",
+      "layer": "subject",
+      "shape": {
+        "rect": [
+          73,
+          167,
+          209,
+          180
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.15
+      },
+      "strength": 0.8,
+      "spacing": 5
+    },
+    {
+      "name": "cassette left shell",
+      "layer": "subject",
+      "shape": {
+        "rect": [
+          70,
+          119,
+          77,
+          170
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.15
+      },
+      "strength": 0.6,
+      "spacing": 4
+    },
+    {
+      "name": "cassette right shell",
+      "layer": "subject",
+      "shape": {
+        "rect": [
+          205,
+          119,
+          213,
+          177
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.15
+      },
+      "strength": 0.6,
+      "spacing": 4
+    },
+    {
+      "name": "shelf undersurface",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            60,
+            200
+          ],
+          [
+            220,
+            195
+          ],
+          [
+            220,
+            198
+          ],
+          [
+            60,
+            201
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.025
+      },
+      "strength": 0.7,
+      "spacing": 5
+    }
+  ],
+  "protection": "Original layers, opaque occluders, water, highlight cores, joints and silhouettes.",
+  "hatch_strength": 1.0,
+  "dither_strength": 1.0
+}

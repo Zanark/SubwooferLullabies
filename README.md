@@ -14,12 +14,20 @@
 
 ## STRUDEL collection
 
+[**Almost Us - play the complete 13-song album**](STRUDEL/Almost%20Us/index.html)
+is now installed locally alongside the original collection. **39:04**, acoustic romance,
+with **Finding a Home in You** first. It retains its own finite-score engine, recorded
+instrument bank and independent musical identities; it is not a retro game album.
+
+The original collection below remains unchanged:
+
 [Browse the cover gallery](STRUDEL/index.html) or [open the track catalogue](STRUDEL/README.md).
 
 Each of the **14 one-word song folders** contains its current `.strudel` score, an
 original `cover.png`, and a source-specific `RIGHTS.md` upload-risk assessment.
-The collection includes the game music, both themes, short cues, and the original
-Eurodance learning loop. Older revisions are not duplicated.
+The collection includes the game music, both themes, expanded discovery/cinematic
+arrangements, and a full original Eurodance track. Every current release is **90-180
+seconds**. Older revisions are not duplicated.
 
 The music files are editable sources, not rendered audio. Copyright notes explain
 known sample obligations and remaining uncertainty; they are not legal clearance or
@@ -47,6 +55,11 @@ normalization or extra fades are added. An explicit reduction such as
 in the manifest and player. Sample loading requires internet access;
 the finished WAVs play offline. Rendering does not resolve the existing sample
 permissions or attribution requirements.
+
+The shared `tools\audio_policy.json` enforces the **1:30-3:00** release range in
+packaging and audio export. Short game cues are developed album arrangements, not
+silence-padded files or replacements for the original film-synchronized cues.
+Canonical release scores live in `tools\sources`; installed copies live in `STRUDEL`.
 
 The exporter uses isolated temporary browser profiles and closes them when finished.
 It resumes only matching, hash-checked exports; it refuses stale or unrecorded files.
@@ -82,6 +95,24 @@ is an original design and is not affiliated with Sony or another manufacturer.
 
 ## Songs
 
+### [Almost Us](STRUDEL/Almost%20Us/README.md)
+
+[Album player and chapters](STRUDEL/Almost%20Us/index.html) /
+[WAV and MP3 masters](AUDIO/Almost%20Us/index.html) /
+[Artwork and image formats](artwork/albums/Almost%20Us/README.md).
+
+Thirteen original acoustic-romance tracks with preserved title case, distinct musical
+forms and human-free cinematic covers. A separate native Blender album scene accompanies
+the thirteen existing song scenes. The website now combines **27 songs in two albums
+plus two standalone tracks**. Local integration is not publication.
+
+`tools/imported_albums.json` registers the immutable source/media mapping;
+`scripts/catalog.mjs` merges it with the legacy catalogue. `npm run build` includes both.
+`python tools\import_almost_us.py --check` verifies every imported artifact. The legacy
+WAV exporter and 90-180s policy still apply only to the original fourteen tracks;
+`npm run audio:encode` preserves the new album's already-encoded 192kbps MP3s.
+Original authoring masters, historical drafts and portable tooling remain in SongsWorkspace.
+
 ### [YeetThatGlowStick](STRUDEL/YeetThatGlowStick/README.md)
 
 The **12-track retro game album**, with its own
@@ -94,11 +125,11 @@ The **12-track retro game album**, with its own
 | [anticipation](STRUDEL/YeetThatGlowStick/anticipation/anticipation.strudel) | Retro main-menu ambience |
 | [dismay](STRUDEL/YeetThatGlowStick/dismay/dismay.strudel) | Opening cinematic |
 | [vulnerability](STRUDEL/YeetThatGlowStick/vulnerability/vulnerability.strudel) | Level 1 / first light |
-| [delight](STRUDEL/YeetThatGlowStick/delight/delight.strudel) | Item-discovery stinger |
+| [delight](STRUDEL/YeetThatGlowStick/delight/delight.strudel) | Expanded item-discovery arrangement |
 | [curiosity](STRUDEL/YeetThatGlowStick/curiosity/curiosity.strudel) | Level 2 / human traces |
 | [determination](STRUDEL/YeetThatGlowStick/determination/determination.strudel) | Level 3 / the long climb |
-| [loss](STRUDEL/YeetThatGlowStick/loss/loss.strudel) | C-19 headlamp cinematic |
-| [courage](STRUDEL/YeetThatGlowStick/courage/courage.strudel) | Legacy headlamp-discovery cue |
+| [loss](STRUDEL/YeetThatGlowStick/loss/loss.strudel) | C-19-inspired intimate album arrangement |
+| [courage](STRUDEL/YeetThatGlowStick/courage/courage.strudel) | Expanded headlamp-discovery arrangement |
 | [resilience](STRUDEL/YeetThatGlowStick/resilience/resilience.strudel) | Level 4 / floodwater |
 | [hope](STRUDEL/YeetThatGlowStick/hope/hope.strudel) | Level 5 / near the surface |
 | [relief](STRUDEL/YeetThatGlowStick/relief/relief.strudel) | Surface-ending cinematic |
@@ -111,11 +142,12 @@ These non-chiptune tracks remain outside the album.
 | Song | Arrangement |
 |---|---|
 | [serenity](STRUDEL/serenity/serenity.strudel) | Deep-calm underwater jazz |
-| [euphoria](STRUDEL/euphoria/euphoria.strudel) | Independent Eurodance learning loop |
+| [euphoria](STRUDEL/euphoria/euphoria.strudel) | 2:15 Eurodance with developed beats, FM robot replies and laser textures |
 
 ## Genre-aware cover artwork
 
-Song titles and title paths are always **lowercase**. Twelve retro cues have newly drawn
+Legacy song titles and title paths are **lowercase**; Almost Us retains its requested
+titles and numbered folders. Twelve retro cues have newly drawn
 **256 x 256 pixel scenes** with seven editable SpriteCanvas layers. **serenity** and
 **euphoria** instead use smooth, original high-resolution illustrations.
 

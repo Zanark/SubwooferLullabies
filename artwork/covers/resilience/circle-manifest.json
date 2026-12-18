@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "title": "resilience",
+  "file": "cover-circle.png",
+  "renderer_sha256": "bf4207b6049c250100bfeb3314bd969941910045d7fec680f00527ff0843e5e9",
+  "scene_sha256": "a35b5dc44f847a53088b5b889c0b236c2dfe995d40981a9e6ee8d2d59a6a225b",
+  "typography_sha256": "e367c756a067bc6809418a1fcc792d36fd20916c9e0ad7b09f4dfebdd61fcd80",
+  "circle_design_sha256": "e494efd048c875eca0fcedcc487fde797c18c9e23c6ba73c99b5b84bf62a4979",
+  "export_sha256": "e1d1cf43f14f4a3a9f182e03c62143fea3ec24901877e8b255cedf125dbfc2eb",
+  "size": [
+    2048,
+    2048
+  ],
+  "mode": "RGBA",
+  "text_bounds": [
+    {
+      "text": "resilience",
+      "font_size": 144,
+      "placement": "upper_arc",
+      "bounds": [
+        591,
+        47,
+        1446,
+        251
+      ],
+      "baseline_radius": 870.75,
+      "arc_degrees": 55.6014,
+      "edge_clearance_px": 46.0355,
+      "black_rim_clearance_px": 5.0355
+    },
+    {
+      "text": "subwoofer lullabies",
+      "font_size": 60,
+      "placement": "lower_arc",
+      "bounds": [
+        700,
+        1917,
+        1346,
+        2001
+      ],
+      "baseline_radius": 977.25,
+      "arc_degrees": 39.2672,
+      "edge_clearance_px": 46.0079,
+      "black_rim_clearance_px": 5.0079
+    }
+  ]
+}

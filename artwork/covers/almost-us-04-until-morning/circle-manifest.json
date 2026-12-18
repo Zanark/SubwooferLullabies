@@ -1,0 +1,44 @@
+{
+  "title": "Until Morning",
+  "renderer": "tools/circular_covers.py",
+  "renderer_sha256": "bf4207b6049c250100bfeb3314bd969941910045d7fec680f00527ff0843e5e9",
+  "scene_sha256": "998c701b3832edd8b5169bd6a0984387890850c5e49a41ec9bf98f31a6ff4d45",
+  "text_bounds": [
+    {
+      "text": "Until Morning",
+      "font_size": 144,
+      "placement": "upper_arc",
+      "bounds": [
+        586,
+        49,
+        1448,
+        254
+      ],
+      "baseline_radius": 879.25,
+      "arc_degrees": 53.6954,
+      "edge_clearance_px": 46.0059,
+      "black_rim_clearance_px": 5.0059
+    },
+    {
+      "text": "SUBWOOFER LULLABIES",
+      "font_size": 60,
+      "placement": "lower_arc",
+      "bounds": [
+        712,
+        1911,
+        1335,
+        2001
+      ],
+      "baseline_radius": 977.25,
+      "arc_degrees": 37.7437,
+      "edge_clearance_px": 46.0202,
+      "black_rim_clearance_px": 5.0202
+    }
+  ],
+  "export_sha256": "9a065ec49612b196093b12fde1eebf93d317ea51ff2b972362eb2ace6a94397c",
+  "size": [
+    2048,
+    2048
+  ],
+  "mode": "RGBA"
+}

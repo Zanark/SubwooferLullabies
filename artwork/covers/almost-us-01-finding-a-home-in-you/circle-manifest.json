@@ -1,0 +1,44 @@
+{
+  "title": "Finding a Home in You",
+  "renderer": "tools/circular_covers.py",
+  "renderer_sha256": "bf4207b6049c250100bfeb3314bd969941910045d7fec680f00527ff0843e5e9",
+  "scene_sha256": "76f75dd08cf74cc66853308a2457a678b2ffc198ffee5cf6831a6a67a3f62351",
+  "text_bounds": [
+    {
+      "text": "Finding a Home in You",
+      "font_size": 144,
+      "placement": "upper_arc",
+      "bounds": [
+        344,
+        48,
+        1673,
+        394
+      ],
+      "baseline_radius": 879.5,
+      "arc_degrees": 88.8264,
+      "edge_clearance_px": 46.0488,
+      "black_rim_clearance_px": 5.0488
+    },
+    {
+      "text": "SUBWOOFER LULLABIES",
+      "font_size": 60,
+      "placement": "lower_arc",
+      "bounds": [
+        712,
+        1911,
+        1335,
+        2001
+      ],
+      "baseline_radius": 977.25,
+      "arc_degrees": 37.7437,
+      "edge_clearance_px": 46.0202,
+      "black_rim_clearance_px": 5.0202
+    }
+  ],
+  "export_sha256": "fb4cb2654c46547f0edd246f2e4328348f0becda70ca9f83bd031a849dd5056f",
+  "size": [
+    2048,
+    2048
+  ],
+  "mode": "RGBA"
+}

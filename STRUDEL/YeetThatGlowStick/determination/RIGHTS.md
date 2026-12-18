@@ -3,7 +3,7 @@
 **Reviewed:** 2026-09-24  
 **Track:** Level 3 / The Long Climb / formerly *The Long Climb*  
 **Source file:** `determination.strudel`  
-**Source SHA-256:** `77b1778076e1a49fe24d9cbeb7e903fa6a39795c4d383e8464cc63ce8e0c69a9`
+**Source SHA-256:** `5ee44d3c404674efd3cc8751b13d4a9aa811369ba14428c14166e1ca2e88331d`
 
 Repeated effort and wrong turns become Blim's decision to continue upward.
 

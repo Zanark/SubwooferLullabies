@@ -21,6 +21,7 @@ from cover_pipeline import (
     typography_design,
 )
 from pixel_cover_scenes import Scene
+from cover_texture import texture_source_hashes
 
 ROOT = Path(__file__).resolve().parent.parent
 TITLE = "YeetThatGlowStick"
@@ -34,9 +35,9 @@ TRACKS = [
 DESCRIPTION = (
     "Original environment-only pixel artwork for the twelve-track YeetThatGlowStick "
     "game soundtrack: an abandoned cistern, worn rising stairs, broken rails, "
-    "distant daylight and a cyan glowstick floating above its ripples. "
+    "distant daylight and a cyan glowstick resting on the water surface. "
     "No characters, faces, bodies, character silhouettes or decorative droplet symbols. "
-    "Seven editable native 256px layers; separately composed Cascadia Mono type."
+    "Editable native 256px scene and material-texture layers; separately composed Cascadia Mono type."
 )
 COLORS = [
     "040c12", "07151c", "0a1e26", "102b34", "163c45", "215059",
@@ -71,11 +72,7 @@ def draw_scene():
     scene.palette = [tuple(bytes.fromhex(color)) for color in COLORS]
     scene.layers["distance"] = Image.new("RGBA", (256, 256), (*scene.c(1), 255))
     scene.use("distance")
-    scene.arch(150, 103, 87, 100, 209, 2)
-    scene.arch(151, 99, 66, 89, 204, 3)
-    scene.arch(153, 101, 49, 86, 202, 4)
-    scene.polygon([(119, 44), (178, 38), (174, 183), (100, 196)], 5)
-    scene.polygon([(131, 43), (166, 39), (151, 180), (113, 180)], 6)
+    scene.glow(151, 48, 100, 156, 6, 1)
 
     # Broad cylindrical wall panels converge toward a small, high opening.
     scene.use("architecture")
@@ -150,21 +147,26 @@ def draw_scene():
     scene.ellipse((122, 28, 183, 54), 24)
     scene.ellipse((125, 29, 181, 52), 41)
     scene.ellipse((130, 31, 178, 49), 27)
-    scene.ellipse((133, 32, 177, 46), 44)
-    scene.ellipse((138, 34, 173, 43), 45)
+    scene.shaded_ellipse((133, 32, 177, 46), 44, 45)
     arc(scene, (123, 27, 183, 54), 3, 170, 19, 2)
     arc(scene, (130, 29, 178, 48), 6, 172, 43)
     for x, y in [(132, 30), (145, 28), (161, 28), (175, 32)]:
         scene.line([(x, y), (x + 2, y + 4)], 22)
-    scene.polygon([(171, 19), (198, 13), (209, 18), (181, 24)], 20)
-    scene.line([(173, 19), (198, 14), (207, 18)], 26)
-    scene.line([(180, 20), (197, 17)], 23)
-    for x in [177, 185, 193]:
-        scene.line([(x, 17), (x + 7, 20)], 0)
+    lid = [(188 + 12 * math.cos(a),
+            21 - 18 * math.cos(a) + 7 * math.sin(a))
+           for a in [i * math.tau / 32 for i in range(32)]]
+    scene.polygon(lid, 20)
+    scene.line(lid[:17], 26)
+    for x, y in [(181, 30), (188, 20), (195, 10)]:
+        scene.line([(x - 2, y - 1), (x + 5, y + 2)], 23)
+    scene.line([(176, 35), (176, 39), (178, 39)], 21, 3)
+    scene.line([(176, 35), (176, 38), (178, 38)], 26)
+    scene.rect((173, 34, 179, 37), 24)
 
     # Cantilevered treads grow with perspective; the irregular route is traversable.
     scene.use("subject")
     steps = [
+        (153, 53, 13), (156, 57, 14),
         (158, 61, 15), (163, 66, 16), (168, 71, 17),
         (173, 77, 18), (179, 84, 20), (185, 92, 21),
         (191, 101, 23), (197, 111, 25), (203, 122, 27),
@@ -195,10 +197,10 @@ def draw_scene():
     # Thin interrupted rails and empty mounting holes, not humanoid forms.
     rail_points = [(x - width / 2 + 1, y - 13 - i // 4)
                    for i, (x, y, width) in enumerate(steps)]
-    for first, last in [(0, 4), (6, 9), (11, 13)]:
+    for first, last in [(0, 4), (6, 9), (11, len(steps) - 1)]:
         scene.line(rail_points[first:last + 1], 20, 3)
         scene.line(rail_points[first:last + 1], 25)
-    for i in [0, 2, 4, 6, 8, 11, 13]:
+    for i in [0, 2, 4, 6, 8, 11, 13, 15]:
         x, y, width = steps[i]
         rx, ry = rail_points[i]
         scene.line([(rx, ry), (rx + 1, y + 2)], 21, 2)
@@ -283,16 +285,7 @@ def draw_scene():
         for left, right in pieces:
             scene.line([(left, y), (right, y)], color)
 
-    for box, start, end, color in [
-        ((84, 179, 124, 190), 8, 156, 32),
-        ((84, 179, 124, 190), 190, 329, 31),
-        ((70, 178, 137, 198), 4, 164, 31),
-        ((70, 178, 137, 198), 199, 249, 30),
-        ((57, 176, 153, 207), 13, 137, 30),
-        ((57, 176, 153, 207), 199, 231, 29),
-        ((43, 173, 170, 217), 25, 130, 29),
-    ]:
-        arc(scene, box, start, end, color)
+    scene.ripples(105, 188, 20, 4, 32)
     for y, left, right, color in [
         (183, 94, 109, 31), (186, 98, 117, 33), (190, 88, 101, 32),
         (193, 96, 115, 31), (197, 93, 107, 30), (202, 103, 115, 30),
@@ -301,15 +294,9 @@ def draw_scene():
         scene.line([(left, y), (right, y)], color)
 
     scene.use("light")
-    # Low-alpha native-pixel beams keep the masonry editable underneath.
-    scene.draw.polygon([(138, 45), (171, 44), (175, 169), (69, 191)],
-                       fill=(*scene.c(43), 17))
-    scene.draw.polygon([(144, 46), (153, 46), (117, 171), (91, 181)],
-                       fill=(*scene.c(44), 15))
-    scene.draw.polygon([(166, 46), (173, 45), (191, 155), (168, 160)],
-                       fill=(*scene.c(43), 11))
-    scene.draw.ellipse((70, 165, 133, 196), fill=(*scene.c(32), 24))
-    scene.draw.ellipse((82, 170, 125, 187), fill=(*scene.c(33), 26))
+    scene.beam((152, 45), (118, 190), 14, 63, 43, .11)
+    scene.beam((170, 45), (181, 168), 3, 15, 43, .07)
+    scene.haze(104, 181, 39, 18, 33, .17)
     # Cap, barrel and clip make this a physical glowstick rather than a light dash.
     scene.line([(92, 185), (115, 176)], 29, 8)
     scene.line([(92, 183), (114, 175)], 32, 6)
@@ -372,6 +359,8 @@ def draw_sources(handoff, studio, redraw):
     ]]
     if not redraw and any(path.exists() for path in authored):
         raise FileExistsError("Authored sources exist; only --draw --redraw may replace them.")
+    if (ART / "texture.json").exists():
+        raise FileExistsError("Archive the textured source folder before a deliberate album redraw.")
     baseline = validate_baseline(handoff, studio)
     # Resolve fonts and draw in memory before replacing any saved source.
     design = typography_design({
@@ -396,10 +385,6 @@ def draw_sources(handoff, studio, redraw):
         for name, image in drawing.layers.items()
     }
     palette = ["#%02X%02X%02XFF" % color for color in drawing.palette]
-    palette.extend(dict.fromkeys(
-        pixel for cel in cels.values() for pixel in cel
-        if pixel and not pixel.endswith("FF")
-    ))
     project = {
         "format": "spritecanvas", "version": 1, "id": baseline["project"]["id"],
         "name": TITLE, "width": 256, "height": 256, "palette": palette,
@@ -434,8 +419,9 @@ def export(studio, check):
         if design[key] != "CascadiaMono.ttf":
             raise ValueError("Every album text element must use Cascadia Mono.")
     project = read_json(ART / SOURCE)
-    if project["name"] != TITLE or len(project["layers"]) != 7 or len(project["frames"]) != 1:
-        raise ValueError("Album source must remain a seven-layer, single-frame project.")
+    if (project["name"] != TITLE or len(project["frames"]) != 1
+            or not set(LAYER_LABELS).issubset(layer["id"] for layer in project["layers"])):
+        raise ValueError("Album source must retain its seven scene layers and single frame.")
     command = [
         "node", str(ROOT / "tools" / "render_spritecanvas.mjs"), "--studio-root", str(studio),
     ]
@@ -458,6 +444,9 @@ def export(studio, check):
         "preview_size": [512, 512], "track_count": len(TRACKS), "tracks": TRACKS,
         "excluded_tracks": ["serenity", "euphoria"],
     }
+    texture_sources = texture_source_hashes(ART)
+    if texture_sources:
+        manifest["texture_sources_sha256"] = texture_sources
     if check:
         if read_json(ART / "manifest.json") != manifest:
             raise ValueError("Stale album manifest; re-export saved sources.")
@@ -468,6 +457,8 @@ def export(studio, check):
         for name, data in products.items():
             (ART / name).write_bytes(data)
         save_json(ART / "manifest.json", manifest)
+    from circular_covers import export_circle
+    export_circle(ART, check=check)
     print(f"{TITLE}: {'saved sources and exports match' if check else 'saved-source exports written'}.")
 
 

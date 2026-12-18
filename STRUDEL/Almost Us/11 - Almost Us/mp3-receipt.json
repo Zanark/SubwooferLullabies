@@ -1,0 +1,15 @@
+{
+  "file": "11 - Almost Us.mp3",
+  "encoder": "lamejs1.2.1",
+  "kbps": 192,
+  "sampleRate": 48000,
+  "channels": 2,
+  "wav_sha256": "6582fe07d63d0b8516d4443313b8e9696bcbbac66e27e55d3e90c5ab4618aad1",
+  "mp3_sha256": "2899f548c3c2c49f5a646a67045b0a2d36b7841cbb9970312f1f841489c0ef3c",
+  "bytes": 4896733,
+  "created": "2026-10-12T21:33:10.237Z",
+  "gapless": false,
+  "encoder_sha256": "891234b06a1e4bb91d73584d0083b42d14eb82057639c460978a4c33ea702979",
+  "album": "Almost Us",
+  "note": "Full-length derivative; MP3 encoder delay/padding applies. WAV is the exact-time master."
+}

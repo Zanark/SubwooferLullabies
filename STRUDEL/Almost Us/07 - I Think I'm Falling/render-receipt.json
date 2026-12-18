@@ -1,0 +1,18 @@
+{
+  "peak": 0.7381941080093384,
+  "rms": 0.06737690519629312,
+  "frames": 9216000,
+  "sampleRate": 48000,
+  "nonfinite": 0,
+  "events": 3170,
+  "title": "I Think I'm Falling",
+  "seconds": 192,
+  "rendered_at": "2026-10-12T21:14:59.113Z",
+  "file": "07 - I Think I'm Falling.wav",
+  "score_sha256": "e3515fcfbc0a5c18be56c8f474a2e39c81cf2a12fb81518b0dc239ff0967f944",
+  "engine_sha256": "f2cdd64fd9295b482f5ae6f89d6b4f35be9d1aa1ec09e2016726d2d86f3ebb2e",
+  "bank_sha256": "a4ebea273902d44c5dee72f9e77a79e5a0337fe77f5747a500d590d906978c5c",
+  "wav_sha256": "2f7fb38a9a7dfc1c4dae0ca428b1231e6c64786d26277618ce85c98606025d3f",
+  "engine": "@strudel/core1.2.6 + superdough1.3.0",
+  "render": "Finite Strudel Haps through SuperDough, chunked48kHz stereo OfflineAudioContext; deterministic Web Audio room sends; no compressor/limiter."
+}

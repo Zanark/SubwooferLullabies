@@ -4,8 +4,37 @@
     2048,
     2048
   ],
-  "recipe_sha256": "172cdae5322bbc94f0b6878e846f7571c3437cd2e6e516409ab7d5b4f47141d7",
+  "recipe_sha256": "aa2b234df4dae0fcc7833d48838c32c6e2e6204e72768f1d5f7d31cecb76b253",
+  "scene_sha256": "5252d23edf0da88f3b2a9c0c6b01a7dd082dfba2545d0e20085e9fd087021fef",
   "medium": "original smooth digital illustration",
   "external_images": [],
-  "revision_note": "Removed the floating droplet and its symbolic rings. Piano, underwater caustics, natural bubbles, floor reflections and saved typography retained."
+  "revision_note": "Connected the hinge rail to the case, added prop sockets, frame-bar seats, string bridges and pedal linkages, capped solid mesh parts and grounded all three casters. Retained the existing 52 white/36 black keyboard geometry, lid, composition and underwater setting. No decorative droplet symbols.",
+  "rendering_notes": [
+    "Soft lid occlusion and light-direction-projected ground shadow replace unsupported illumination and the generic floor shadow. Rough, subdued mesh reflection uses the mirrored viewing direction.",
+    "Smooth supersampled 2048px RGB illustration. Sub-code-value tonal dithering treats quantization in low-contrast gradients, not retro stippling.",
+    "The underwater piano is deliberately surreal. Construction and optical effects remain illustrative approximations, not a physical simulation or a claim of underwater playability.",
+    "Original saved scene matched the preceding recipe exactly before revision. Updated scene reproduced byte-identically in an independent 2048px render. Native scene and unchanged-layout preview were visually inspected."
+  ],
+  "surface_texture": {
+    "recipe": "../../../tools/cover_texture.py",
+    "recipe_sha256": "80d8a3cb9bbaac81c4eb20af15baadd063ffe540d8cb4204475f781b6b7b461d",
+    "configuration": "texture.json",
+    "configuration_sha256": "9c1affd60fc0a0b6279bfa3e54874d3c627a24462ecbbfea65e5d4105d7a1d37",
+    "base_content_sha256": "5252d23edf0da88f3b2a9c0c6b01a7dd082dfba2545d0e20085e9fd087021fef",
+    "generated_layers_sha256": {
+      "texture-dither.png": "f716110339b205e2612991eb1ad109f19b093e0bfc0958da89b2a50d78d2557f",
+      "texture-hatching.png": "5a624a4f3fa284a49b2e63173ae561e3589725f7df30b1b273be6cd43688669e"
+    },
+    "material_regions": [
+      {
+        "material": "ebony case and lid, mesh-projected; water-column penumbra",
+        "hatch_pixels": 16576,
+        "dither_pixels": 134853
+      }
+    ],
+    "original_art_layers_unchanged": true,
+    "typography_unchanged": true,
+    "live_studio_mutated": false,
+    "note": "Recipe replay is explicit and refuses modified art/effects. Normal export uses saved layers."
+  }
 }

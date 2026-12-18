@@ -1,0 +1,44 @@
+{
+  "title": "A Little Too Often",
+  "renderer": "tools/circular_covers.py",
+  "renderer_sha256": "bf4207b6049c250100bfeb3314bd969941910045d7fec680f00527ff0843e5e9",
+  "scene_sha256": "ea32faaae04458658f54651dd4481f6a3bcb5fe45ce2e67aff58db7ef192e2a8",
+  "text_bounds": [
+    {
+      "text": "A Little Too Often",
+      "font_size": 144,
+      "placement": "upper_arc",
+      "bounds": [
+        501,
+        49,
+        1553,
+        309
+      ],
+      "baseline_radius": 879.0,
+      "arc_degrees": 70.8538,
+      "edge_clearance_px": 46.0693,
+      "black_rim_clearance_px": 5.0693
+    },
+    {
+      "text": "SUBWOOFER LULLABIES",
+      "font_size": 60,
+      "placement": "lower_arc",
+      "bounds": [
+        712,
+        1911,
+        1335,
+        2001
+      ],
+      "baseline_radius": 977.25,
+      "arc_degrees": 37.7437,
+      "edge_clearance_px": 46.0202,
+      "black_rim_clearance_px": 5.0202
+    }
+  ],
+  "export_sha256": "62a22287cab463738618fea3e9c3b0e3ca57d50b60397f0d7d675ba0ae539484",
+  "size": [
+    2048,
+    2048
+  ],
+  "mode": "RGBA"
+}

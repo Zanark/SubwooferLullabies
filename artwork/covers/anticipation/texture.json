@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "title": "anticipation",
+  "medium": "pixel",
+  "light": [
+    143,
+    198,
+    105
+  ],
+  "layers": [
+    "texture-dither",
+    "texture-hatching"
+  ],
+  "regions": [
+    {
+      "name": "outer brick faces",
+      "layer": "architecture",
+      "shape": {
+        "rect": [
+          0,
+          26,
+          255,
+          190
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.55
+      },
+      "strength": 0.75,
+      "spacing": 6,
+      "exclude": {
+        "arches": [
+          [
+            136,
+            133,
+            109,
+            97,
+            109,
+            214
+          ]
+        ]
+      }
+    },
+    {
+      "name": "receding arch voussoirs",
+      "layer": "architecture",
+      "shape": {
+        "arches": [
+          [
+            136,
+            133,
+            108,
+            96,
+            15,
+            213
+          ],
+          [
+            136,
+            138,
+            73,
+            68,
+            10,
+            213
+          ],
+          [
+            136,
+            143,
+            45,
+            45,
+            7,
+            213
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "curve",
+        "center": [
+          136,
+          141
+        ],
+        "radii": [
+          100,
+          95
+        ]
+      },
+      "strength": 0.95,
+      "spacing": 5
+    },
+    {
+      "name": "left walkway top",
+      "layer": "foreground",
+      "shape": {
+        "polygon": [
+          [
+            2,
+            216
+          ],
+          [
+            117,
+            175
+          ],
+          [
+            26,
+            250
+          ],
+          [
+            2,
+            252
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "floor",
+        "vanishing": [
+          136,
+          150
+        ]
+      },
+      "strength": 1,
+      "spacing": 7
+    },
+    {
+      "name": "right walkway top",
+      "layer": "foreground",
+      "shape": {
+        "polygon": [
+          [
+            255,
+            208
+          ],
+          [
+            155,
+            178
+          ],
+          [
+            237,
+            250
+          ],
+          [
+            254,
+            252
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "floor",
+        "vanishing": [
+          136,
+          150
+        ]
+      },
+      "strength": 0.8,
+      "spacing": 7
+    }
+  ],
+  "protection": "Original layers, opaque occluders, water, highlight cores, joints and silhouettes.",
+  "hatch_strength": 1.0,
+  "dither_strength": 1.0
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "title": "yeetthatglowstick",
+  "file": "cover-circle.png",
+  "renderer_sha256": "bf4207b6049c250100bfeb3314bd969941910045d7fec680f00527ff0843e5e9",
+  "scene_sha256": "7a204f2fe503d383f91585a55b5fa984879de8559f4688674c8dc2358987506b",
+  "typography_sha256": "0fea035e68b78a3cd8c5714dac66f2ec3660f73d021ab0936bfd6c70c6053810",
+  "circle_design_sha256": "e494efd048c875eca0fcedcc487fde797c18c9e23c6ba73c99b5b84bf62a4979",
+  "export_sha256": "01e00a0f06d297417d91f3e6bb06daeb4e8500929ca8753a036a27867292f7d6",
+  "size": [
+    2048,
+    2048
+  ],
+  "mode": "RGBA",
+  "text_bounds": [
+    {
+      "text": "yeetthatglowstick",
+      "font_size": 144,
+      "placement": "upper_arc",
+      "bounds": [
+        332,
+        49,
+        1712,
+        452
+      ],
+      "baseline_radius": 870.75,
+      "arc_degrees": 94.5224,
+      "edge_clearance_px": 46.1961,
+      "black_rim_clearance_px": 5.1961
+    },
+    {
+      "text": "subwoofer lullabies",
+      "font_size": 60,
+      "placement": "lower_arc",
+      "bounds": [
+        700,
+        1917,
+        1346,
+        2001
+      ],
+      "baseline_radius": 977.25,
+      "arc_degrees": 39.2672,
+      "edge_clearance_px": 46.0079,
+      "black_rim_clearance_px": 5.0079
+    }
+  ]
+}

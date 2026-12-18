@@ -1,0 +1,22 @@
+{
+  "concept": "The bridge that almost was: two weathered masonry halves, a small uncrossable crown gap, pendant wisteria, and a violet mountain ravine at the last golden light.",
+  "alt": "Two richly weathered stone bridge halves reach toward each other above a violet mist-filled gorge. An unmistakable missing center separates their arched masonry. Wisteria and ivy hang below gold-lit coping stones, with a slender waterfall and layered purple mountains far behind. No people or human forms.",
+  "title_position": "bottom",
+  "title_color": "#F1E8EE",
+  "exposure": 0.55,
+  "id": 11,
+  "title": "Almost Us",
+  "color": "#9a88ad",
+  "size": 3000,
+  "engine": "BLENDER_EEVEE_NEXT",
+  "samples": 128,
+  "people": false,
+  "shadow_pool_mb": 1024,
+  "blender_version": "4.5.14 LTS",
+  "source_sha256": {
+    "artlib.py": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de",
+    "render_cover.py": "65a9d091f9e2e9d29cb94fa05163e6c7513e9b1e4530fb6c18ee588ba4ad8777",
+    "scenes_after.py": "bc17309ff149a5720f68f552f3b3710b75225141f055cd0c5bedcaa6275f198a"
+  },
+  "origin": "Original procedural3D artwork; no external photography, stock images or human models."
+}

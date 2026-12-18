@@ -3,13 +3,42 @@
   "baseline_revision": 3,
   "handoff_sha256": "5cb5aab8cfea938caed4423945c97dbc56aadf4b3797baeac340b4a4f227d3d2",
   "recipe": "../../../tools/pixel_cover_scenes.py",
-  "recipe_sha256": "b0a2ffd324f9899034efd1ccbff9cc1d94cf7f9349618e55ab12ed62c4a192e8",
+  "recipe_sha256": "aaecfc5dbb58611dead252fb2ab4073abe9bd1a77d3b8a86f24fdc1249501794",
   "native_pixels": [
     256,
     256
   ],
-  "editable_cells": 458752,
+  "editable_cells": 589824,
   "live_studio_mutated": false,
-  "revision_note": "Removed only decorative droplet pixels from the saved light cel. Original palette, all other pixels and typography preserved; no whole-scene requantization.",
-  "revision_recipe_sha256": "19e8e99a2a3756d963ec0e3b1f6c61382c9113a7c0b63300d97d03d13ca2f5c6"
+  "revision_note": "Dithered continuous-color illumination; corrected object support, perspective, physical contacts and light/reflection placement. Preserved project/layer/frame identity and separate typography.",
+  "previous_source_sha256": "dcf82ba86acad2092187b2d56a253c9e61312fcbc3af1cfb8948a5cc97955d0e",
+  "surface_texture": {
+    "recipe": "../../../tools/cover_texture.py",
+    "recipe_sha256": "80d8a3cb9bbaac81c4eb20af15baadd063ffe540d8cb4204475f781b6b7b461d",
+    "configuration": "texture.json",
+    "configuration_sha256": "029b936fdf32db783964f4ed4783159843594acef7debbf8edb7dadba65cf3e7",
+    "base_content_sha256": "ecbf7e0c59c623bf295980fa5a5c053b17311d522df08b01d42726030fea9f62",
+    "generated_layers_sha256": {
+      "texture-dither": "eb5d88638a5fa79e34e1f61dc554485df1aef3b1ac234eac944a64a5f426f3db",
+      "texture-hatching": "d7353fd3b5cb306a63edb19b631dd69b99a1fab0a54766b3b8f55770f67cba86"
+    },
+    "material_regions": [
+      {
+        "material": "curved outfall inner wall",
+        "eligible": 10624,
+        "hatch_cells": 1485,
+        "dither_cells": 2010
+      },
+      {
+        "material": "outfall metal collar",
+        "eligible": 423,
+        "hatch_cells": 40,
+        "dither_cells": 93
+      }
+    ],
+    "original_art_layers_unchanged": true,
+    "typography_unchanged": true,
+    "live_studio_mutated": false,
+    "note": "Recipe replay is explicit and refuses modified art/effects. Normal export uses saved layers."
+  }
 }

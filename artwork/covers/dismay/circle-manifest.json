@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "title": "dismay",
+  "file": "cover-circle.png",
+  "renderer_sha256": "bf4207b6049c250100bfeb3314bd969941910045d7fec680f00527ff0843e5e9",
+  "scene_sha256": "646c61f8567133a495613b939965134bbe785abacfe1c1c2d80ef82cc1a8790d",
+  "typography_sha256": "cc076cda72033706086ccd31411485c8a474095fb25554ff53fba4aa92ac0aac",
+  "circle_design_sha256": "e494efd048c875eca0fcedcc487fde797c18c9e23c6ba73c99b5b84bf62a4979",
+  "export_sha256": "e378b66ab79fd1c1b353fb5b2f841d44897b9d406ed46b01263fca8654988968",
+  "size": [
+    2048,
+    2048
+  ],
+  "mode": "RGBA",
+  "text_bounds": [
+    {
+      "text": "dismay",
+      "font_size": 144,
+      "placement": "upper_arc",
+      "bounds": [
+        767,
+        55,
+        1289,
+        205
+      ],
+      "baseline_radius": 870.75,
+      "arc_degrees": 33.3609,
+      "edge_clearance_px": 46.0672,
+      "black_rim_clearance_px": 5.0672
+    },
+    {
+      "text": "subwoofer lullabies",
+      "font_size": 60,
+      "placement": "lower_arc",
+      "bounds": [
+        700,
+        1917,
+        1346,
+        2001
+      ],
+      "baseline_radius": 977.25,
+      "arc_degrees": 39.2672,
+      "edge_clearance_px": 46.0079,
+      "black_rim_clearance_px": 5.0079
+    }
+  ]
+}

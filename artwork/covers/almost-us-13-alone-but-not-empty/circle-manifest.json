@@ -1,0 +1,44 @@
+{
+  "title": "Alone, But Not Empty",
+  "renderer": "tools/circular_covers.py",
+  "renderer_sha256": "bf4207b6049c250100bfeb3314bd969941910045d7fec680f00527ff0843e5e9",
+  "scene_sha256": "030ab0c6ffc7cea2f1544149ab80768b72678e6d8034e84d5aa83c3f2e187868",
+  "text_bounds": [
+    {
+      "text": "Alone, But Not Empty",
+      "font_size": 144,
+      "placement": "upper_arc",
+      "bounds": [
+        406,
+        49,
+        1657,
+        375
+      ],
+      "baseline_radius": 879.25,
+      "arc_degrees": 84.5834,
+      "edge_clearance_px": 46.1409,
+      "black_rim_clearance_px": 5.1409
+    },
+    {
+      "text": "SUBWOOFER LULLABIES",
+      "font_size": 60,
+      "placement": "lower_arc",
+      "bounds": [
+        712,
+        1911,
+        1335,
+        2001
+      ],
+      "baseline_radius": 977.25,
+      "arc_degrees": 37.7437,
+      "edge_clearance_px": 46.0202,
+      "black_rim_clearance_px": 5.0202
+    }
+  ],
+  "export_sha256": "70d31164c8b17b9ef5a7e4d0b0b481d1272ddf82458785e9220e3bf3e1c77492",
+  "size": [
+    2048,
+    2048
+  ],
+  "mode": "RGBA"
+}

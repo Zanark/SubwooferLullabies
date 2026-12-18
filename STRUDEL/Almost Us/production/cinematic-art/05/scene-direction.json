@@ -1,0 +1,22 @@
+{
+  "concept": "An open clothbound book releases a curling ivory conversation into amber windowlight.",
+  "alt": "An open, handwritten book on a walnut desk sends curved letters and open envelopes into a luminous spiral, threaded with burgundy silk; a wax seal and brass fountain pen rest beside it. No people.",
+  "title_position": "bottom",
+  "title_color": "#E2D3B5",
+  "exposure": -0.55,
+  "id": 5,
+  "title": "Tell Me Everything",
+  "color": "#e2d3b5",
+  "size": 3000,
+  "engine": "BLENDER_EEVEE_NEXT",
+  "samples": 128,
+  "people": false,
+  "shadow_pool_mb": 1024,
+  "blender_version": "4.5.14 LTS",
+  "source_sha256": {
+    "artlib.py": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de",
+    "render_cover.py": "65a9d091f9e2e9d29cb94fa05163e6c7513e9b1e4530fb6c18ee588ba4ad8777",
+    "scenes_possibility.py": "f4a5f570036fa8b131dacbde109f0b87926297abecec20a1fbff0700ba576523"
+  },
+  "origin": "Original procedural3D artwork; no external photography, stock images or human models."
+}

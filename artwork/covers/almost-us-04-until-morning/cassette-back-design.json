@@ -1,0 +1,33 @@
+{
+  "title": "Until Morning",
+  "size": [
+    3020,
+    1780
+  ],
+  "export": [
+    1510,
+    890
+  ],
+  "layout": "Complete native scene in a feathered central vignette; newly composed tonal atmosphere. No stretch or square center-crop.",
+  "scene_bounds_export": [
+    545,
+    177.5,
+    965,
+    597.5
+  ],
+  "reel_centers_export": [
+    [
+      295,
+      555
+    ],
+    [
+      1215,
+      555
+    ]
+  ],
+  "reel_guard_radius": 240,
+  "typography": "Upper band; no title or focal vignette enters the reel guards or lower mechanism.",
+  "source_scene_sha256": "b246282034fc298722195897389bc8116d6912741f21e637f643d9b4c52e6c9b",
+  "holes": false,
+  "people": false
+}

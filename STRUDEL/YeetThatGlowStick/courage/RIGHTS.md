@@ -1,9 +1,9 @@
 # courage - upload and copyright risk note
 
 **Reviewed:** 2026-09-24  
-**Track:** Legacy headlamp discovery proposal / formerly *A Little More Courage*  
+**Track:** Headlamp discovery / album arrangement / formerly *A Little More Courage*  
 **Source file:** `courage.strudel`  
-**Source SHA-256:** `60eef90044542be4f77a81faaa7e09c41c6c68759e7d5bae47ba7208f765ca6f`
+**Source SHA-256:** `157c5333b0bd08b85b67f753517cf68c7181dede7d09f00dd79d69eb634d183c`
 
 The earlier upgrade sketch imagines a little more confidence, not complete safety.
 

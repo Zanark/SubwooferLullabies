@@ -1,0 +1,28 @@
+{
+  "revision": "cinematic-covers-20261001",
+  "delivery_created": "2026-10-01T10:27:16.021Z",
+  "review_date": "2026-10-01",
+  "reviewer": "Copilot assistant",
+  "method": "Viewed all thirteen actual previews and all thirteen final 1000px review images, the final contact sheet, and desktop/mobile player and gallery screenshots.",
+  "medium": "Original surreal cinematic 3D illustration, not photography.",
+  "human_forms_observed": false,
+  "distinct_subjects_and_compositions": true,
+  "titles_readable_and_uncropped": true,
+  "user_approval": null,
+  "limits": "Assistant visual inspection and successful rendering do not establish the user's subjective wow response or photorealism.",
+  "images": [
+    {"id": 1, "review": "01/review.jpg", "observed": "Dark weathered island house, warm window, moonlit water and layered mountain silhouettes; artificial wire ripples removed."},
+    {"id": 2, "review": "02/review.jpg", "Large mint rotary telephone with raised receiver, detailed dial and coiled cord against defocused rainy city lights."},
+    {"id": 3, "review": "03/review.jpg", "Two ribbed warm lanterns at different heights, modeled blossoms and twilight color separation; no exposed background-plane edge."},
+    {"id": 4, "review": "04/review.jpg", "Enclosed teal diner with two steaming cups, practical wall lamp and rainy skyline; full-resolution shadow-pool failure corrected before promotion."},
+    {"id": 5, "review": "05/review.jpg", "Open book and rising curled letters over dark walnut, narrow warm side light, silk ribbon, wax seal and pen."},
+    {"id": 6, "review": "06/review.jpg", "Curving blue-grey stairways, brass rails and high separated landings over soft mist; opaque rock-like cloud surfaces replaced."},
+    {"id": 7, "review": "07/review.jpg", "Suspended dark grand piano with visible keyboard, strings, open lid, pedals, ribbon and golden rim highlights."},
+    {"id": 8, "review": "08/review.jpg", "Oblique aerial labyrinth with varied blue stone blocks, deep corridors and contrasting small golden center book."},
+    {"id": 9, "review": "09/review.jpg", "Low rail junction, three branching routes, amber signal, storm sky and dark irregular ballast; no train or people."},
+    {"id": 10, "review": "10/review.jpg", "Charcoal folded boat under a dominant silver eclipse; bright rectangular and broad blown-out lamp reflections removed."},
+    {"id": 11, "review": "11/review.jpg", "Separate wisteria-covered stone bridge halves and visible center gap in a violet gorge; final rectangular sky glow removed and re-reviewed."},
+    {"id": 12, "review": "12/review.jpg", "Detailed diagonal sinking key, patina, readable notched wards, bubbles and ribbon; oversized rivet obstruction corrected."},
+    {"id": 13, "review": "13/review.jpg", "Asymmetric leafy tree, planted limestone headland and pale sunrise over mint mist; no floating toy-island base or title/canopy collision."}
+  ]
+}

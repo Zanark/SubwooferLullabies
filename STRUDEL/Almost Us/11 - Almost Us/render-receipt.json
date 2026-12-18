@@ -1,0 +1,18 @@
+{
+  "peak": 0.5440647006034851,
+  "rms": 0.033249103702109185,
+  "frames": 9792000,
+  "sampleRate": 48000,
+  "nonfinite": 0,
+  "events": 733,
+  "title": "Almost Us",
+  "seconds": 204,
+  "rendered_at": "2026-10-12T21:18:54.464Z",
+  "file": "11 - Almost Us.wav",
+  "score_sha256": "6128d7b0c46096e81d9b629bb28c1a675710d68a7d8001135aacf678ad27ffef",
+  "engine_sha256": "f2cdd64fd9295b482f5ae6f89d6b4f35be9d1aa1ec09e2016726d2d86f3ebb2e",
+  "bank_sha256": "a4ebea273902d44c5dee72f9e77a79e5a0337fe77f5747a500d590d906978c5c",
+  "wav_sha256": "6582fe07d63d0b8516d4443313b8e9696bcbbac66e27e55d3e90c5ab4618aad1",
+  "engine": "@strudel/core1.2.6 + superdough1.3.0",
+  "render": "Finite Strudel Haps through SuperDough, chunked48kHz stereo OfflineAudioContext; deterministic Web Audio room sends; no compressor/limiter."
+}

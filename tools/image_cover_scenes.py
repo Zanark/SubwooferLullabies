@@ -1,8 +1,9 @@
 """Original, typography-free cover illustrations; Pillow and NumPy only.
 
-The piano is an authored, lit three-dimensional mesh with a reflected floor
-pass. The vinyl is an analytic shaded surface with individually drawn grooves
-and a continuously curved light sculpture. Neither scene reads source images.
+The piano is an authored, lit three-dimensional mesh. The vinyl is an analytic
+shaded surface in a supported light installation. Shadows and floor reflections
+are illustrative approximations, not a physical simulation. Neither scene reads
+source images.
 """
 
 from __future__ import annotations
@@ -20,9 +21,13 @@ def _unit(vector):
     return vector / np.linalg.norm(vector, axis=-1, keepdims=True).clip(1e-8)
 
 
-def _rgb_image(array):
+def _rgb_image(array, dither_seed=None):
+    if dither_seed is not None:
+        # Sub-code-value noise prevents quantization contours, not a grain effect.
+        array += np.random.default_rng(dither_seed).uniform(
+            -.5, .5, (*array.shape[:2], 1)).astype(np.float32)
     np.clip(array, 0, 255, out=array)
-    return Image.fromarray(array.astype(np.uint8), "RGB")
+    return Image.fromarray(np.rint(array).astype(np.uint8), "RGB")
 
 
 def _screen(base, light, strength=1.0):
@@ -104,12 +109,19 @@ class _Piano:
     VIEW = _unit((.384, -.686, .617))
     KEY_LIGHT = _unit((-.55, -.30, 1))
     RIM_LIGHT = _unit((.65, .75, .8))
+    LID_ANGLE = .46
+    FEET = ((-.84, .10), (.84, .12), (-.53, 2.23))
 
     def __init__(self, size):
         self.size = size
         self.faces = []
         self.center = np.array((.415, .676))
         self.scale = .151
+        mask = Image.new("L", (512, 512))
+        points = (_outline() + (1.10, .10)) / (2.20, 2.80) * 511
+        ImageDraw.Draw(mask).polygon([tuple(p) for p in points], fill=255)
+        self.lid_shadow = np.asarray(mask.filter(ImageFilter.GaussianBlur(7)),
+                                     dtype=np.float32) / 255
 
     def project(self, vertices):
         vertices = np.asarray(vertices)
@@ -155,6 +167,8 @@ class _Piano:
             j = (i + 1) % sides
             self.face([first[i], first[j], second[j], second[i]], color, gloss,
                       [normals[i], normals[j], normals[j], normals[i]])
+        self.face(first[::-1], color, gloss)
+        self.face(second, color, gloss)
 
     def shell(self, outline, bottom, top, color, gloss=.5, transform=None):
         midpoint = outline.mean(axis=0)
@@ -184,12 +198,21 @@ class _Piano:
                              np.linspace(2.10, .92, 31)):
             self.tube((x, .20, 1.315), (x * .8 - .06, length, 1.315),
                       .0024, (156, 151, 104), .7, sides=4)
+        self.box((-.89, .182, 1.299), (.53, .218, 1.315), brass, .35)
+        self.tube((-.74, 2.10, 1.307), (.324, .92, 1.307),
+                  .015, brass, .4, sides=8)
         for a, b in (((-.78, .19), (-.72, 2.25)),
                      ((-.19, .18), (-.32, 2.37)),
                      ((.52, .20), (.36, 1.53))):
             self.tube((*a, 1.34), (*b, 1.34), .026, brass, .55, sides=8)
+            for x, y in (a, b):
+                self.box((x - .040, y - .038, 1.296),
+                        (x + .040, y + .038, 1.341), brass, .35)
         self.tube((-.89, 1.96, 1.33), (.34, 1.77, 1.33),
                   .027, (101, 93, 55), .4)
+        for x, y in ((-.89, 1.96), (.34, 1.77)):
+            self.box((x - .036, y - .032, 1.296),
+                    (x + .036, y + .032, 1.331), brass, .35)
         self.box((-.91, -.09, 1.292), (.90, .09, 1.37), ebony, .7)
         self.box((-.965, -.37, 1.035), (.965, .015, 1.13), ebony, .8)
         self.box((-.968, -.39, 1.025), (.968, -.355, 1.07), rim, .8)
@@ -210,11 +233,11 @@ class _Piano:
                 self.box((x + width * .70, -.207, 1.154),
                          (x + width * 1.29, -.035, 1.196),
                          (9, 20, 23), .8)
-        for x, y in ((-.84, .10), (.84, .12), (-.53, 2.23)):
+        for x, y in self.FEET:
             self.tube((x, y, .065), (x, y, 1.065), .039, ebony, .85,
                       end_radius=.074, sides=12)
             self.tube((x, y, .064), (x, y, .12), .043, brass, .65)
-            self.tube((x - .045, y, .038), (x + .045, y, .038),
+            self.tube((x - .045, y, .037), (x + .045, y, .037),
                       .037, (71, 76, 59), .55, sides=12)
         for x in (-.23, .23):
             self.tube((x, .035, .33), (x * 1.1, .05, 1.045),
@@ -222,8 +245,10 @@ class _Piano:
         self.box((-.27, -.02, .27), (.27, .08, .34), ebony, .65)
         for x in (-.16, 0, .16):
             self.box((x - .036, -.22, .235), (x + .036, .06, .265), brass, .7)
+            self.tube((x, .045, .257), (x, .045, 1.045),
+                      .008, brass, .5, sides=8)
 
-        angle = .46
+        angle = self.LID_ANGLE
 
         def open_lid(vertices):
             out = vertices.copy()
@@ -235,18 +260,59 @@ class _Piano:
         lid = contour.copy()
         lid[:, 1] += .045
         self.shell(lid, 1.37, 1.416, (18, 47, 50), .93, open_lid)
-        # A fine brass hinge and a physically connected prop keep the lid readable.
+        # The hinge rail bridges the former air gap between the case and lid.
+        self.box((-1.018, .105, 1.26), (-.967, 2.065, 1.390), ebony, .65)
         self.tube((-1, .14, 1.39), (-1, 2.05, 1.39), .012, brass, .7)
+        for y in (.22, .96, 1.86):
+            self.box((-1.018, y - .05, 1.325), (-.963, y + .05, 1.391),
+                     brass, .5)
         upper = open_lid(np.array([[.40, .76, 1.37]], dtype=np.float32))[0]
         self.tube((.60, .76, 1.31), upper, .017, (116, 116, 79), .65)
+        self.box((.566, .726, 1.29), (.634, .794, 1.332), brass, .4)
+        self.tube(upper - (0, .032, 0), upper + (0, .032, 0),
+                  .024, brass, .5)
         return self
+
+    def lid_visibility(self, world):
+        tangent = math.tan(self.LID_ANGLE)
+        light = self.KEY_LIGHT
+        distance = (1.37 + tangent * (world[:, 0] + 1) - world[:, 2])
+        distance /= light[2] - tangent * light[0]
+        hit = world + distance[:, None] * light
+        x = -1 + (hit[:, 0] + 1) / math.cos(self.LID_ANGLE)
+        y = hit[:, 1] - .045
+        u = np.clip((x + 1.10) / 2.20 * 511, 0, 511)
+        v = np.clip((y + .10) / 2.80 * 511, 0, 511)
+        left, top = u.astype(int), v.astype(int)
+        right, bottom = np.minimum(left + 1, 511), np.minimum(top + 1, 511)
+        fx, fy = u - left, v - top
+        coverage = ((1 - fx) * (1 - fy) * self.lid_shadow[top, left] +
+                    fx * (1 - fy) * self.lid_shadow[top, right] +
+                    (1 - fx) * fy * self.lid_shadow[bottom, left] +
+                    fx * fy * self.lid_shadow[bottom, right])
+        return 1 - .82 * coverage * (distance > .055)
+
+    def ground_shadow(self):
+        shadow = Image.new("RGBA", (self.size, self.size))
+        draw = ImageDraw.Draw(shadow)
+        for vertices, *_ in self.faces:
+            ground = vertices.copy()
+            ground[:, :2] -= (ground[:, 2:3] *
+                             self.KEY_LIGHT[:2] / self.KEY_LIGHT[2])
+            ground[:, 2] = 0
+            draw.polygon([tuple(p) for p in self.project(ground)],
+                         fill=(0, 6, 10, 72))
+        return shadow.filter(ImageFilter.GaussianBlur(self.size * .013))
 
     def render(self, mirrored=False):
         n = self.size
         pixels = np.zeros((n, n, 4), dtype=np.uint8)
         depths = np.full((n, n), -np.inf, dtype=np.float32)
-        half_key = _unit(self.KEY_LIGHT + self.VIEW)
-        half_rim = _unit(self.RIM_LIGHT + self.VIEW)
+        lighting_view = self.VIEW.copy()
+        if mirrored:
+            lighting_view[2] *= -1
+        half_key = _unit(self.KEY_LIGHT + lighting_view)
+        half_rim = _unit(self.RIM_LIGHT + lighting_view)
         for source, normals, color, gloss in self.faces:
             vertices = source.copy()
             if mirrored:
@@ -279,14 +345,17 @@ class _Piano:
                 continue
             weights = np.stack((w0[keep], w1[keep], w2[keep]), axis=1)
             normal = _unit(weights @ normals)
-            view_dot = normal @ self.VIEW
+            view_dot = normal @ lighting_view
             normal[view_dot < 0] *= -1
             diffuse = np.maximum(normal @ self.KEY_LIGHT, 0)
             backlight = np.maximum(normal @ self.RIM_LIGHT, 0)
-            fresnel = (1 - np.abs(normal @ self.VIEW)) ** 3
+            fresnel = (1 - np.abs(normal @ lighting_view)) ** 3
             spec = np.maximum(normal @ half_key, 0) ** (16 + 105 * gloss)
             edge_spec = np.maximum(normal @ half_rim, 0) ** 42
             world = weights @ source
+            visibility = self.lid_visibility(world)
+            diffuse *= visibility
+            spec *= visibility
             reflected_beam = np.exp(-((world[:, 0] + .43 * world[:, 1] - .20) / .30) ** 2)
             result = color * (.35 + .72 * diffuse[:, None] + .21 * backlight[:, None])
             result += np.array((56, 115, 110)) * (
@@ -296,7 +365,7 @@ class _Piano:
             # Refracted light gently modulates the polished surfaces.
             caustic = np.maximum(0, np.cos(world[:, 0] * 8 + world[:, 1] * 5
                                          + .8 * np.sin(world[:, 1] * 7))) ** 20
-            result += caustic[:, None] * np.array((5, 11, 9))
+            result += (caustic * visibility)[:, None] * np.array((5, 11, 9))
             target = pixels[ymin:ymax + 1, xmin:xmax + 1]
             target[keep, :3] = np.clip(result, 0, 255).astype(np.uint8)
             target[keep, 3] = 255
@@ -330,7 +399,7 @@ def _underwater_tile(n, start, end):
     field += caustics[..., None] * (8, 22, 20)
     surface = np.exp(-((y - .13 - .005 * np.sin(11 * x)) / .035) ** 2)
     field += surface[..., None] * (1, 4, 5)
-    return np.clip(field, 0, 255).astype(np.uint8)
+    return np.asarray(_rgb_image(field, dither_seed=23171 + start))
 
 
 def _underwater_background(n):
@@ -347,22 +416,20 @@ def _serenity(n, rng):
     reflection = piano.render(mirrored=True)
     alpha = np.asarray(reflection.getchannel("A"), dtype=np.float32)
     yy = np.arange(n, dtype=np.float32)[:, None] / n
-    alpha *= .28 * np.exp(-np.maximum(yy - .65, 0) * 17)
+    # The silty floor has only a subdued, rough reflected contribution.
+    alpha *= .10 * np.exp(-np.maximum(yy - .65, 0) * 17)
     reflection.putalpha(Image.fromarray(alpha.astype(np.uint8), "L"))
-    image.alpha_composite(reflection.filter(ImageFilter.GaussianBlur(n * .0024)))
+    image.alpha_composite(reflection.filter(ImageFilter.GaussianBlur(n * .0045)))
+    image.alpha_composite(piano.ground_shadow())
     shadows = Image.new("RGBA", (n, n))
     draw = ImageDraw.Draw(shadows)
-    for x, y, radius in ((-.84, .10, .13), (.84, .12, .14), (-.53, 2.23, .13)):
+    for x, y in piano.FEET:
         point = piano.project([[x, y, 0]])[0]
-        draw.ellipse((point[0] - n * radius * .4, point[1] - n * .008,
-                      point[0] + n * radius * .4, point[1] + n * .008),
-                     fill=(0, 7, 11, 175))
-    image.alpha_composite(shadows.filter(ImageFilter.GaussianBlur(n * .006)))
-    broad_shadow = Image.new("RGBA", (n, n))
-    ImageDraw.Draw(broad_shadow).ellipse(
-        (n * .24, n * .61, n * .74, n * .715), fill=(0, 7, 10, 105))
-    image.alpha_composite(broad_shadow.filter(ImageFilter.GaussianBlur(n * .022)))
-    del reflection, alpha, shadows, broad_shadow
+        draw.ellipse((point[0] - n * .013, point[1] - n * .003,
+                      point[0] + n * .013, point[1] + n * .003),
+                     fill=(0, 5, 8, 200))
+    image.alpha_composite(shadows.filter(ImageFilter.GaussianBlur(n * .0028)))
+    del reflection, alpha, shadows
     image.alpha_composite(piano.render())
 
     particles = Image.new("RGBA", (n, n))
@@ -419,19 +486,20 @@ def _colored_curve(canvas, points, colors, width):
     canvas.paste(Image.fromarray(pixels, "RGB"))
 
 
-def _pulse(n, reflected=False):
-    t = np.linspace(0, 1, 1600, dtype=np.float32)
+def _pulse_height(t):
     envelope = np.maximum(np.sin(np.pi * t), 0) ** 1.3
-    x = .155 + .69 * t
     y = .471 - .115 * np.sin(t * np.pi * 5.4 - .45) * envelope
     y -= .035 * np.sin(t * np.pi)
-    if reflected:
-        y = .677 + (.65 - y) * .24
+    return y
+
+
+def _pulse(n):
+    t = np.linspace(0, 1, 1600, dtype=np.float32)
+    x = .155 + .69 * t
+    y = _pulse_height(t)
     colors = np.empty((len(t), 3))
     for c, values in enumerate(((66, 182, 255), (220, 142, 118), (227, 226, 139))):
         colors[:, c] = np.interp(t, (0, .52, 1), values)
-    taper = np.minimum(np.clip(t / .06, 0, 1), np.clip((1 - t) / .06, 0, 1))
-    colors *= (.20 + .80 * taper ** .5)[:, None]
     return t, np.column_stack((x, y)) * n, colors
 
 
@@ -447,7 +515,7 @@ def _vinyl_tile(n, start, end):
     field += cyan[..., None] * (0, 18, 25)
     floor = np.exp(-(((x - .5) / .34) ** 2 + ((y - .684) / .054) ** 2))
     field += floor[..., None] * (27, 9, 31)
-    image = _rgb_image(field)
+    image = _rgb_image(field, dither_seed=8741 + start)
     del field, purple, coral, cyan, floor
 
     # The slight shear and squash make the record a physical inclined disc.
@@ -457,21 +525,22 @@ def _vinyl_tile(n, start, end):
     u = (x - cx) - shear * v
     r = np.sqrt((u / .90) ** 2 + v ** 2) / radius
     angle = np.arctan2(v, u / .90)
-    halo = np.exp(-((r - 1.005) / .060) ** 2)
+    halo = np.exp(-((r - 1.005) / .055) ** 2)
     bloom = np.zeros((end - start, n, 3), dtype=np.float32)
-    mix = (.5 + .5 * np.sin(angle - .5))[..., None]
+    mix = (.5 + .5 * np.cos(angle))[..., None]
     edge_color = (np.array((53, 214, 226), dtype=np.float32) * (1 - mix)
                   + np.array((255, 109, 139), dtype=np.float32) * mix)
-    bloom += halo[..., None] * edge_color * .44
+    bloom += halo[..., None] * edge_color * .07
     glow = _rgb_image(bloom)
-    del bloom, halo, x, y, u, v
+    del bloom, halo, u, v
 
     disc = np.empty((end - start, n, 3), dtype=np.float32)
     disc[:] = (8, 11, 22)
     broad_sheen = np.maximum(0, np.cos(angle + 2.0)) ** 10
     second_sheen = np.maximum(0, np.cos(angle - .90)) ** 14
-    grooves = .5 + .5 * np.sin(r * 2 * np.pi * 176 + .24 * np.sin(angle * 2))
-    disc += (3 + grooves[..., None] * 9) * np.array((.75, .74, 1), dtype=np.float32)
+    # A continuous spiral, rather than separate embossed concentric light rings.
+    grooves = .5 + .5 * np.sin(r * 2 * np.pi * 176 - angle)
+    disc += (3 + grooves[..., None] * 5) * np.array((.75, .74, 1), dtype=np.float32)
     disc += broad_sheen[..., None] * np.array((25, 91, 92), dtype=np.float32) * (.2 + .8 * grooves[..., None])
     disc += second_sheen[..., None] * np.array((93, 34, 58), dtype=np.float32) * (.25 + .75 * grooves[..., None])
     for track in (.324, .431, .547, .679, .803, .914):
@@ -482,7 +551,7 @@ def _vinyl_tile(n, start, end):
     spectral = (.5 + .5 * np.sin(18 * r + 2 * angle))[..., None]
     disc += broad_sheen[..., None] * spectral * np.array((19, 7, 27), dtype=np.float32)
     rim = np.exp(-((r - .989) / .008) ** 2)
-    disc += edge_color * rim[..., None] * 1.05
+    disc += edge_color * rim[..., None] * .52
     inner_rim = np.exp(-((r - .971) / .0028) ** 2)
     disc += inner_rim[..., None] * np.array((41, 79, 84), dtype=np.float32)
     label = r < .255
@@ -493,6 +562,13 @@ def _vinyl_tile(n, start, end):
     label_color += np.exp(-((r[label] - .146) / .0025) ** 2)[..., None] * np.array((26, 21, 28), dtype=np.float32)
     disc[label] = label_color
     del label_color, label
+    pulse_t = np.clip((x - .155) / .69, 0, 1)
+    distance = y - _pulse_height(pulse_t)
+    bounce = np.exp(-(distance / .036) ** 2)
+    bounce_color = np.empty_like(disc)
+    for c, values in enumerate(((66, 182, 255), (220, 142, 118), (227, 226, 139))):
+        bounce_color[..., c] = np.interp(pulse_t, (0, .52, 1), values)
+    disc += bounce[..., None] * bounce_color * .065
     disc[r < .028] = (4, 8, 16)
     spindle_rim = np.exp(-((r - .033) / .008) ** 2)
     disc += spindle_rim[..., None] * np.array((81, 107, 104), dtype=np.float32)
@@ -500,6 +576,64 @@ def _vinyl_tile(n, start, end):
     disc_image.putalpha(Image.fromarray(
         np.clip((1.003 - r) * n * radius * 255, 0, 255).astype(np.uint8), "L"))
     return image, glow, disc_image
+
+
+def _installation_mounts(n):
+    """Front-elevation hardware: rear spindle stand and two front tube terminals."""
+    layer = Image.new("RGBA", (n, n))
+    draw = ImageDraw.Draw(layer)
+
+    def polygon(points, color):
+        draw.polygon([(round(x * n), round(y * n)) for x, y in points], fill=color)
+
+    def line(points, color, width):
+        draw.line([(round(x * n), round(y * n)) for x, y in points],
+                  fill=color, width=max(1, round(width * n)))
+
+    polygon(((.158, .677), (.860, .677), (.860, .697), (.158, .697)),
+            (17, 15, 28, 255))
+    polygon(((.185, .656), (.824, .656), (.860, .677), (.158, .677)),
+            (35, 29, 45, 255))
+    polygon(((.824, .656), (.860, .677), (.860, .697), (.824, .676)),
+            (24, 18, 34, 255))
+    line(((.158, .677), (.860, .677)), (56, 49, 68, 255), .001)
+    line(((.185, .656), (.824, .656)), (43, 38, 57, 255), .0007)
+    # The record is secured through its spindle, not balanced on its thin edge.
+    polygon(((.500, .425), (.520, .425), (.548, .665), (.521, .668)),
+            (24, 29, 39, 255))
+    line(((.500, .425), (.521, .666)), (58, 95, 105, 255), .0012)
+    polygon(((.496, .661), (.549, .657), (.576, .670), (.518, .676)),
+            (43, 42, 54, 255))
+    for x, foot in ((.155, .173), (.845, .840)):
+        line(((foot, .672), (x, .471)), (24, 30, 43, 255), .0055)
+        line(((foot - .0014, .671), (x - .0014, .471)),
+             (54, 86, 102, 255) if x < .5 else (96, 57, 79, 255), .001)
+        draw.ellipse(((foot - .013) * n, .666 * n,
+                      (foot + .013) * n, .678 * n), fill=(45, 43, 59, 255))
+        draw.rounded_rectangle(((x - .008) * n, .4665 * n,
+                                (x + .008) * n, .4755 * n),
+                               radius=n * .003, fill=(46, 49, 63, 255))
+        line(((x - .007, .468), (x + .007, .468)),
+             (96, 134, 146, 255) if x < .5 else (153, 99, 112, 255), .0008)
+    for x, y in ((.198, .667), (.807, .667), (.529, .665)):
+        draw.ellipse(((x - .0023) * n, (y - .0012) * n,
+                      (x + .0023) * n, (y + .0012) * n),
+                     fill=(88, 80, 97, 255))
+        line(((x - .0012, y), (x + .0012, y)), (17, 18, 29, 255), .0005)
+    return layer
+
+
+def _floor_reflection(layer, n):
+    # Reflect the complete front-elevation installation at its contact plane.
+    # Roughness/falloff are art-directed; no compressed duplicate ellipse is used.
+    reflected = Image.new("RGBA", (n, n))
+    reflected.alpha_composite(layer.transpose(Image.Transpose.FLIP_TOP_BOTTOM),
+                              (0, round((2 * .697 - 1) * n)))
+    yy = np.arange(n, dtype=np.float32)[:, None] / n
+    fade = .27 * np.exp(-np.maximum(yy - .697, 0) * 22) * (yy >= .697)
+    alpha = np.asarray(reflected.getchannel("A"), dtype=np.float32) * fade
+    reflected.putalpha(Image.fromarray(alpha.astype(np.uint8), "L"))
+    return reflected.filter(ImageFilter.GaussianBlur(n * .0028))
 
 
 def _euphoria(n, rng):
@@ -513,69 +647,44 @@ def _euphoria(n, rng):
         disc_image.paste(disc_tile, (0, start))
     image = _screen(image, glow.filter(ImageFilter.GaussianBlur(n * .009)))
     del glow, background_tile, glow_tile, disc_tile
-    # A dark material thickness is visible underneath the bright machined edge.
+    installation = _installation_mounts(n)
     thickness = Image.new("RGBA", (n, n))
-    edge = disc_image.copy()
-    edge.putalpha(edge.getchannel("A").point(lambda value: int(value * .85)))
+    edge = Image.new("RGBA", (n, n), (8, 13, 24, 0))
+    edge.putalpha(disc_image.getchannel("A"))
     thickness.alpha_composite(edge, (round(n * .003), round(n * .005)))
-    image = image.convert("RGBA")
-    image.alpha_composite(thickness)
-    image.alpha_composite(disc_image)
+    installation.alpha_composite(thickness)
+    installation.alpha_composite(disc_image)
+    draw = ImageDraw.Draw(installation)
+    draw.ellipse((n * .5035, n * .430, n * .5165, n * .444),
+                 fill=(41, 49, 59, 255), outline=(106, 137, 144, 255),
+                 width=max(1, round(n * .001)))
+    draw.line((n * .507, n * .439, n * .513, n * .435),
+              fill=(10, 17, 28, 255), width=max(1, round(n * .0012)))
     del disc_image, thickness, edge
-
-    reflection = Image.new("RGB", (n, n))
-    t, reflected_points, colors = _pulse(n, reflected=True)
-    colors *= np.exp(-np.maximum(reflected_points[:, 1] / n - .68, 0)[:, None] * 16) * .35
-    _colored_curve(reflection, reflected_points, colors, n * .0038)
-    a = np.linspace(0, 2 * np.pi, 750)
-    reflected_ring = np.column_stack((.510 + .187 * np.cos(a),
-                                      .679 + .021 * np.sin(a))) * n
-    ring_colors = np.empty((len(a), 3))
-    for c, pair in enumerate(((18, 65), (58, 20), (70, 51))):
-        ring_colors[:, c] = pair[0] + (pair[1] - pair[0]) * (.5 + .5 * np.cos(a))
-    _colored_curve(reflection, reflected_ring, ring_colors, n * .002)
-    image = _screen(image, reflection.filter(ImageFilter.GaussianBlur(n * .008)))
-    floor_lines = Image.new("RGB", (n, n))
-    draw = ImageDraw.Draw(floor_lines)
-    for i in range(30):
-        yy = rng.uniform(.665, .757)
-        half = rng.uniform(.003, .060)
-        xx = rng.normal(.51, .115)
-        strength = max(0, 1 - (yy - .665) / .095)
-        color = tuple(int(v * strength) for v in (31, 15, 42))
-        draw.line((n * (xx - half), yy * n, n * (xx + half), yy * n),
-                  fill=color, width=max(1, round(n * rng.uniform(.0005, .0015))))
-    image = _screen(image, floor_lines.filter(ImageFilter.GaussianBlur(n * .0012)))
-    del reflection, floor_lines
 
     t, points, colors = _pulse(n)
     outer = Image.new("RGB", (n, n))
     core = Image.new("RGB", (n, n))
-    # Close parallel trajectories give the light a silk-ribbon material.
-    for phase, opacity, offset in ((-.10, .32, -.009), (.075, .26, .008)):
-        thread = points.copy()
-        thread[:, 1] += n * (offset * np.sin(np.pi * t) +
-                             .004 * np.sin(t * np.pi * 5.4 + phase))
-        _colored_curve(outer, thread, colors * opacity, n * .0008)
-    _colored_curve(outer, points, colors * .90, n * .0045)
+    # One rigid light tube is consistently in front of the record and its hub.
+    _colored_curve(outer, points, colors * .90, n * .0042)
     core_colors = colors * .58 + 106
-    core_colors *= np.clip(np.sin(np.pi * t) * 9, 0, 1)[:, None] ** .3
     _colored_curve(core, points, core_colors, n * .00155)
+    tube = _screen(outer, core).convert("RGBA")
+    tube.putalpha(Image.fromarray(np.max(np.asarray(outer), axis=2), "L"))
+    installation.alpha_composite(tube)
+
+    image = image.convert("RGBA")
+    image.alpha_composite(_floor_reflection(installation, n))
+    contact = Image.new("RGBA", (n, n))
+    ImageDraw.Draw(contact).polygon(
+        [(n * x, n * y) for x, y in ((.151, .695), (.864, .695),
+                                    (.880, .709), (.139, .709))],
+        fill=(2, 3, 9, 145))
+    image.alpha_composite(contact.filter(ImageFilter.GaussianBlur(n * .005)))
+    image.alpha_composite(installation)
     image = _glow(image, outer, ((n * .024, .32), (n * .008, .57), (n * .0028, .65)))
     image = _screen(image, core)
-    del outer, core
-
-    # Restrained elliptical echoes continue the musical movement into space.
-    orbit = Image.new("RGB", (n, n))
-    a = np.linspace(.08, 1.03 * np.pi, 500)
-    orbit_points = np.column_stack((
-        .504 + .277 * np.cos(a),
-        .445 + .071 * np.sin(a) - .051 * np.cos(a),
-    )) * n
-    orbit_colors = np.tile((87., 59., 124.), (len(a), 1))
-    orbit_colors *= np.sin(np.linspace(0, np.pi, len(a)))[:, None] ** .65
-    _colored_curve(orbit, orbit_points, orbit_colors, n * .00065)
-    image = _glow(image, orbit, ((n * .0035, .4),))
+    del outer, core, tube, installation, contact
     dust = Image.new("RGBA", (n, n))
     draw = ImageDraw.Draw(dust)
     for i in range(24):
@@ -606,8 +715,13 @@ def _finish(image, size, rng, title):
         bottom = bottom * bottom * (3 - 2 * bottom)
         array *= 1 - bottom[..., None] * .85
         array += target * bottom[..., None] * .85
-        array += rng.normal(0, .46, (end - start, size, 1)).astype(np.float32)
-        result[start:end] = np.clip(array, 0, 255).astype(np.uint8)
+        # Dither only low-contrast tonal regions, never stipple object edges.
+        difference = np.max(np.abs(np.diff(array, axis=1, prepend=array[:, :1])), axis=2)
+        vertical = np.max(np.abs(np.diff(array, axis=0, prepend=array[:1])), axis=2)
+        smooth = np.maximum(difference, vertical) < 1.5
+        array += (rng.uniform(-.5, .5, (end - start, size, 1)) *
+                  smooth[..., None]).astype(np.float32)
+        result[start:end] = np.rint(np.clip(array, 0, 255)).astype(np.uint8)
     return Image.fromarray(result, "RGB")
 
 

@@ -1,6 +1,8 @@
-// YEET THAT GLOW STICK - "Under the Grates: Waiting at the Door"
-// 32-bar main-menu arrangement of the tune you liked. 92 BPM, 83.478 seconds.
-// Quick preview export: cycles 0-32, 48000 Hz, Multi Channel Orbits OFF.
+// anticipation - YEET THAT GLOW STICK main menu.
+// Former working title: "Under the Grates: Waiting at the Door".
+// 48-bar release arrangement at 92 BPM: 125.217391 seconds.
+// Export: cycles 0-48, 48000 Hz, Multi Channel Orbits OFF.
+// The authored form loops; do not restart the shared bed during a handoff.
 // Loop/stem preparation and the Unity handoff: MENU_LEVEL01_TRANSITION.txt.
 
 // Single quotes keep these selectors as JavaScript strings, not mini-notation.
@@ -9,7 +11,7 @@ const render = 'full'; // 'full', 'shared', 'menu-layer', or 'level1-layer'
 const transitionAt = 7.375; // Handoff preview only: any cycle, even mid-beat.
 const transitionCycles = 2; // 5.217-second transition; the score never restarts.
 
-// Shared score is intentionally identical in both standalone, paste-ready files.
+// Shared phrases/transport match Level 1; this file retains its saved menu water mix.
 setcpm(92 / 4);
 
 if (!['menu', 'level1', 'handoff'].includes(mode)) {
@@ -60,12 +62,27 @@ const breathingRoom = note(`<
   [a4 ~ ~ ~ ~ c#5 e5 ~]
 >`);
 
-// A / reply / A / lift / echo space / reply / lift / home: eight four-bar chapters.
+const suspendedQuestion = note(`<
+  [a4 ~ d5 ~ e5 ~ f5 ~]
+  [d5 ~ f5 ~ ~ bb4 a4 ~]
+  [bb4 ~ d5 ~ ~ c5 g4 ~]
+  [e5 ~ ~ c#5 ~ bb4 a4 ~]
+>`);
+
+const patientReply = note(`<
+  [f5 ~ e5 d5 ~ a4 d5 ~]
+  [d5 ~ bb4 ~ f5 ~ d5 ~]
+  [d5 ~ c5 bb4 ~ g4 bb4 ~]
+  [a4 ~ c#5 ~ e5 ~ ~ ~]
+>`);
+
+// Preserve bars 1-32, then question / echo space / patient answer / home.
 const melody = arrange(
   [4, theme], [4, reply], [4, theme], [4, lift],
-  [4, breathingRoom], [4, reply], [4, lift], [4, theme]
+  [4, breathingRoom], [4, reply], [4, lift], [4, theme],
+  [4, suspendedQuestion], [4, breathingRoom], [4, patientReply], [4, theme]
 );
-const melodyGain = "<0.12 0.105 0.12 0.075 0.085 0.105 0.075 0.12>/4";
+const melodyGain = "<0.12 0.105 0.12 0.075 0.085 0.105 0.075 0.12 0.1 0.085 0.105 0.12>/4";
 
 // This entire bed, especially orbit 3's echoes, continues unchanged into Level 1.
 const shared = stack(
@@ -102,14 +119,21 @@ const shared = stack(
     .room(0.6).roomsize(2).roomfade(0.1)
 );
 
-// Menu-only upper answer. Silent for the first eight bars so the old tune leads.
-const menuLayer = note(`<
+// Menu-only upper answers leave the question and echo-space chapters uncovered.
+const menuAnswer = note(`<
   [~ ~ a5 ~ ~ d6 ~ ~]
   [~ ~ f5 ~ ~ bb5 ~ ~]
   [~ ~ d5 ~ ~ g5 ~ ~]
   [~ ~ e5 ~ ~ a5 ~ ~]
->`)
-  .mask("<0!8 1!8 0!8 1!8>")
+>`);
+const menuReflection = note(`<
+  [~ ~ f5 ~ ~ a5 ~ ~]
+  [~ ~ d5 ~ ~ f5 ~ ~]
+  [~ ~ bb4 ~ ~ d5 ~ ~]
+  [~ ~ c#5 ~ ~ e5 ~ ~]
+>`);
+const menuLayer = arrange([40, menuAnswer], [4, menuReflection], [4, menuAnswer])
+  .mask("<0!8 1!8 0!8 1!8 0!8 1!8>")
   .sound("triangle")
   .attack(0.02).decay(0.18).sustain(0).release(0.16)
   .clip(0.65).lpf(2800).gain(0.035)
@@ -129,10 +153,17 @@ const rememberedPath = note(`<
   [g3 ~ a3 bb3 ~ d4 ~ bb3]
   [a3 ~ e4 ~ c#4 ~ a3 ~]
 >`);
+const smallSteps = note(`<
+  [~ a3 ~ d4 ~ e4 d4 ~]
+  [~ f3 ~ bb3 ~ d4 ~ ~]
+  [~ g3 ~ bb3 ~ a3 g3 ~]
+  [~ a3 ~ c#4 ~ e4 ~ ~]
+>`);
 const level1Layer = stack(
   arrange(
     [4, unsureFooting], [4, silence], [4, rememberedPath], [4, unsureFooting],
-    [4, silence], [4, rememberedPath], [4, unsureFooting], [4, silence]
+    [4, silence], [4, rememberedPath], [4, unsureFooting], [4, silence],
+    [4, smallSteps], [4, silence], [4, rememberedPath], [4, unsureFooting]
   )
     .sound("triangle").fm(0.5).fmh(2)
     .attack(0.018).decay(0.14).sustain(0).release(0.1)
@@ -140,7 +171,7 @@ const level1Layer = stack(
     .orbit(5).delay(0).room(0.12).roomsize(1).roomfade(0.1),
 
   note("<[d3,a3] [bb2,f3] [g2,d3] [a2,e3]>")
-    .mask("<1 0 1 0>/4")
+    .mask("<1 0 1 0 1 0 1 0 0 1 1 0>/4")
     .sound("sine")
     .attack(0.2).decay(0.3).sustain(0.12).release(0.25)
     .clip(0.6).gain(0.028)

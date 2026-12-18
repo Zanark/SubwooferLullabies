@@ -3,11 +3,48 @@
   "baseline_revision": 3,
   "handoff_sha256": "5cb5aab8cfea938caed4423945c97dbc56aadf4b3797baeac340b4a4f227d3d2",
   "recipe": "../../../tools/pixel_cover_scenes.py",
-  "recipe_sha256": "b0a2ffd324f9899034efd1ccbff9cc1d94cf7f9349618e55ab12ed62c4a192e8",
+  "recipe_sha256": "aaecfc5dbb58611dead252fb2ab4073abe9bd1a77d3b8a86f24fdc1249501794",
   "native_pixels": [
     256,
     256
   ],
-  "editable_cells": 458752,
-  "live_studio_mutated": false
+  "editable_cells": 589824,
+  "live_studio_mutated": false,
+  "revision_note": "Dithered continuous-color illumination; corrected object support, perspective, physical contacts and light/reflection placement. Preserved project/layer/frame identity and separate typography.",
+  "previous_source_sha256": "8767f051b3817b53317bbe65f61571557bba04e63a31cab1bc571dbc109fed0f",
+  "surface_texture": {
+    "recipe": "../../../tools/cover_texture.py",
+    "recipe_sha256": "80d8a3cb9bbaac81c4eb20af15baadd063ffe540d8cb4204475f781b6b7b461d",
+    "configuration": "texture.json",
+    "configuration_sha256": "8df0d914a5b1df318ef5189eff12aba3ab7a70b99456088590feb53f980873cc",
+    "base_content_sha256": "3acf992364401be10bae1c0656fb612ddce43a593541f568b972efa6fa206966",
+    "generated_layers_sha256": {
+      "texture-dither": "af58bbc8234faadb970b8ae160ebd4d0ddba46f4e6b08c35071a73f87300e07d",
+      "texture-hatching": "d7ce36c380b38461151f19990f0856deda0fda548474096de8e360efbcf27188"
+    },
+    "material_regions": [
+      {
+        "material": "illuminated arch blocks",
+        "eligible": 1413,
+        "hatch_cells": 204,
+        "dither_cells": 224
+      },
+      {
+        "material": "lamp housing lower paint",
+        "eligible": 89,
+        "hatch_cells": 8,
+        "dither_cells": 9
+      },
+      {
+        "material": "lamp support rock",
+        "eligible": 3345,
+        "hatch_cells": 329,
+        "dither_cells": 651
+      }
+    ],
+    "original_art_layers_unchanged": true,
+    "typography_unchanged": true,
+    "live_studio_mutated": false,
+    "note": "Recipe replay is explicit and refuses modified art/effects. Normal export uses saved layers."
+  }
 }

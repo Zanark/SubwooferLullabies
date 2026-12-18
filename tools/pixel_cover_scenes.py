@@ -4,10 +4,20 @@ import math
 import random
 
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 
 SIZE = 256
 LAYER_NAMES = ["distance", "architecture", "subject", "materials", "water", "light", "foreground"]
+ORDERED = (np.array([[0, 8, 2, 10], [12, 4, 14, 6],
+                     [3, 11, 1, 9], [15, 7, 13, 5]]) + .5) / 16
+
+
+def dithered(values, levels=24):
+    y, x = np.indices(values.shape[:2])
+    threshold = ORDERED[y % 4, x % 4]
+    if values.ndim == 3:
+        threshold = threshold[:, :, None]
+    return np.floor(np.clip(values, 0, 1) * levels + threshold) / levels
 
 
 def blend(a, b, amount):
@@ -25,12 +35,12 @@ class Scene:
             self.palette.extend(blend(a, b, t / 15) for t in range(16))
         self.layers = {name: Image.new("RGBA", (SIZE, SIZE)) for name in LAYER_NAMES}
         self.use("distance")
-        px = self.layers["distance"].load()
-        for y in range(SIZE):
-            for x in range(SIZE):
-                distance = math.hypot((x - 133) / 170, (y - 106) / 172)
-                level = max(0, min(6, round(6.5 * (1 - distance) + self.rng.random() * .55)))
-                px[x, y] = (*self.c(level), 255)
+        y, x = np.mgrid[:SIZE, :SIZE]
+        distance = np.hypot((x - 133) / 170, (y - 106) / 172)
+        self.tone(np.clip(1 - distance, 0, 1), self.c(0), self.c(6))
+        # Keep the existing masonry/weathering sequence independent of this new gradient.
+        for _ in range(SIZE * SIZE):
+            self.rng.random()
 
     def c(self, index):
         return self.palette[max(0, min(63, int(index)))]
@@ -119,13 +129,52 @@ class Scene:
         self.line([(x + 2, y0), (x + 2, y1)], 7)
 
     def glow(self, x, y, rx, ry, peak=10, floor=1):
-        pixels = self.layers[self.current].load()
-        for py in range(max(0, y - ry), min(SIZE, y + ry + 1)):
-            for px in range(max(0, x - rx), min(SIZE, x + rx + 1)):
-                falloff = math.exp(-3 * (((px - x) / rx) ** 2 + ((py - y) / ry) ** 2))
-                if falloff > .06:
-                    level = round(floor + (peak - floor) * falloff)
-                    pixels[px, py] = (*self.c(level), 255)
+        py, px = np.mgrid[:SIZE, :SIZE]
+        falloff = np.exp(-3 * (((px - x) / rx) ** 2 + ((py - y) / ry) ** 2))
+        # Interpolate colors, not indices across the four unrelated material ramps.
+        self.tone(falloff, self.c(floor), self.c(peak))
+
+    def tone(self, amount, dark, light, mask=None):
+        amount = dithered(amount)[:, :, None]
+        rgb = np.array(dark) * (1 - amount) + np.array(light) * amount
+        pixels = np.asarray(self.layers[self.current]).copy()
+        region = np.ones((SIZE, SIZE), dtype=bool) if mask is None else mask
+        pixels[region, :3] = np.round(rgb[region]).astype("uint8")
+        pixels[region, 3] = 255
+        self.layers[self.current] = Image.fromarray(pixels)
+        self.use(self.current)
+
+    def mist(self, coverage, color, strength):
+        overlay = Image.new("RGBA", (SIZE, SIZE), (*self.c(color), 0))
+        alpha = np.round(dithered(coverage) * strength * 255).astype("uint8")
+        overlay.putalpha(Image.fromarray(alpha))
+        self.layers[self.current] = Image.alpha_composite(self.layers[self.current], overlay)
+        self.use(self.current)
+
+    def haze(self, x, y, rx, ry, color=61, strength=.15):
+        py, px = np.mgrid[:SIZE, :SIZE]
+        self.mist(np.exp(-3 * (((px - x) / rx) ** 2 + ((py - y) / ry) ** 2)),
+                  color, strength)
+
+    def beam(self, start, end, near, far, color=61, strength=.17):
+        py, px = np.mgrid[:SIZE, :SIZE]
+        dx, dy = end[0] - start[0], end[1] - start[1]
+        length = math.hypot(dx, dy)
+        along = ((px - start[0]) * dx + (py - start[1]) * dy) / length
+        across = ((px - start[0]) * dy - (py - start[1]) * dx) / length
+        t = np.clip(along / length, 0, 1)
+        width = near * (1 - t) + far * t
+        coverage = np.exp(-2.8 * (across / width) ** 2) * (1 - t * .6)
+        coverage *= (along >= 0) & (along <= length)
+        self.mist(coverage, color, strength)
+
+    def shaded_ellipse(self, box, dark, light, inward=True):
+        left, top, right, bottom = box
+        y, x = np.mgrid[:SIZE, :SIZE]
+        radius = np.hypot((x - (left + right) / 2) / ((right - left) / 2),
+                          (y - (top + bottom) / 2) / ((bottom - top) / 2))
+        amount = np.clip(1 - radius if inward else radius ** 3, 0, 1)
+        self.tone(amount, self.c(dark), self.c(light), radius <= 1)
 
     def rod(self, x, y, dx, dy, warm=False):
         self.line([(x, y), (x + dx, y + dy)], 23 if warm else 6, 7)
@@ -137,14 +186,19 @@ class Scene:
     def ripples(self, cx, cy, rx=16, count=5, color=9):
         for i in range(count):
             w, h = rx + i * 8, 2 + i * 2
-            self.draw.arc((cx - w, cy - h, cx + w, cy + h), 182, 338, fill=self.c(color - i // 2))
-            self.draw.arc((cx - w, cy - h, cx + w, cy + h), 12, 145, fill=self.c(color - i // 2 + 1))
-            self.dot(cx - w + 4, cy + 1, color + 2)
+            mask = Image.new("L", (SIZE, SIZE))
+            draw = ImageDraw.Draw(mask)
+            for a, b in [(16 + i * 7, 69 + i * 5), (111, 151 - i * 3),
+                         (194 + i * 4, 244), (283, 328 - i * 3)]:
+                draw.arc((cx - w, cy - h, cx + w, cy + h), a, b, fill=255)
+            coverage = np.asarray(mask.filter(ImageFilter.GaussianBlur(.45))) / 255
+            self.mist(coverage, color, .62 / (1 + i * .25))
 
     def water(self, horizon=174, lightx=128, base=2):
         self.use("water")
-        for y in range(horizon, 256):
-            self.line([(0, y), (255, y)], max(0, base + round((256 - y) / 35)))
+        y, x = np.mgrid[:SIZE, :SIZE]
+        self.tone(np.clip((256 - y) / (256 - horizon), 0, 1),
+                  self.c(base), self.c(base + 2), y >= horizon)
         for _ in range(390):
             y = self.rng.randint(horizon, 240)
             x = self.rng.randint(0, 255)
@@ -177,8 +231,11 @@ def anticipation(s):
     s.line([(0, 211), (120, 171)], 7)
     s.polygon([(256, 203), (155, 173), (153, 178), (236, 256), (256, 256)], 2)
     s.line([(255, 203), (155, 173)], 8)
-    s.use("light").rod(141, 155, -4, 17)
-    s.ripples(141, 201, 12, 5, 10)
+    s.use("light").haze(143, 198, 32, 14, 61, .10)
+    s.rod(134, 199, 17, -2)
+    s.ripples(143, 202, 12, 3, 10)
+    for y, x0, x1 in [(205, 134, 144), (209, 139, 152), (215, 137, 145)]:
+        s.line([(x0, y), (x1, y)], 8)
     s.use("materials")
     for x, y in [(47, 139), (63, 89), (200, 110)]:
         s.line([(x, y), (x - 2, y + 13)], 4)
@@ -225,29 +282,35 @@ def vulnerability(s):
     s.line([(32, 142), (48, 140)], 43)
     s.line([(88, 163), (82, 166), (85, 171)], 5)
     s.use("light").rod(65, 153, 14, 3)
-    s.ripples(167, 217, 19, 3, 5)
+    s.ripples(79, 217, 19, 2, 5)
 
 
 def delight(s):
     s.use("architecture").bricks((0, 0, 255, 217), 3, 1)
     s.masonry_arch(129, 121, 87, 97, 12, 219, 8)
+    s.rect((0, 220, 255, 255), 1)
+    s.line([(0, 221), (255, 221)], 3)
     s.use("distance").glow(128, 111, 103, 96, 9, 1)
     s.use("subject")
+    s.polygon([(55, 165), (133, 197), (133, 230), (54, 197)], 35)
+    s.polygon([(133, 197), (204, 165), (204, 195), (133, 230)], 33)
+    s.line([(59, 184), (133, 214), (200, 181)], 32)
+    s.line([(95, 199), (95, 213)], 32)
+    s.line([(166, 198), (166, 210)], 32)
+    s.line([(59, 199), (127, 226)], 39)
     s.polygon([(54, 144), (124, 114), (204, 145), (133, 178)], 26)
     s.polygon([(54, 144), (133, 178), (133, 198), (55, 167)], 20)
     s.polygon([(133, 178), (204, 145), (204, 166), (133, 198)], 6)
     s.polygon([(62, 140), (124, 118), (193, 146), (131, 173)], 1)
     s.line([(55, 143), (124, 115), (204, 145)], 31, 2)
     s.line([(57, 165), (131, 196), (201, 165)], 23)
+    s.line([(56, 169), (133, 200), (203, 168)], 1, 2)
     s.use("materials").rect((116, 180, 130, 188), 27)
     for x, y in [(61, 148), (66, 165), (190, 157), (140, 181)]:
         s.rect((x, y, x + 3, y + 3), 30)
-    s.use("light").rod(107, 118, 25, -37)
-    for x, y, r in [(165, 95, 4), (89, 90, 3), (170, 145, 2)]:
-        s.line([(x - r, y), (x + r, y)], 56)
-        s.line([(x, y - r), (x, y + r)], 56)
-        s.dot(x, y, 63)
-    s.use("water").ripples(123, 221, 31, 2, 6)
+    s.use("subject").line([(99, 148), (145, 132)], 0, 6)
+    s.use("light").haze(123, 137, 51, 28, 61, .15)
+    s.rod(97, 142, 45, -14)
     s.debris(219)
 
 
@@ -259,6 +322,12 @@ def curiosity(s):
     s.rect((0, 204, 255, 210), 35)
     s.line([(0, 204), (255, 204)], 44)
     s.use("subject")
+    s.polygon([(57, 188), (215, 185), (228, 194), (57, 198)], 36)
+    s.polygon([(57, 198), (228, 194), (228, 200), (57, 203)], 33)
+    s.line([(59, 198), (226, 194)], 44)
+    for x in [82, 192]:
+        s.polygon([(x, 199), (x + 17, 199), (x, 211)], 34)
+        s.line([(x, 200), (x + 14, 200), (x, 210), (x, 200)], 42)
     s.rect((63, 95, 219, 190), 16)
     s.rect((67, 91, 215, 185), 26)
     s.rect((70, 94, 212, 182), 6)
@@ -286,7 +355,8 @@ def curiosity(s):
     s.texture((77, 169, 90, 176), [7, 5, 27], 12, True)
     s.use("foreground").line([(47, 211), (59, 218), (84, 215), (95, 222)], 24)
     s.line([(47, 212), (58, 219), (83, 216), (95, 223)], 17)
-    s.use("light").ripples(181, 225, 15, 3, 5)
+    s.use("water").ellipse((127, 217, 222, 231), 1)
+    s.ripples(177, 225, 15, 2, 5)
 
 
 def determination(s):
@@ -299,43 +369,62 @@ def determination(s):
         s.line([(0, y + 9), (left, y)], 37)
         s.line([(right, y), (255, y + 7)], 36)
         s.line([(left // 2 + (y % 3) * 3, y + 5), (left // 2 + (y % 3) * 3, y + 16)], 32)
-    s.use("distance").glow(130, 31, 58, 96, 58, 2)
+    s.use("distance").glow(130, 31, 62, 110, 58, 2)
     s.use("subject")
-    s.polygon([(109, 17), (148, 17), (143, 48), (116, 48)], 62)
-    s.line([(117, 48), (82, 224)], 21, 5)
-    s.line([(142, 48), (179, 224)], 21, 5)
-    s.line([(117, 48), (82, 224)], 29, 2)
-    s.line([(142, 48), (179, 224)], 27, 2)
-    for i in range(17):
-        y = 52 + i * 5 + i * i * .28
-        delta = (y - 48) * .205
-        if i == 11:
-            s.line([(117 - delta, y), (125, y + 3)], 21, 5)
-            s.line([(117 - delta, y - 1), (124, y + 2)], 29, 2)
-            s.line([(143, y), (142 + delta, y)], 21, 5)
-            s.line([(144, y - 1), (142 + delta, y - 1)], 29, 2)
+    s.polygon([(106, 17), (152, 17), (146, 50), (112, 50)], 36)
+    s.polygon([(111, 20), (148, 20), (141, 45), (117, 45)], 62)
+    for y in [83, 145, 213]:
+        delta = (y - 48) * .20
+        left, right = 117 - delta, 142 + delta
+        s.line([(93 - y * .13, y + 2), (left, y + 2)], 34, 4)
+        s.line([(right, y + 2), (167 + y * .13, y + 2)], 34, 4)
+        s.line([(93 - y * .13, y), (left, y)], 44)
+        s.line([(right, y), (167 + y * .13, y)], 43)
+    s.line([(118, 43), (80, 233)], 35, 5)
+    s.line([(141, 43), (179, 233)], 35, 5)
+    s.line([(117, 43), (79, 233)], 44)
+    s.line([(141, 43), (179, 233)], 43)
+    for i in range(19):
+        t = i / 18
+        y = 48 + 179 * t / (2.8 - 1.8 * t)
+        delta = (y - 48) * .20
+        thickness = 2 if y < 117 else 3
+        if i == 15:
+            s.line([(117 - delta, y), (124, y + 2)], 36, thickness)
+            s.line([(117 - delta, y - 1), (124, y + 1)], 44)
+            s.line([(143, y), (142 + delta, y)], 36, thickness)
+            s.line([(144, y - 1), (142 + delta, y - 1)], 44)
         else:
-            s.line([(117 - delta, y), (142 + delta, y)], 21, 5)
-            s.line([(117 - delta, y - 1), (142 + delta, y - 1)], 29, 2)
+            s.line([(117 - delta, y), (142 + delta, y)], 36, thickness)
+            s.line([(117 - delta, y - 1), (142 + delta, y - 1)], 44)
         s.dot(118 - delta, y + 1, 46)
+    s.rect((74, 232, 85, 236), 34)
+    s.rect((174, 232, 185, 236), 34)
     s.use("materials").pipe(7, 0, 256, 7)
     for x, y in [(109, 88), (150, 103), (99, 141), (165, 168)]:
         s.line([(x, y), (x + 2, y - 5)], 47)
-    s.ellipse((162, 155, 174, 159), outline=26)
-    s.use("light").rod(172, 159, -3, 13)
-    s.use("light").texture((112, 56, 150, 130), [8, 24, 37], 22)
+    s.line([(164, 159), (174, 162), (174, 167)], 42, 2)
+    s.ellipse((171, 164, 177, 170), outline=44)
+    s.use("light").haze(174, 174, 24, 32, 61, .10)
+    s.rod(174, 170, -1, 12)
+    s.texture((112, 56, 150, 130), [8, 24, 37], 22)
     s.debris(230)
 
 
 def loss(s):
     s.use("architecture").bricks((0, 0, 255, 230), 35, 32)
+    s.rect((0, 224, 255, 255), 32)
+    s.line([(0, 225), (255, 225)], 35)
     s.use("subject")
+    for x in [100, 179]:
+        s.rect((x, 200, x + 8, 225), 36)
+        s.line([(x + 1, 207), (x + 1, 224)], 42)
     s.rect((90, 44, 198, 207), 42)
     s.rect((95, 48, 193, 203), 33)
     s.rect((101, 54, 188, 200), 0)
     s.line([(193, 49), (193, 201)], 47)
     s.line([(103, 106), (188, 106)], 42, 2)
-    s.line([(103, 166), (188, 166)], 42, 2)
+    s.line([(103, 169), (188, 169)], 42, 2)
     s.polygon([(90, 44), (44, 69), (44, 212), (90, 206)], 37)
     s.line([(90, 44), (44, 69), (44, 212), (90, 206)], 45)
     for y in range(82, 110, 6):
@@ -349,12 +438,14 @@ def loss(s):
     s.rect((142, 68, 152, 69), 43)
     s.line([(115, 158), (121, 145), (158, 145), (167, 158)], 21, 4)
     s.rect((129, 150, 157, 165), 39)
-    for r, tint in [(11, 26), (8, 21), (6, 29), (3, 31)]:
+    for r, tint in [(11, 26), (8, 21)]:
         s.ellipse((145 - r, 157 - r, 145 + r, 157 + r), tint)
+    s.shaded_ellipse((139, 151, 151, 163), 27, 31)
     s.dot(143, 154, 61)
     s.texture((92, 46, 187, 48), [23, 34, 41], 43)
     s.texture((46, 202, 86, 205), [33, 42, 23], 24, True)
-    s.use("water").ripples(140, 225, 27, 3, 5)
+    s.use("water").ellipse((99, 226, 196, 239), 33)
+    s.ripples(144, 233, 23, 2, 5)
     s.debris(237)
 
 
@@ -364,34 +455,37 @@ def courage(s):
     s.masonry_arch(203, 148, 75, 72, 7, 256, 20)
     s.use("distance").glow(102, 139, 100, 94, 24, 16)
     s.use("light")
-    s.polygon([(110, 132), (256, 57), (256, 201), (110, 148)], 19)
-    s.polygon([(110, 134), (256, 84), (256, 184), (110, 145)], 22)
-    s.polygon([(110, 136), (256, 108), (256, 159), (110, 143)], 25)
-    s.texture((152, 116, 249, 166), [27, 28], 27)
+    s.beam((115, 140), (256, 139), 9, 63, 61, .26)
+    s.haze(115, 140, 31, 37, 61, .16)
     s.use("subject")
+    for x in [72, 94]:
+        s.rect((x, 156, x + 6, 172), 35)
+        s.line([(x, 171), (x + 8, 171)], 43)
     s.line([(65, 128), (41, 137), (66, 157)], 35, 8)
     s.line([(66, 126), (40, 137)], 44, 2)
     s.rect((61, 119, 103, 162), 20)
     s.rect((64, 122, 104, 157), 24)
     s.line([(65, 122), (100, 122)], 29, 2)
-    for x, ry, tint in [(104, 27, 35), (109, 25, 44), (112, 21, 20),
-                         (113, 18, 30), (114, 12, 61)]:
+    for x, ry, tint in [(104, 27, 35), (109, 25, 44), (112, 21, 20)]:
         s.ellipse((x - 9, 140 - ry, x + 9, 140 + ry), tint)
+    s.shaded_ellipse((106, 122, 122, 158), 29, 63)
     s.use("materials")
     for y in range(123, 154, 5):
         s.line([(73, y), (87, y)], 21)
     s.rect((67, 113, 78, 118), 40)
     s.use("foreground")
-    s.polygon([(0, 195), (69, 169), (144, 183), (255, 179), (255, 256), (0, 256)], 1)
-    s.line([(0, 195), (68, 169), (144, 183)], 23)
-    s.ripples(139, 209, 25, 3, 6)
+    s.polygon([(0, 195), (58, 173), (113, 173), (144, 183),
+               (255, 179), (255, 256), (0, 256)], 1)
+    s.line([(0, 195), (58, 173), (113, 173), (144, 183)], 23)
+    s.ellipse((103, 199, 179, 218), 17)
+    s.ripples(129, 209, 18, 2, 6)
 
 
 def resilience(s):
     s.use("architecture")
-    for r, tint in [(103, 35), (99, 41), (93, 24), (89, 1), (74, 6), (70, 3),
-                     (52, 5), (49, 1), (28, 4), (26, 0)]:
+    for r, tint in [(103, 35), (99, 41), (93, 24)]:
         s.ellipse((136 - r, 117 - r, 136 + r, 117 + r), tint)
+    s.shaded_ellipse((47, 28, 225, 206), 0, 7, inward=False)
     for angle in np.linspace(0, math.pi * 2, 20, endpoint=False):
         x, y = 136 + math.cos(angle) * 96, 117 + math.sin(angle) * 96
         s.rect((x - 2, y - 2, x + 2, y + 2), 45)
@@ -399,12 +493,16 @@ def resilience(s):
     s.use("materials").pipe(7, 0, 197, 12)
     for y in range(85, 137, 6):
         s.line([(8, y), (20, y)], 35)
-    s.water(166, 146, 2)
+    s.water(166, 170, 2)
     s.use("water")
-    for i in range(16):
-        points = [(x, 173 + i * 3 + math.sin(x / 27 + i * .6) * 3) for x in range(0, 256, 2)]
-        s.line(points, 6 + (i % 4))
-    s.use("light").rod(177, 163, -14, 9)
+    for i in range(9):
+        for left, right in [(i * 13 % 47, 72 + i * 3), (119 + i * 2, 230 - i * 3)]:
+            points = [(x, 175 + i * 5 + math.sin(x / 27 + i * .6) * 2)
+                      for x in range(left, right, 2)]
+            s.line(points, 4 + i % 3)
+    s.use("light").haze(170, 176, 36, 15, 61, .12)
+    s.rod(160, 176, 19, -2)
+    s.ripples(170, 181, 17, 3, 8)
     s.debris(236)
 
 
@@ -412,14 +510,18 @@ def hope(s):
     s.use("architecture")
     s.masonry_arch(130, 101, 112, 88, 12, 256, 6)
     s.masonry_arch(130, 104, 88, 77, 9, 256, 5)
-    s.use("light")
-    s.ellipse((71, 17, 185, 60), 28)
-    s.ellipse((89, 25, 165, 51), 61)
-    for points, tint in [
-        ([(99, 47), (110, 48), (89, 205), (47, 214)], 5),
-        ([(121, 47), (136, 47), (167, 215), (116, 220)], 8),
-        ([(149, 46), (156, 44), (232, 207), (192, 210)], 6)]:
-        s.polygon(points, tint)
+    s.use("subject")
+    s.ellipse((71, 17, 185, 60), 35)
+    s.ellipse((75, 18, 181, 54), 44)
+    s.ellipse((81, 21, 175, 49), 61)
+    s.draw.arc((76, 20, 180, 57), 0, 180, fill=s.c(37), width=3)
+    s.use("light").haze(128, 36, 64, 37, 61, .17)
+    for start, end, near, far, strength in [
+        ((104, 47), (66, 215), 4, 16, .15),
+        ((130, 47), (121, 218), 6, 24, .22),
+        ((153, 46), (186, 209), 4, 16, .13),
+    ]:
+        s.beam(start, end, near, far, 61, strength)
     s.use("foreground")
     for x, end in [(13, 108), (43, 139), (68, 75), (204, 140), (231, 101), (250, 154)]:
         points = [(x, 0), (x - 8, 31), (x + 3, 47), (x - 10, end)]
@@ -437,9 +539,10 @@ def hope(s):
 
 def relief(s):
     s.use("distance")
-    for y in range(192):
-        s.line([(0, y), (255, y)], 49 + min(9, round(y / 23)))
-    s.ellipse((158, 30, 215, 87), 62)
+    y, x = np.mgrid[:SIZE, :SIZE]
+    s.tone(np.clip(y / 192, 0, 1), s.c(49), s.c(58))
+    s.haze(187, 58, 35, 35, 62, .18)
+    s.ellipse((181, 52, 193, 64), 62)
     for x, y, w in [(25, 59, 63), (161, 108, 53), (-17, 94, 47)]:
         s.ellipse((x, y, x + w, y + 13), 61)
         s.ellipse((x + 17, y - 8, x + w - 9, y + 12), 61)
@@ -454,15 +557,19 @@ def relief(s):
     for x in [-72, 37, 135, 226, 301]:
         s.line([(128 + (x - 128) * .3, 167), (x, 256)], 35)
     s.use("subject")
-    for rx, ry, cy, tint in [(52, 23, 193, 45), (48, 21, 191, 56),
-                             (44, 17, 192, 1), (38, 12, 193, 33)]:
+    for rx, ry, cy, tint in [(52, 23, 193, 35), (48, 21, 191, 43)]:
         s.ellipse((143 - rx, cy - ry, 143 + rx, cy + ry), tint)
-    s.ellipse((25, 189, 81, 209), 35)
-    s.ellipse((24, 185, 80, 202), 43)
-    for y in range(188, 201, 3):
-        s.line([(32, y), (70, y)], 35)
-    s.use("light").rod(135, 142, -9, 16)
-    s.line([(153, 127), (144, 129), (140, 134)], 45)
+    s.shaded_ellipse((99, 175, 187, 209), 1, 35, inward=False)
+    s.draw.arc((96, 172, 190, 213), 4, 175, fill=s.c(46), width=2)
+    # The displaced lid fits the clear opening, and rests on the pavement.
+    s.ellipse((-7, 195, 95, 239), 34)
+    s.ellipse((-3, 190, 93, 232), 35)
+    s.ellipse((-3, 187, 93, 227), 42)
+    for y in range(190, 226, 4):
+        half_width = 43 * math.sqrt(max(0, 1 - ((y - 207) / 20) ** 2))
+        s.line([(45 - half_width, y), (45 + half_width, y)], 35)
+    s.line([(169, 221), (190, 224)], 34, 4)
+    s.use("light").rod(168, 218, 20, 2)
     s.use("foreground")
     s.line([(232, 231), (230, 199)], 8, 2)
     s.line([(231, 214), (221, 207)], 10)
@@ -474,21 +581,40 @@ def perseverance(s):
     s.use("architecture").bricks((0, 0, 50, 256), 4, 1)
     s.bricks((208, 0, 255, 256), 4, 1)
     s.use("distance").glow(135, 43, 83, 129, 10, 1)
-    s.use("subject").ellipse((109, 21, 166, 49), 30)
-    s.ellipse((117, 25, 157, 40), 62)
+    s.use("subject").ellipse((109, 21, 166, 49), 36)
+    s.ellipse((114, 23, 162, 46), 43)
+    s.ellipse((118, 25, 157, 40), 62)
     route = [(64, 219), (175, 187), (80, 151), (177, 113), (105, 82), (138, 48)]
-    for i in range(len(route) - 1):
+    for i in reversed(range(len(route) - 1)):
         (x0, y0), (x1, y1) = route[i], route[i + 1]
+        half = 9 - i
+        far_half = half - 1
+        # Continuous stringers carry the treads between wall-mounted landings.
+        s.polygon([(x0 - half, y0 + 2), (x1 - far_half, y1 + 2),
+                   (x1 + far_half, y1 + 10), (x0 + half, y0 + 13)], 35)
+        s.line([(x0 + half, y0 + 12), (x1 + far_half, y1 + 9)], 39, 2)
         count = 12
         for j in range(count):
             t = j / count
             x, y = x0 + (x1 - x0) * t, y0 + (y1 - y0) * t
-            s.rect((x - 7, y, x + 8, y + 5), 4)
-            s.line([(x - 7, y), (x + 8, y)], 24)
-        s.line([(x0 - 5, y0 - 14), (x1 - 5, y1 - 14)], 7)
+            width = half * (1 - t) + far_half * t
+            s.rect((x - width, y, x + width, y + 4), 4)
+            s.line([(x - width, y), (x + width, y)], 43)
+        rail_height = 15 - i
+        s.line([(x0 - half, y0 - rail_height),
+                (x1 - far_half, y1 - rail_height + 1)], 7)
         for t in [.0, .4, .8]:
             x, y = x0 + (x1 - x0) * t, y0 + (y1 - y0) * t
-            s.line([(x - 5, y - 14), (x - 5, y)], 6)
+            width = half * (1 - t) + far_half * t
+            s.line([(x - width, y - rail_height), (x - width, y + 1)], 6)
+        anchor = 49 if x0 < 128 else 209
+        left, right = sorted([anchor, x0 + (half if anchor < x0 else -half)])
+        s.polygon([(left, y0), (right, y0), (right, y0 + 6), (left, y0 + 6)], 36)
+        s.line([(left, y0), (right, y0)], 44)
+        s.line([(anchor, y0 + 20), (x0, y0 + 6)], 35, 3)
+        s.rect((anchor - 2, y0 + 15, anchor + 2, y0 + 23), 38)
+    s.line([(134, 48), (134, 39)], 43, 2)
+    s.line([(143, 48), (143, 40)], 43, 2)
     s.use("materials")
     s.rect((27, 133, 44, 175), 38)
     s.rect((30, 136, 42, 172), 1)
@@ -518,8 +644,8 @@ SCENES = {
 def finish_materials(scene):
     title = scene.song["title"]
     key_lights = {
-        "anticipation": (138, 158, 87), "dismay": (127, 32, 159),
-        "vulnerability": (85, 141, 76), "delight": (127, 107, 115),
+        "anticipation": (143, 198, 87), "dismay": (127, 32, 159),
+        "vulnerability": (72, 155, 76), "delight": (122, 136, 115),
         "curiosity": (90, 88, 189), "determination": (130, 40, 157),
         "loss": (145, 154, 100), "courage": (112, 140, 185),
         "resilience": (172, 167, 167), "hope": (129, 49, 193),
@@ -542,7 +668,7 @@ def finish_materials(scene):
             if name == "subject":
                 modulation += .2
             if title == "relief":
-                modulation = .85 + light * .35
+                modulation = np.full((SIZE, SIZE), .98)
             # Coherent damp streaks and small chips, not indiscriminate white-noise grain.
             weather = (np.sin(x * .39 + np.sin(y * .028) * 2) * np.cos(y * .047) * .05 +
                        np.sin(x * .17 + y * .11) * .025)
@@ -551,7 +677,7 @@ def finish_materials(scene):
                 chips = rng.random((SIZE, SIZE))
                 modulation = modulation - (chips < .025) * .16 + (chips > .993) * .12
             values *= (modulation * edge)[:, :, None]
-        elif name == "distance":
+        elif name == "distance" and title != "relief":
             values *= (.5 + light * .35)[:, :, None]
         elif name == "water":
             values *= (.6 + light * .65)[:, :, None]
@@ -564,11 +690,9 @@ def finish_materials(scene):
     palette = reduced.getpalette()[:192 * 3] + [v for color in scene.palette for v in color]
     swatches = Image.new("P", (1, 1))
     swatches.putpalette(palette)
-    indexed = atlas.quantize(palette=swatches, dither=Image.Dither.NONE)
     scene.palette = [tuple(palette[i:i + 3]) for i in range(0, len(palette), 3)]
-    atlas = indexed.convert("RGB")
     for i, name in enumerate(scene.layers):
-        layer = atlas.crop((0, i * SIZE, SIZE, (i + 1) * SIZE)).convert("RGBA")
+        layer = images[i].quantize(palette=swatches, dither=Image.Dither.FLOYDSTEINBERG).convert("RGBA")
         layer.putalpha(Image.fromarray(masks[i]))
         scene.layers[name] = layer
 

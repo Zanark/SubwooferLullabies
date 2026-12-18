@@ -3,91 +3,91 @@
   "description": "Twelve retro game tracks: a journey through sewer darkness, small discoveries, loss and the climb toward daylight.",
   "audio_rendered": false,
   "cover": "cover.png",
-  "cover_sha256": "812dcd2a5917af062a15a8c8da190ba76e218fcd464db3fa805ab0d2fbc4ddc1",
+  "cover_sha256": "a20c6f581e2aa86ef6a0ee8563a3aa9ecef5493c1faa42d01bd931d053acec82",
   "tracks": [
     {
       "number": 1,
       "title": "anticipation",
       "source": "anticipation/anticipation.strudel",
-      "source_sha256": "77f84bc58ad727322e67823fa7e7437397676ec805f27992e58b7011726d82cf",
-      "cover_sha256": "6c9dd9797da851240b95be9e90c5335ac556b3e97a8ecabdc44eba3dcdfdef8a"
+      "source_sha256": "a4ef7da215c7b720a49d5822e9fef8d27ed4230d3631664d15d6ff6ea1764446",
+      "cover_sha256": "db5aa86a805c349f5af1c981145ad7b538b42b666053576dce0fd0610a387bbb"
     },
     {
       "number": 2,
       "title": "dismay",
       "source": "dismay/dismay.strudel",
-      "source_sha256": "154a0b76522a6ca06052f676dedabdba2c930bc4f6fd600585ea1b446af5e147",
-      "cover_sha256": "4bc6b0d14f70f40cb802b12cc0b14bf42ccd854e80efca842350e6a1e2dbcad8"
+      "source_sha256": "173e9869038880d6a6724ea3ba22def66d3dca5634e6651f82add5cb48107d80",
+      "cover_sha256": "d3e6942281fd0490c4c854b5afbcd4d4a75532b0bb94b45f8864037fd4d73040"
     },
     {
       "number": 3,
       "title": "vulnerability",
       "source": "vulnerability/vulnerability.strudel",
-      "source_sha256": "3b3b979e0a6e45f5dd09a51fc7974df20e29f6e9b471ffd76b5ce2894e8e1006",
-      "cover_sha256": "0ae0203f213f33470e15d3c5c24bcd116795118e9b17400f50794c2b2f707c4c"
+      "source_sha256": "45e48f840fea2f5a37ba88b6b5f1437cba21755ef98dd5cbf81dafc307515b4b",
+      "cover_sha256": "c301c8da0b2a86f525b757e17b22e366cd4324f3b3427d86df2b0957abb572fc"
     },
     {
       "number": 4,
       "title": "delight",
       "source": "delight/delight.strudel",
-      "source_sha256": "c5d7063578035b7682f20b8119fa2e3849d44cdb5f7c6b68f58c215a0eddca35",
-      "cover_sha256": "c0b7ed760bec7cadae64bc5d78c749d9223577efc9dad9ff77a2a30c7d3e95ee"
+      "source_sha256": "182773290a6bc99c443de29ee45b8339222388ef2fd1c2109a0a78cc060cf396",
+      "cover_sha256": "a3fc1a126ab8ac7efb6041ff1ba2a1c5914545e0f2f91b0c7565fb18e668dcb7"
     },
     {
       "number": 5,
       "title": "curiosity",
       "source": "curiosity/curiosity.strudel",
-      "source_sha256": "8b46ddc5c693a19204852ced14d182cc7f743a2ba0c2451f8d9a2cd4d361bd97",
-      "cover_sha256": "64c0ddf493881a1d74b2632f4b72ac451d53b437457819acf9ce41cb2b347ab5"
+      "source_sha256": "855291e0e28c6eddbc5010dfd003c8f36a2063d51262a861b22f2ad58d5879ea",
+      "cover_sha256": "d03ad26ce321cacb39223ab1cf15a8f8b6d770449f3d44f4464a6cf2824c8bf6"
     },
     {
       "number": 6,
       "title": "determination",
       "source": "determination/determination.strudel",
-      "source_sha256": "77b1778076e1a49fe24d9cbeb7e903fa6a39795c4d383e8464cc63ce8e0c69a9",
-      "cover_sha256": "dfdb89d47d7b70007a0dfb1cf5d54768f047431b220b6ce213a90a3e83606e6d"
+      "source_sha256": "5ee44d3c404674efd3cc8751b13d4a9aa811369ba14428c14166e1ca2e88331d",
+      "cover_sha256": "0a7d07790589926ed85a31755133ff90f07b4bb027658995a250b3c2b6d67947"
     },
     {
       "number": 7,
       "title": "loss",
       "source": "loss/loss.strudel",
-      "source_sha256": "6c0ae7f1bd3764b13fe8ab6658e345ba611da1168849c0a30349b77ebd69b7ba",
-      "cover_sha256": "5b32dcfaaf9b81afb5412bc3a577ff2764c403e1e459a9e4eb033602f03c6e2d"
+      "source_sha256": "a29224729e7b3bf24e06c8b03518899ea440433dd25642a1734264a93d7c43af",
+      "cover_sha256": "d076ec945c27f69821bdf1c72160e441ecfb0125a0ceba8fe1ef2d765e7462f8"
     },
     {
       "number": 8,
       "title": "courage",
       "source": "courage/courage.strudel",
-      "source_sha256": "60eef90044542be4f77a81faaa7e09c41c6c68759e7d5bae47ba7208f765ca6f",
-      "cover_sha256": "0b35c4f1e1d1e7d6454c739a3cf4d62102927f7fd33677ff5faf40043944eb24"
+      "source_sha256": "157c5333b0bd08b85b67f753517cf68c7181dede7d09f00dd79d69eb634d183c",
+      "cover_sha256": "f4ec4cbb692d557df24508bf776416ed145713af22d91f2e137e28270c0f99e7"
     },
     {
       "number": 9,
       "title": "resilience",
       "source": "resilience/resilience.strudel",
       "source_sha256": "c474a55f07535d91b7a0382d16349a60b3e53a8de0deeaf8744aa308de981a89",
-      "cover_sha256": "8cd629f00c5c25ac298dd4074af355562340513ca16b261d8afd7b1eeafab40f"
+      "cover_sha256": "5a725ff9086a5a40f572c96d6afe0b76b4c2db593f25450d2743b980d757e7da"
     },
     {
       "number": 10,
       "title": "hope",
       "source": "hope/hope.strudel",
-      "source_sha256": "70ddfd76a858758e2280e398b252b7bf76f764c324a83d3da4f994c17359b2ea",
-      "cover_sha256": "29cdb62510a812fb0bfae1827fd41d713bcdd2c2741032b136ed7d32a72d651b"
+      "source_sha256": "f220b6320948b2d78213c48cc91d1e7835e901e21fb7a1ca9a754995fd19f23b",
+      "cover_sha256": "3cea57e629d42c1b06c47c97e5337d636c7b4fe29e0d043e7864b66bc8dbc11c"
     },
     {
       "number": 11,
       "title": "relief",
       "source": "relief/relief.strudel",
-      "source_sha256": "9f1887dde017ff6c4fda352aec0f82f7de6e272ab072dfeebd705d49f3a7c9ac",
-      "cover_sha256": "8e77d71ce7f6172e0a5fd059813efe6ebfc72829bc23d901b8d5b9383360e461"
+      "source_sha256": "8cf586f78027f08eaad31ea13ca171616f620ec29932e810de8546c6317bbf24",
+      "cover_sha256": "2cee717745be48b3a59b5c90110a61e7301a8795e473503ef3068168da2f83ac"
     },
     {
       "number": 12,
       "title": "perseverance",
       "source": "perseverance/perseverance.strudel",
       "source_sha256": "cbc67a89342834eb690a83c399deb0375638e000dc8f1d38de7cb0af452a8da5",
-      "cover_sha256": "885aa2462223f543d0b5bf33037f0f9d1c0f2be92ced4982769845d82aca4419"
+      "cover_sha256": "a9f0ae0b901261f1f88cd28b0bf6d400f2f1fe6e5ead0bd518f8bcf95b8a223c"
     }
   ]
 }

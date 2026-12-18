@@ -1,0 +1,31 @@
+Acoustic romance revision - source provenance
+
+Spanish Classical Guitar, FreePats, version2019-06-18.
+Recorded from a Spanish classical guitar by Roberto for FreePats in2008,
+using an AKG Perception120 microphone. Official page documents editing and
+noise reduction and dedicates the recordings under CC0 1.0.
+https://freepats.zenvoid.org/Guitar/acoustic-guitar.html
+https://freepats.zenvoid.org/Guitar/SpanishClassicalGuitar/SpanishClassicalGuitar-SFZ-20190618.7z
+
+Upright Piano KW, FreePats, version2022-02-21.
+Kawai upright piano recorded in a living room by Gonzalo and Roberto,
+January2017, using a Zoom H1; processed by Roberto. Stereo, two velocity layers.
+Official page dedicates the recordings under CC0 1.0.
+https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html
+https://freepats.zenvoid.org/Piano/UprightPianoKW/UprightPianoKW-SFZ-20220221.7z
+
+License: https://creativecommons.org/publicdomain/zero/1.0/
+These are recorded single-note instrument samples, not borrowed songs.
+Retain original archives, included licenses and conversion receipts.
+Musical scores remain newly authored. Do not call recorded assets mathematical
+synthesis, and do not claim a human played the complete generated arrangement.
+
+Recorded bowed support: VS Chamber Orchestra2 Community Edition, CC0-1.0.
+Versilian Studios / Sam Gossner and Simon Dalzell; sample cutting by
+Elan Hickler / Soundemote. Quiet cello, viola and violin SECTION samples.
+https://versilian-studios.com/vsco-community/
+https://github.com/sgossner/VSCO-2-CE/tree/6dd651d55dde97fd4028699be9d4481f26917891
+See bowed-recordings\bowed-recordings.json and originals\LICENSE under that
+folder for all18 original sample URLs/hashes and the37 exact pitch mappings.
+No published sustain loops exist for this subset. The local preparation tool
+creates documented crossfaded loops from stable bodies, retaining the attacks.

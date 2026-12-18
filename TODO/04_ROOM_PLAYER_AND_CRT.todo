@@ -1,0 +1,32 @@
+Bedroom, player, queue, and CRT interaction system
+Workstream-ID: sl-04
+GitHub-Issue: https://github.com/Zanark/SubwooferLullabies/issues/4
+
+Status: DONE
+Milestone: Cohesive interactive teenager-room music player
+Dependencies: 03_PLAYABLE_CASSETTE_ARCHIVE.todo
+Purpose: Expand the cassette desk into a room-scale player with tactile controls, a bounded queue, CRT feedback, and cinematic playback states.
+
+Tasks:
+- [x] Build the low-poly bedroom environment around the cassette desk.
+- [x] Refine the Walkman-like player and headphones without copying a branded product exactly.
+- [x] Add queue management and align its panel with the library grid.
+- [x] Add CRT signal states and player feedback.
+- [x] Add dimmed playback focus, cassette reel motion, and cover-backed ambience.
+- [x] Iterate camera, props, lighting, and room composition from visual feedback.
+
+Acceptance criteria:
+- The room and player remain navigable and visually coherent at supported viewport sizes.
+- Queue and library regions use bounded dimensions and preserve the intended layout.
+- Playback focus visibly centers the loaded player while retaining user controls.
+- CRT and cassette animations communicate state without replacing audio truth.
+
+Completion evidence:
+- Repository history from 2026-09-29 through 2026-10-01 contains the room, player, CRT, queue, camera, and interaction refinements.
+- `docs/website.md` describes current scene and playback behavior.
+- Current implementation contains the queue, CRT, 3D player, headphones, reel animation, and focused playback state.
+- This workstream history was backfilled from commits and does not imply separate user acceptance.
+
+Completion log:
+- 2026-09-29: Room-scale interaction work began after the first 3D desk.
+- 2026-10-01: Player, CRT, queue, camera, and room refinement milestone completed.

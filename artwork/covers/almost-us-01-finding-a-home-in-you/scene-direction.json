@@ -1,0 +1,22 @@
+{
+  "concept": "One amber promise: a weathered narrow house on a sculpted basalt islet, held between silver lake water, layered mountains and a slender moon.",
+  "alt": "A lone slate-roofed house with one warmly glowing divided window stands on a rugged mossy island in a moonlit blue lake. Broken gold reflections and low mist lead toward distant mountain ranges.",
+  "title_position": "bottom",
+  "title_color": "#E4EDF2",
+  "exposure": 0.6,
+  "id": 1,
+  "title": "Finding a Home in You",
+  "rendered_title": "Someone",
+  "color": "#a9bfd0",
+  "size": 3000,
+  "engine": "BLENDER_EEVEE_NEXT",
+  "samples": 128,
+  "people": false,
+  "blender_version": "4.5.14 LTS",
+  "source_sha256": {
+    "artlib.py": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de",
+    "render_cover.py": "1fd3dcca130af2b286e662df1ffacca2c250105f7ca70bf789664e1f1228f6fe",
+    "scenes_signal.py": "3e7a1d46e1ef4e35bc1eb621733c8ee26af72c084525ed2b9aac42723bf0fef7"
+  },
+  "origin": "Original procedural3D artwork; no external photography, stock images or human models."
+}

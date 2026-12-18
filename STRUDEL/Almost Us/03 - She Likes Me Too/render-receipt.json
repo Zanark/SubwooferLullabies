@@ -1,0 +1,18 @@
+{
+  "peak": 0.5864137411117554,
+  "rms": 0.0764057918814471,
+  "frames": 8640000,
+  "sampleRate": 48000,
+  "nonfinite": 0,
+  "events": 1444,
+  "title": "She Likes Me Too",
+  "seconds": 180,
+  "rendered_at": "2026-10-12T21:10:40.070Z",
+  "file": "03 - She Likes Me Too.wav",
+  "score_sha256": "b46f56ed750d7295b8fc9b1fbeea5ff92afc46008e716400049958734af90c60",
+  "engine_sha256": "f2cdd64fd9295b482f5ae6f89d6b4f35be9d1aa1ec09e2016726d2d86f3ebb2e",
+  "bank_sha256": "a4ebea273902d44c5dee72f9e77a79e5a0337fe77f5747a500d590d906978c5c",
+  "wav_sha256": "8a01451d6d2c124a0d3f36bdf3ec18d70938efc73551d3734bc2674e239cdc43",
+  "engine": "@strudel/core1.2.6 + superdough1.3.0",
+  "render": "Finite Strudel Haps through SuperDough, chunked48kHz stereo OfflineAudioContext; deterministic Web Audio room sends; no compressor/limiter."
+}

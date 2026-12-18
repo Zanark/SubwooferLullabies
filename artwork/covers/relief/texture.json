@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "title": "relief",
+  "medium": "pixel",
+  "light": [
+    188,
+    61,
+    260
+  ],
+  "layers": [
+    "texture-dither",
+    "texture-hatching"
+  ],
+  "regions": [
+    {
+      "name": "daylit pavement slabs",
+      "layer": "architecture",
+      "shape": {
+        "rect": [
+          1,
+          168,
+          254,
+          242
+        ]
+      },
+      "mapping": {
+        "kind": "floor",
+        "vanishing": [
+          128,
+          158
+        ]
+      },
+      "strength": 0.7,
+      "spacing": 7
+    },
+    {
+      "name": "skyline concrete",
+      "layer": "architecture",
+      "shape": {
+        "rect": [
+          1,
+          119,
+          254,
+          161
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.4
+      },
+      "strength": 0.45,
+      "spacing": 6
+    },
+    {
+      "name": "manhole inner bevel",
+      "layer": "subject",
+      "shape": {
+        "annulus": [
+          143,
+          192,
+          44,
+          17,
+          0.7,
+          0.97
+        ]
+      },
+      "mapping": {
+        "kind": "curve",
+        "center": [
+          143,
+          192
+        ],
+        "radii": [
+          44,
+          17
+        ]
+      },
+      "strength": 0.65,
+      "spacing": 5
+    }
+  ],
+  "protection": "Original layers, opaque occluders, water, highlight cores, joints and silhouettes.",
+  "hatch_strength": 1.0,
+  "dither_strength": 1.0
+}

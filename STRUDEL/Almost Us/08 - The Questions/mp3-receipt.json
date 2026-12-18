@@ -1,0 +1,15 @@
+{
+  "file": "08 - The Questions.mp3",
+  "encoder": "lamejs1.2.1",
+  "kbps": 192,
+  "sampleRate": 48000,
+  "channels": 2,
+  "wav_sha256": "2345545979933d7de45e472993ea76e5f16879434a1f237799de46474b761e6b",
+  "mp3_sha256": "c876b056a1c0b11a328e258e1d797343fe3014988d71c53db9a7d4f38ebf18be",
+  "bytes": 4032736,
+  "created": "2026-10-12T21:30:31.400Z",
+  "gapless": false,
+  "encoder_sha256": "891234b06a1e4bb91d73584d0083b42d14eb82057639c460978a4c33ea702979",
+  "album": "Almost Us",
+  "note": "Full-length derivative; MP3 encoder delay/padding applies. WAV is the exact-time master."
+}

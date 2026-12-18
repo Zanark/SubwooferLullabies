@@ -1,0 +1,434 @@
+{
+  "revision": "distinct-identities-20261001",
+  "created": "2026-10-01T13:09:58.448Z",
+  "artwork_revision": "cinematic-covers-20261001",
+  "baseline": "production/drafts/listener-cut-v2-before-distinctness-20261001",
+  "comparison": "Candidate versus canonical pre-promotion versus preserved listener cut",
+  "all_unchanged": true,
+  "files": [
+    {
+      "file": "artwork.html",
+      "sha256": "8c6ea240d2d992976cd4570d32aaf57242fb26f9abbbc964938c5d79ff4fa526"
+    },
+    {
+      "file": "production/cinematic-art/manifest.json",
+      "sha256": "0c4d79fe622a833dc2a71bc61c4e4d3b797243d1953a40f419a3f1da0d16953b"
+    },
+    {
+      "file": "01 - Someone/cover.png",
+      "sha256": "d65507ecf1ab817a8f2ca908349620efef20a31664eb4cd46b5645bfea05e973"
+    },
+    {
+      "file": "01 - Someone/cover.jpg",
+      "sha256": "f592e989e3761d994c0647e7f1d0912633651e9acb1d28299785dd2bbfbb535c"
+    },
+    {
+      "file": "01 - Someone/cover-thumb.jpg",
+      "sha256": "3c964bae4e3b30ce321c90e2e8cfd3d596a989b3a362a2137e1c5755e9563a91"
+    },
+    {
+      "file": "production/cinematic-art/01/scene.blend",
+      "sha256": "99d87b4b01444c7ba96faeff87f267893008b599314a57c79a0322ae58c38adc"
+    },
+    {
+      "file": "production\\cinematic-art\\01\\scene.png",
+      "sha256": "6fb2a44dca577b606cc16b147bd96902e8bd2689620d227dfa4f192349de9f27"
+    },
+    {
+      "file": "production\\cinematic-art\\01\\sources\\artlib.py",
+      "sha256": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+    },
+    {
+      "file": "production\\cinematic-art\\01\\sources\\render_cover.py",
+      "sha256": "1fd3dcca130af2b286e662df1ffacca2c250105f7ca70bf789664e1f1228f6fe"
+    },
+    {
+      "file": "production\\cinematic-art\\01\\sources\\scenes_signal.py",
+      "sha256": "3e7a1d46e1ef4e35bc1eb621733c8ee26af72c084525ed2b9aac42723bf0fef7"
+    },
+    {
+      "file": "02 - A Little Too Often/cover.png",
+      "sha256": "5b34c35757aeb16f5d5e4875087033bfc1bf1ecc198b644b362a9ee18511c4e0"
+    },
+    {
+      "file": "02 - A Little Too Often/cover.jpg",
+      "sha256": "a6fc53e22e6d1c8f2b0b039905111fdbd4e9cd0b368a0df51b2513109a167dd8"
+    },
+    {
+      "file": "02 - A Little Too Often/cover-thumb.jpg",
+      "sha256": "c2498405c983d2d3a72d47b5ebbdb42d90ce9fd08ba8ed8f042a914562600de4"
+    },
+    {
+      "file": "production/cinematic-art/02/scene.blend",
+      "sha256": "343fdee72e75cfa202ac630c9e0b07ce95002ae365887fc89cdd9bae4b94bec9"
+    },
+    {
+      "file": "production\\cinematic-art\\02\\scene.png",
+      "sha256": "7368b7d29c352c3d125820e2c5c845e314dc1a28e573b69b3278f192b1597921"
+    },
+    {
+      "file": "production\\cinematic-art\\02\\sources\\artlib.py",
+      "sha256": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+    },
+    {
+      "file": "production\\cinematic-art\\02\\sources\\render_cover.py",
+      "sha256": "1fd3dcca130af2b286e662df1ffacca2c250105f7ca70bf789664e1f1228f6fe"
+    },
+    {
+      "file": "production\\cinematic-art\\02\\sources\\scenes_signal.py",
+      "sha256": "3e7a1d46e1ef4e35bc1eb621733c8ee26af72c084525ed2b9aac42723bf0fef7"
+    },
+    {
+      "file": "03 - She Likes Me Too/cover.png",
+      "sha256": "da6babaf3fe4be8c71d1568fdb0167d24dbf82b03ee6c5e5760bf7e97f611e09"
+    },
+    {
+      "file": "03 - She Likes Me Too/cover.jpg",
+      "sha256": "b5827765498bac3cad8a9136b46f5969dc17cf4955a1a642b09de4ed0b629c20"
+    },
+    {
+      "file": "03 - She Likes Me Too/cover-thumb.jpg",
+      "sha256": "ef2977c59fcb9ec3553461f7ff5a6deee4c1ada7584d2f1c6e308652da9e969e"
+    },
+    {
+      "file": "production/cinematic-art/03/scene.blend",
+      "sha256": "e70960cb16ec6facee8d7e73b6fadfcc594398a33aba55b940457fd03030a1dd"
+    },
+    {
+      "file": "production\\cinematic-art\\03\\scene.png",
+      "sha256": "26d1430fd11e5ee77e55c5655876844f8ec387f192ecbbc05468620e4d9dff8f"
+    },
+    {
+      "file": "production\\cinematic-art\\03\\sources\\artlib.py",
+      "sha256": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+    },
+    {
+      "file": "production\\cinematic-art\\03\\sources\\render_cover.py",
+      "sha256": "1fd3dcca130af2b286e662df1ffacca2c250105f7ca70bf789664e1f1228f6fe"
+    },
+    {
+      "file": "production\\cinematic-art\\03\\sources\\scenes_signal.py",
+      "sha256": "3e7a1d46e1ef4e35bc1eb621733c8ee26af72c084525ed2b9aac42723bf0fef7"
+    },
+    {
+      "file": "04 - Until Morning/cover.png",
+      "sha256": "77d97237ee6613b9dba8203fda731d4d61518be5631cabdae2a294acf2cd6608"
+    },
+    {
+      "file": "04 - Until Morning/cover.jpg",
+      "sha256": "50c10a38b2e5d3b9115fc2935925c90429313f881ab2dd016705112cc2611250"
+    },
+    {
+      "file": "04 - Until Morning/cover-thumb.jpg",
+      "sha256": "91ac35b2d2501821f5b3f7603ec289677c7e38c3465a11cc68183452f814080f"
+    },
+    {
+      "file": "production/cinematic-art/04/scene.blend",
+      "sha256": "aa3aac079ba2bdb9da5719442ec8d241b9a45ef6b0e6b61a8887c4e499492b4e"
+    },
+    {
+      "file": "production\\cinematic-art\\04\\scene.png",
+      "sha256": "b246282034fc298722195897389bc8116d6912741f21e637f643d9b4c52e6c9b"
+    },
+    {
+      "file": "production\\cinematic-art\\04\\sources\\artlib.py",
+      "sha256": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+    },
+    {
+      "file": "production\\cinematic-art\\04\\sources\\render_cover.py",
+      "sha256": "65a9d091f9e2e9d29cb94fa05163e6c7513e9b1e4530fb6c18ee588ba4ad8777"
+    },
+    {
+      "file": "production\\cinematic-art\\04\\sources\\scenes_signal.py",
+      "sha256": "3e7a1d46e1ef4e35bc1eb621733c8ee26af72c084525ed2b9aac42723bf0fef7"
+    },
+    {
+      "file": "05 - Tell Me Everything/cover.png",
+      "sha256": "299f6f373082a1a01168f52d499e362f33b311468cc656e462e1d8ffc850f392"
+    },
+    {
+      "file": "05 - Tell Me Everything/cover.jpg",
+      "sha256": "cf1eb159dd8434c28051180d7ba2223f388674affa9a304507fba77959cd6f39"
+    },
+    {
+      "file": "05 - Tell Me Everything/cover-thumb.jpg",
+      "sha256": "7f66541f52c22141f671b4dab9980b11f6efccb18beef7a9896aa92dd15e2794"
+    },
+    {
+      "file": "production/cinematic-art/05/scene.blend",
+      "sha256": "a20ba33f363c74a22ffc88b7c78fe50c89083b22007df9984a62e12a66abe701"
+    },
+    {
+      "file": "production\\cinematic-art\\05\\scene.png",
+      "sha256": "83095f2d883a538f6881d3d1aec5f67adfeb8e62bd225024eaa3c51804443cf2"
+    },
+    {
+      "file": "production\\cinematic-art\\05\\sources\\artlib.py",
+      "sha256": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+    },
+    {
+      "file": "production\\cinematic-art\\05\\sources\\render_cover.py",
+      "sha256": "65a9d091f9e2e9d29cb94fa05163e6c7513e9b1e4530fb6c18ee588ba4ad8777"
+    },
+    {
+      "file": "production\\cinematic-art\\05\\sources\\scenes_possibility.py",
+      "sha256": "f4a5f570036fa8b131dacbde109f0b87926297abecec20a1fbff0700ba576523"
+    },
+    {
+      "file": "06 - This Is Getting Serious/cover.png",
+      "sha256": "0c88813be5d95cd01b3e7b75aa846263bf1322438b776fa82e72bc54fc68a097"
+    },
+    {
+      "file": "06 - This Is Getting Serious/cover.jpg",
+      "sha256": "59f912184ca7f93818866884effd56afcc418538d575470cb0b708d0aae15b96"
+    },
+    {
+      "file": "06 - This Is Getting Serious/cover-thumb.jpg",
+      "sha256": "a61604230cf17f5ea4741813d9c880b3b08c3ec472a5b9371b4537326bd83710"
+    },
+    {
+      "file": "production/cinematic-art/06/scene.blend",
+      "sha256": "3431bca4fd757041f87f412b1beb9ef20f38b1e7d3e00048e3ec32ee35de71bf"
+    },
+    {
+      "file": "production\\cinematic-art\\06\\scene.png",
+      "sha256": "2b6ba41c5121c5faeee120c175403161c2977beaa2ad717eace59ab8de4f992c"
+    },
+    {
+      "file": "production\\cinematic-art\\06\\sources\\artlib.py",
+      "sha256": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+    },
+    {
+      "file": "production\\cinematic-art\\06\\sources\\render_cover.py",
+      "sha256": "65a9d091f9e2e9d29cb94fa05163e6c7513e9b1e4530fb6c18ee588ba4ad8777"
+    },
+    {
+      "file": "production\\cinematic-art\\06\\sources\\scenes_possibility.py",
+      "sha256": "f4a5f570036fa8b131dacbde109f0b87926297abecec20a1fbff0700ba576523"
+    },
+    {
+      "file": "07 - I Think I'm Falling/cover.png",
+      "sha256": "65decc617745ef90a20da5f1caaeeccf036ba39f66057e9bc6f9f0565b589ee4"
+    },
+    {
+      "file": "07 - I Think I'm Falling/cover.jpg",
+      "sha256": "b9681a843615eae7680cc63c360a9d25910c28a781e049c8bf76f3ce441f5787"
+    },
+    {
+      "file": "07 - I Think I'm Falling/cover-thumb.jpg",
+      "sha256": "fb048a6bdeeb4b5ac74835317ac1c449cba871f78ba6828015a0358da6ced47c"
+    },
+    {
+      "file": "production/cinematic-art/07/scene.blend",
+      "sha256": "771f666b6e440f2d3d9ba81cfecc06955dff2a94fb480fc70f47bd46752e16d8"
+    },
+    {
+      "file": "production\\cinematic-art\\07\\scene.png",
+      "sha256": "d96f0fb1351ad5b8963896c8803b71bb27dea4354f39e9cc98ddcf5f9b21b5e0"
+    },
+    {
+      "file": "production\\cinematic-art\\07\\sources\\artlib.py",
+      "sha256": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+    },
+    {
+      "file": "production\\cinematic-art\\07\\sources\\render_cover.py",
+      "sha256": "65a9d091f9e2e9d29cb94fa05163e6c7513e9b1e4530fb6c18ee588ba4ad8777"
+    },
+    {
+      "file": "production\\cinematic-art\\07\\sources\\scenes_possibility.py",
+      "sha256": "f4a5f570036fa8b131dacbde109f0b87926297abecec20a1fbff0700ba576523"
+    },
+    {
+      "file": "08 - The Questions/cover.png",
+      "sha256": "c353b0716bfc7a66ceb11dfee43f1aec523f4532347d8aba0c2a70470240f058"
+    },
+    {
+      "file": "08 - The Questions/cover.jpg",
+      "sha256": "c74b19d3c17a88b8f43b9c2ad86e31b6d1779330b9004d420d0f68ac0a8f6251"
+    },
+    {
+      "file": "08 - The Questions/cover-thumb.jpg",
+      "sha256": "ba30f0aa2d1bdb0cb6f22fe6bbb2fee0e0f3da95c4453544193ea9d92e819705"
+    },
+    {
+      "file": "production/cinematic-art/08/scene.blend",
+      "sha256": "ca48ab42937a05da6157189e90c08959afe5beb6110bb0c8a1fac37f9c9db258"
+    },
+    {
+      "file": "production\\cinematic-art\\08\\scene.png",
+      "sha256": "5c97aac42382ed0e63828ab382ca0a0b1154b0d02192450eb43dc607eeffd5c0"
+    },
+    {
+      "file": "production\\cinematic-art\\08\\sources\\artlib.py",
+      "sha256": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+    },
+    {
+      "file": "production\\cinematic-art\\08\\sources\\render_cover.py",
+      "sha256": "1fd3dcca130af2b286e662df1ffacca2c250105f7ca70bf789664e1f1228f6fe"
+    },
+    {
+      "file": "production\\cinematic-art\\08\\sources\\scenes_questions.py",
+      "sha256": "df7921dd07ed4c2062975ad0287ea864a53a3fa5241506c76d6ae2990b8f450c"
+    },
+    {
+      "file": "09 - What If/cover.png",
+      "sha256": "da0df72aac019cf45c2932a7e99c4d42e53d998f36bd6f3f8f0406e19c767e88"
+    },
+    {
+      "file": "09 - What If/cover.jpg",
+      "sha256": "9aa17d552005b16347a4bbe6246a987a8921dfec9d67c2ba941bed307fabd7da"
+    },
+    {
+      "file": "09 - What If/cover-thumb.jpg",
+      "sha256": "5361b5b1ac91d52946829c3428c9cf30153dcafa01a42d17bfbfb972185532b8"
+    },
+    {
+      "file": "production/cinematic-art/09/scene.blend",
+      "sha256": "caf207395146df828c7d12c8daf08dc7d98a5f1a8ed3e29bef22d28b9eef55ae"
+    },
+    {
+      "file": "production\\cinematic-art\\09\\scene.png",
+      "sha256": "2786e1f81f591df8f954c31cd7a987c82a50f2716342f4cf81d718421a014c30"
+    },
+    {
+      "file": "production\\cinematic-art\\09\\sources\\artlib.py",
+      "sha256": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+    },
+    {
+      "file": "production\\cinematic-art\\09\\sources\\render_cover.py",
+      "sha256": "65a9d091f9e2e9d29cb94fa05163e6c7513e9b1e4530fb6c18ee588ba4ad8777"
+    },
+    {
+      "file": "production\\cinematic-art\\09\\sources\\scenes_questions.py",
+      "sha256": "a3157bc688660c02dd9b4db6feda7f76dea319ba42671c780a5cfd794a0914e1"
+    },
+    {
+      "file": "10 - The Answer/cover.png",
+      "sha256": "4ffdd1cfd993ab84390facd5ba73ae267466dee59cf91d0bccd48c16e713005e"
+    },
+    {
+      "file": "10 - The Answer/cover.jpg",
+      "sha256": "ee883dd995a402ff55069846926a9d2388992ea0431015806ff8c1e7ba02ec2c"
+    },
+    {
+      "file": "10 - The Answer/cover-thumb.jpg",
+      "sha256": "526dd5ade6879f1a6ac357b395ac125d41103aaad19c52f43edb075456045d01"
+    },
+    {
+      "file": "production/cinematic-art/10/scene.blend",
+      "sha256": "ec33a6778885a13e883466e83200aecd4216595814f20b8e4e9965398756814d"
+    },
+    {
+      "file": "production\\cinematic-art\\10\\scene.png",
+      "sha256": "9a4e4a721f2ec87b1ce98e1bcf7dbe6f26266ab590d28651c6bb11366d4db875"
+    },
+    {
+      "file": "production\\cinematic-art\\10\\sources\\artlib.py",
+      "sha256": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+    },
+    {
+      "file": "production\\cinematic-art\\10\\sources\\render_cover.py",
+      "sha256": "65a9d091f9e2e9d29cb94fa05163e6c7513e9b1e4530fb6c18ee588ba4ad8777"
+    },
+    {
+      "file": "production\\cinematic-art\\10\\sources\\scenes_questions.py",
+      "sha256": "a3157bc688660c02dd9b4db6feda7f76dea319ba42671c780a5cfd794a0914e1"
+    },
+    {
+      "file": "11 - Almost Us/cover.png",
+      "sha256": "6ae594e5f8d97b29674230f13999a8eb0bf97e3571a316f6a0cca272969ee01b"
+    },
+    {
+      "file": "11 - Almost Us/cover.jpg",
+      "sha256": "38d8441679ce271b707b2037c4432fe03ea1d386457322d12babab99aaba82c3"
+    },
+    {
+      "file": "11 - Almost Us/cover-thumb.jpg",
+      "sha256": "31c8154cdebff7c8d628607cf085c12f613ce9e6d46f8942b4a18c3b0d186276"
+    },
+    {
+      "file": "production/cinematic-art/11/scene.blend",
+      "sha256": "8a0ff10785f790cf1bedf49563062f1535aaabecf99c02ad6b3b8011db4277f2"
+    },
+    {
+      "file": "production\\cinematic-art\\11\\scene.png",
+      "sha256": "f2f5492f313184b00b269657d943a5add45d0e1972f31cfad83323e1a8d7e0de"
+    },
+    {
+      "file": "production\\cinematic-art\\11\\sources\\artlib.py",
+      "sha256": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+    },
+    {
+      "file": "production\\cinematic-art\\11\\sources\\render_cover.py",
+      "sha256": "65a9d091f9e2e9d29cb94fa05163e6c7513e9b1e4530fb6c18ee588ba4ad8777"
+    },
+    {
+      "file": "production\\cinematic-art\\11\\sources\\scenes_after.py",
+      "sha256": "bc17309ff149a5720f68f552f3b3710b75225141f055cd0c5bedcaa6275f198a"
+    },
+    {
+      "file": "12 - Don't Look For Me/cover.png",
+      "sha256": "8708fbed75d1fa0f94bdce320449fc958745796aafd8c9a5e808f44bc85d250f"
+    },
+    {
+      "file": "12 - Don't Look For Me/cover.jpg",
+      "sha256": "fb2a49b5e3b98a44e2aae279eedf5fe43c2f51708407a46ab44e500013348f50"
+    },
+    {
+      "file": "12 - Don't Look For Me/cover-thumb.jpg",
+      "sha256": "ae4b2c568c4746f0345372554dcbe63f84fb361cba3be09838e5d49ae63d63dd"
+    },
+    {
+      "file": "production/cinematic-art/12/scene.blend",
+      "sha256": "91745f3f3bbc9dfd48dade286a1adc90160b1aa76ea3ce9950997fa7c78d977a"
+    },
+    {
+      "file": "production\\cinematic-art\\12\\scene.png",
+      "sha256": "185de68be19fb5c5e7a5d3fcf5fd7632bbfedf755b7d5506d16722613c87caa6"
+    },
+    {
+      "file": "production\\cinematic-art\\12\\sources\\artlib.py",
+      "sha256": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+    },
+    {
+      "file": "production\\cinematic-art\\12\\sources\\render_cover.py",
+      "sha256": "1fd3dcca130af2b286e662df1ffacca2c250105f7ca70bf789664e1f1228f6fe"
+    },
+    {
+      "file": "production\\cinematic-art\\12\\sources\\scenes_after.py",
+      "sha256": "67c3824a989776e03d8a230880be336cbcc5c9139f0ed749bd19fead7f1de092"
+    },
+    {
+      "file": "13 - Alone, But Not Empty/cover.png",
+      "sha256": "f4d7a27992ebaf92d621a8d2a75adc6445ff4b889294c47f55c5f01bf6935fb2"
+    },
+    {
+      "file": "13 - Alone, But Not Empty/cover.jpg",
+      "sha256": "b46608821e0d8d8040f5100f2bdb961602943d94f393ffeaa6ab230264947910"
+    },
+    {
+      "file": "13 - Alone, But Not Empty/cover-thumb.jpg",
+      "sha256": "ac203b10d7f09b9f42fbb18aa2291029be67df370377d993ecec3e057adb539c"
+    },
+    {
+      "file": "production/cinematic-art/13/scene.blend",
+      "sha256": "1682bcf4a6c43ab2d75670d5248103a177d1db406bed8be5136adcf4a06d771e"
+    },
+    {
+      "file": "production\\cinematic-art\\13\\scene.png",
+      "sha256": "ffbcdb507f5bc4611df60ee4ee888692343003636f700ba738a849d400d1444b"
+    },
+    {
+      "file": "production\\cinematic-art\\13\\sources\\artlib.py",
+      "sha256": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+    },
+    {
+      "file": "production\\cinematic-art\\13\\sources\\render_cover.py",
+      "sha256": "1fd3dcca130af2b286e662df1ffacca2c250105f7ca70bf789664e1f1228f6fe"
+    },
+    {
+      "file": "production\\cinematic-art\\13\\sources\\scenes_after.py",
+      "sha256": "67c3824a989776e03d8a230880be336cbcc5c9139f0ed749bd19fead7f1de092"
+    }
+  ]
+}

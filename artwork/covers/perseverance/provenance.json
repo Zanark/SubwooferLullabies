@@ -3,11 +3,72 @@
   "baseline_revision": 3,
   "handoff_sha256": "5cb5aab8cfea938caed4423945c97dbc56aadf4b3797baeac340b4a4f227d3d2",
   "recipe": "../../../tools/pixel_cover_scenes.py",
-  "recipe_sha256": "f7e3a5785ab4bba07c6c6ecf85e80c837bd562b1ca171112a1a2c21aac75b1ea",
+  "recipe_sha256": "aaecfc5dbb58611dead252fb2ab4073abe9bd1a77d3b8a86f24fdc1249501794",
   "native_pixels": [
     256,
     256
   ],
-  "editable_cells": 458752,
-  "live_studio_mutated": false
+  "editable_cells": 589824,
+  "live_studio_mutated": false,
+  "revision_note": "Dithered continuous-color illumination; corrected object support, perspective, physical contacts and light/reflection placement. Preserved project/layer/frame identity and separate typography.",
+  "previous_source_sha256": "9cec104f052077c6a15be44cd0ba4c312e363a695c992fa555734baeee368d28",
+  "surface_texture": {
+    "recipe": "../../../tools/cover_texture.py",
+    "recipe_sha256": "80d8a3cb9bbaac81c4eb20af15baadd063ffe540d8cb4204475f781b6b7b461d",
+    "configuration": "texture.json",
+    "configuration_sha256": "f5cf4f01bb46e5bcc4d61fc22e4a9c511ffc11d4615f3883bfc6a968a9019e97",
+    "base_content_sha256": "19dae50d4619accc31dcf99c76a2c5aec893b8968445f1db13e2630edde16440",
+    "generated_layers_sha256": {
+      "texture-dither": "cf062dc2c21d381c3d9ae7e05ce7291af96655b290b80732f4c6b49b70ea9b97",
+      "texture-hatching": "36aec9ea038a58f8e65352ed3af063303d855857bdabc907371f93a244182682"
+    },
+    "material_regions": [
+      {
+        "material": "left brick pier",
+        "eligible": 5130,
+        "hatch_cells": 632,
+        "dither_cells": 908
+      },
+      {
+        "material": "right brick pier",
+        "eligible": 4924,
+        "hatch_cells": 599,
+        "dither_cells": 913
+      },
+      {
+        "material": "stair flight 1 stringer",
+        "eligible": 729,
+        "hatch_cells": 100,
+        "dither_cells": 101
+      },
+      {
+        "material": "stair flight 2 stringer",
+        "eligible": 0,
+        "hatch_cells": 0,
+        "dither_cells": 0
+      },
+      {
+        "material": "stair flight 3 stringer",
+        "eligible": 388,
+        "hatch_cells": 51,
+        "dither_cells": 88
+      },
+      {
+        "material": "stair flight 4 stringer",
+        "eligible": 0,
+        "hatch_cells": 0,
+        "dither_cells": 0
+      },
+      {
+        "material": "stair flight 5 stringer",
+        "eligible": 33,
+        "hatch_cells": 11,
+        "dither_cells": 2
+      }
+    ],
+    "original_art_layers_unchanged": true,
+    "typography_unchanged": true,
+    "live_studio_mutated": false,
+    "note": "Recipe replay is explicit and refuses modified art/effects. Normal export uses saved layers."
+  }
 }

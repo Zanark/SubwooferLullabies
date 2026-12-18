@@ -1,9 +1,9 @@
 # euphoria - upload and copyright risk note
 
 **Reviewed:** 2026-09-24  
-**Track:** Original Eurodance learning loop / formerly *Original Eurodance-style learning loop*  
+**Track:** Full-length original Eurodance arrangement / formerly *Original Eurodance-style learning loop*  
 **Source file:** `euphoria.strudel`  
-**Source SHA-256:** `a5a1e310e61395f3ead8dece8e01edc827cb02775880881960303f196ac07d1a`
+**Source SHA-256:** `c94889b3cb784567acd771494cb59a3a047a6b67d8c19370a832444888e97a16`
 
 Buoyant dance-floor energy; independent of the game story.
 
@@ -32,7 +32,7 @@ RolandTR909 kick, snare and hi-hat recordings; synthesized sawtooth bass and lea
 
 No applicable sample-data permission grant for the selected TR909 files was established in tidal-drum-machines. The repository's open license question is not a license. Public availability, the hardware bank name, or a license for another sample library does not establish CC0 or royalty-free status for these recordings.
 
-Recovered from the original Eurodance learning example in the conversation. It was supplied as an original example, not a transcription of the requested commercial song. That stated intent is not an independent similarity clearance. Do not describe this as a licensed cover/remix of that commercial recording.
+Expanded from the original Eurodance learning example into an original full-length arrangement with additional drums, synth parts and contrasting sections. Neither version is a transcription of the requested commercial song. That stated intent is not an independent similarity clearance. Do not describe this as a licensed cover/remix of that commercial recording.
 
 ## Before uploading
 

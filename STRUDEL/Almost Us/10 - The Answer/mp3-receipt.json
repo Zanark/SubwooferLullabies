@@ -1,0 +1,15 @@
+{
+  "file": "10 - The Answer.mp3",
+  "encoder": "lamejs1.2.1",
+  "kbps": 192,
+  "sampleRate": 48000,
+  "channels": 2,
+  "wav_sha256": "42c1130b21fbecab239230a66795ad75f854d27687b475c42aebadc13681f813",
+  "mp3_sha256": "85ad4681a32709e8333e8c5f837fef04040238a4abcd2285c00f56d1c874240d",
+  "bytes": 3744734,
+  "created": "2026-10-12T21:32:07.549Z",
+  "gapless": false,
+  "encoder_sha256": "891234b06a1e4bb91d73584d0083b42d14eb82057639c460978a4c33ea702979",
+  "album": "Almost Us",
+  "note": "Full-length derivative; MP3 encoder delay/padding applies. WAV is the exact-time master."
+}

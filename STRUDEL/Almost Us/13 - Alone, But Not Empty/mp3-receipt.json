@@ -1,0 +1,15 @@
+{
+  "file": "13 - Alone, But Not Empty.mp3",
+  "encoder": "lamejs1.2.1",
+  "kbps": 192,
+  "sampleRate": 48000,
+  "channels": 2,
+  "wav_sha256": "8273a7389d45f02443977ef176f7f143ea225bed1a47a9afd74aa23b6ca8b3ee",
+  "mp3_sha256": "446ab73c670f4bec338a7f43b92c1a15c1f2946ee8ad82c8321d1afd97af4377",
+  "bytes": 4752744,
+  "created": "2026-10-12T21:35:08.375Z",
+  "gapless": false,
+  "encoder_sha256": "891234b06a1e4bb91d73584d0083b42d14eb82057639c460978a4c33ea702979",
+  "album": "Almost Us",
+  "note": "Full-length derivative; MP3 encoder delay/padding applies. WAV is the exact-time master."
+}

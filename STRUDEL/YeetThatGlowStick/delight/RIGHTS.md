@@ -1,9 +1,9 @@
 # delight - upload and copyright risk note
 
 **Reviewed:** 2026-09-24  
-**Track:** Item discovery stinger / formerly *Something Useful*  
+**Track:** Item discovery / album arrangement / formerly *Something Useful*  
 **Source file:** `delight.strudel`  
-**Source SHA-256:** `c5d7063578035b7682f20b8119fa2e3849d44cdb5f7c6b68f58c215a0eddca35`
+**Source SHA-256:** `182773290a6bc99c443de29ee45b8339222388ef2fd1c2109a0a78cc060cf396`
 
 A small, useful discovery brings a moment of satisfaction rather than victory.
 

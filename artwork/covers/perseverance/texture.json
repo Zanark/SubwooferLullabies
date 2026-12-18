@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "title": "perseverance",
+  "medium": "pixel",
+  "light": [
+    137,
+    49,
+    174
+  ],
+  "layers": [
+    "texture-dither",
+    "texture-hatching"
+  ],
+  "regions": [
+    {
+      "name": "left brick pier",
+      "layer": "architecture",
+      "shape": {
+        "rect": [
+          2,
+          24,
+          49,
+          231
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.55
+      },
+      "strength": 0.8,
+      "spacing": 6
+    },
+    {
+      "name": "right brick pier",
+      "layer": "architecture",
+      "shape": {
+        "rect": [
+          210,
+          24,
+          253,
+          231
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.55
+      },
+      "strength": 0.8,
+      "spacing": 6
+    },
+    {
+      "name": "stair flight 1 stringer",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            57,
+            225
+          ],
+          [
+            169,
+            192
+          ],
+          [
+            182,
+            196
+          ],
+          [
+            71,
+            231
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.2882882882882883
+      },
+      "strength": 0.65,
+      "spacing": 5
+    },
+    {
+      "name": "stair flight 2 stringer",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            169,
+            193
+          ],
+          [
+            75,
+            156
+          ],
+          [
+            86,
+            160
+          ],
+          [
+            181,
+            199
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": 0.37894736842105264
+      },
+      "strength": 0.65,
+      "spacing": 5
+    },
+    {
+      "name": "stair flight 3 stringer",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            75,
+            157
+          ],
+          [
+            173,
+            118
+          ],
+          [
+            182,
+            122
+          ],
+          [
+            85,
+            163
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.3917525773195876
+      },
+      "strength": 0.65,
+      "spacing": 5
+    },
+    {
+      "name": "stair flight 4 stringer",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            173,
+            119
+          ],
+          [
+            102,
+            87
+          ],
+          [
+            109,
+            91
+          ],
+          [
+            181,
+            125
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": 0.4305555555555556
+      },
+      "strength": 0.65,
+      "spacing": 5
+    },
+    {
+      "name": "stair flight 5 stringer",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            102,
+            88
+          ],
+          [
+            136,
+            53
+          ],
+          [
+            141,
+            57
+          ],
+          [
+            108,
+            94
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -1.0303030303030303
+      },
+      "strength": 0.65,
+      "spacing": 5
+    }
+  ],
+  "protection": "Original layers, opaque occluders, water, highlight cores, joints and silhouettes.",
+  "hatch_strength": 1.0,
+  "dither_strength": 1.0
+}

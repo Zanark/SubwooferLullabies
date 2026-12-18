@@ -1,0 +1,18 @@
+{
+  "peak": 0.59734708070755,
+  "rms": 0.06050438341713349,
+  "frames": 8064000,
+  "sampleRate": 48000,
+  "nonfinite": 0,
+  "events": 861,
+  "title": "Finding a Home in You",
+  "seconds": 168,
+  "rendered_at": "2026-10-12T21:08:45.595Z",
+  "file": "01 - Finding a Home in You.wav",
+  "score_sha256": "0112c603e3ef49eeef26cb07d34086c4ac03dbab3186c9b3dbe453676c789afb",
+  "engine_sha256": "f2cdd64fd9295b482f5ae6f89d6b4f35be9d1aa1ec09e2016726d2d86f3ebb2e",
+  "bank_sha256": "a4ebea273902d44c5dee72f9e77a79e5a0337fe77f5747a500d590d906978c5c",
+  "wav_sha256": "1caa7bc13e2fac910961c154f9be0e9fc63941a7196ed16ddf686f97ea9544d4",
+  "engine": "@strudel/core1.2.6 + superdough1.3.0",
+  "render": "Finite Strudel Haps through SuperDough, chunked48kHz stereo OfflineAudioContext; deterministic Web Audio room sends; no compressor/limiter."
+}

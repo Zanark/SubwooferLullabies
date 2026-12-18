@@ -1,0 +1,18 @@
+{
+  "peak": 0.5959729552268982,
+  "rms": 0.05169822666018495,
+  "frames": 9504000,
+  "sampleRate": 48000,
+  "nonfinite": 0,
+  "events": 987,
+  "title": "Alone, But Not Empty",
+  "seconds": 198,
+  "rendered_at": "2026-10-12T21:20:42.771Z",
+  "file": "13 - Alone, But Not Empty.wav",
+  "score_sha256": "9160e096078e1e583234dc2e57d30fa1b1a8890e4f5b339ad0c4ce5c01450b51",
+  "engine_sha256": "f2cdd64fd9295b482f5ae6f89d6b4f35be9d1aa1ec09e2016726d2d86f3ebb2e",
+  "bank_sha256": "a4ebea273902d44c5dee72f9e77a79e5a0337fe77f5747a500d590d906978c5c",
+  "wav_sha256": "8273a7389d45f02443977ef176f7f143ea225bed1a47a9afd74aa23b6ca8b3ee",
+  "engine": "@strudel/core1.2.6 + superdough1.3.0",
+  "render": "Finite Strudel Haps through SuperDough, chunked48kHz stereo OfflineAudioContext; deterministic Web Audio room sends; no compressor/limiter."
+}

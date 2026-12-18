@@ -11,6 +11,20 @@ native/preview/full exports and corresponding collection frames. Actual environm
 water, reflections and ripples remain. Only the symbol pixels were changed in the saved
 projects; unrelated artwork and all nine unaffected covers were preserved byte-for-byte.
 The shared droplet helper and its calls were also removed from the historical recipe.
+The later September 27 lighting/support pass revises **all fourteen** covers: depth and
+light falloffs use localized pixel dithering between neighboring swatches. Masonry seams,
+record grooves, cassette reels, lettering and other hard material edges remain crisp.
+Glowsticks and props now have visible support or water contact; ladder rungs recede toward
+the hatch, switchback stairs connect to wall landings, daylight shafts share a direction,
+and the underwater piano/bench meet the seabed. Dismay intentionally remains a falling-debris
+cinematic. These are coherent stylized compositions, not physically certified simulations.
+The consistency follow-up removes Delight's floating sparkle crosses, gives Determination
+shared rail/rung geometry and wall standoffs, replaces Resilience's nested rings with one
+bolted flange and a continuous interior, and sizes Relief's loose lid to the opening.
+Courage and Hope use RGB-mixed, see-through lighting quantized with native pixel dithering;
+this retains underlying surfaces rather than replacing them with opaque light triangles.
+The [inspection receipt](inspection-20260927.json) records per-title changes, unchanged
+metadata/lettering, opened-preview hashes, exact changed paths and validation results.
 This visible archive follows the environment-only, no-decorative-droplet direction; it
 is not a byte-identical snapshot of the earlier artwork. The first-edition exporter is
 not a supported production entry point; use the current mixed-media pipeline.
@@ -45,9 +59,27 @@ studio was not replaced. Private handoffs are kept outside this repository.
 ## Historical sources
 
 The individual SpriteCanvas documents can still be opened as local files. Do not install
-these archived covers over the current mixed-media edition. Current editing/export
-instructions are in `artwork/covers/README.md`; the maintained entry point is
-`tools/cover_pipeline.py`.
+these archived covers over the current mixed-media edition. The archive-only exporter
+reads saved projects without redrawing them, preserves collection/frame metadata, and
+updates all 42 PNGs plus source/native/preview/full-export hashes:
+
+```powershell
+node .\artwork\archive\pixel-covers-v1\export_pixel_covers.mjs --studio-root C:\devdesk\gamedesk\SpriteCanvas
+node .\artwork\archive\pixel-covers-v1\export_pixel_covers.mjs --studio-root C:\devdesk\gamedesk\SpriteCanvas --check
+```
+
+The maintained recipe is explicitly separate from ordinary export. Before changing it,
+use `draw_pixel_covers.mjs --studio-root <SpriteCanvas> --snapshot <local-json-path>`.
+After editing the recipe, `--merge <that-snapshot>` changes only recipe-delta cells,
+retains unrelated saved edits, and refuses overlapping conflicts or sources changed since
+the snapshot. It preserves project IDs, layer metadata, frame IDs/durations and bitmap
+lettering unless explicitly changed in the recipe. Then run the exporter and open the
+previews. `--check` compares all saved cells against the recipe; a difference can be an
+intentional manual edit, not a reason to redraw it. Locked content is rejected before writes.
+Neither script accesses the live studio or supports installation into STRUDEL.
+
+Current editing/export instructions remain in `artwork/covers/README.md`; its entry point
+is `tools/cover_pipeline.py`, not either archival script.
 
 Music sources and platform/sample-risk conclusions were not changed by the artwork work.
 Each song's rights note records the new pixel-art provenance without claiming legal clearance.

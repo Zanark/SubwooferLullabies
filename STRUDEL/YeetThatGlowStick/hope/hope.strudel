@@ -1,7 +1,9 @@
-// YEET THAT GLOW STICK - LEVEL 5: "Near the Surface"
+// hope - YEET THAT GLOW STICK Level 5.
+// Former working title: "Near the Surface".
 // Blim: roots, air, sunlight through cracks. Hope is tangible; escape is not yet.
-// 32 bars at 88 BPM (87.273s). No boss beat, victory cadence, or early farewell.
-// Preview export: 0-32, 48000 Hz, Multi Channel Orbits OFF. See CUE_SHEET.txt.
+// 48 bars at 88 BPM: 130.909091 seconds. No boss beat, victory cadence, or early farewell.
+// Export: cycles 0-48, 48000 Hz, Multi Channel Orbits OFF. The form loops.
+// Scene changes follow gameplay, never the passing of musical time. See CUE_SHEET.txt.
 
 const scene = 'ascent'; // 'ascent' or 'after-final-journal'
 const listening = false; // true for the cassette itself, not its aftermath.
@@ -36,8 +38,28 @@ const lookUp = note(`<
   [g5 ~ c6 ~ d6 ~ e6 ~]
   [d6 ~ c6 ~ g5 ~ ~ ~]
 >`);
+const rootsAndLight = note(`<
+  [a4 ~ c5 ~ f5 ~ e5 ~]
+  [g4 ~ ~ c5 ~ e5 g5 ~]
+  [a4 ~ d5 ~ f5 ~ ~ e5]
+  [f5 ~ ~ a5 ~ f5 d5 ~]
+  [d5 ~ g5 ~ bb5 ~ a5 ~]
+  [c5 ~ f5 ~ a5 ~ g5 ~]
+  [g5 ~ ~ e5 ~ d5 c5 ~]
+  [e5 ~ g5 ~ d5 ~ ~ ~]
+>`);
+const openSky = note(`<
+  [f5 ~ e5 d5 ~ a4 c5 ~]
+  [e5 ~ g5 ~ c6 ~ ~ g5]
+  [f5 ~ e5 ~ d5 ~ a4 ~]
+  [a5 ~ f5 ~ d5 ~ c5 ~]
+  [g5 ~ bb5 a5 ~ g5 d5 ~]
+  [a5 ~ g5 ~ f5 ~ e5 ~]
+  [c6 ~ g5 ~ e5 ~ d5 ~]
+  [g5 ~ ~ e5 ~ d5 ~ ~]
+>`);
 
-// This response is available ONLY after Blim has heard "Whoever Finds This".
+// These responses are available ONLY after Blim has heard "Whoever Finds This".
 // More space, not a funeral: Blim receives encouragement and keeps climbing.
 const carryTheWords = note(`<
   [a4 ~ c5 ~ d5 ~ e5 ~]
@@ -49,9 +71,25 @@ const carryTheWords = note(`<
   [e5 ~ ~ g5 ~ ~ ~ ~]
   [d5 ~ ~ ~ ~ ~ ~ ~]
 >`);
+const quietEncouragement = note(`<
+  [~ c5 ~ ~ a4 ~ d5 ~]
+  [g4 ~ ~ ~ c5 ~ e5 ~]
+  [~ a4 ~ ~ d5 ~ ~ ~]
+  [d5 ~ ~ f5 ~ ~ ~ ~]
+  [~ bb4 ~ ~ d5 ~ ~ ~]
+  [c5 ~ ~ a4 ~ d5 ~ ~]
+  [~ e5 ~ ~ g5 ~ ~ ~]
+  [d5 ~ ~ ~ ~ e5 ~ ~]
+>`);
 const melody = carryingTheWords
-  ? arrange([8, carryTheWords], [8, silence], [8, carryTheWords], [8, silence])
-  : arrange([8, freshAir], [8, lookUp], [8, silence], [8, freshAir]);
+  ? arrange(
+      [8, carryTheWords], [8, silence], [8, carryTheWords], [8, silence],
+      [8, quietEncouragement], [8, carryTheWords.mask("[1 0 1 0]")]
+    )
+  : arrange(
+      [8, freshAir], [8, lookUp], [8, silence], [8, freshAir],
+      [8, rootsAndLight], [8, openSky]
+    );
 
 stack(
   note(`<
@@ -88,21 +126,23 @@ stack(
     .delay(0.45).delaytime(45 / 88).delayfeedback(0.5)
     .room(0.6).roomsize(2).roomfade(0.1),
 
-  // The human-traces timbre from Level 2 returns in the final-journal aftermath.
+  // The human-traces timbre returns only in the final-journal aftermath.
   note("[~ a4 ~ c5 ~ d5 e5 ~]")
-    .mask("<0!16 1 0!15>")
+    .mask("<0!16 1 0!23 1 0!7>")
     .sound("triangle").fm(0.8).fmh(2).lpf(2200)
     .attack(0.01).decay(0.2).sustain(0).release(0.22)
     .gain(carryingTheWords && !listening ? 0.05 : 0)
     .orbit(4).room(0.38).roomsize(2).roomfade(0.1).delay(0),
 
   note("[d2 ~ ~ ~ d2 ~ ~ ~]")
+    .mask("<1!32 0!4 1!12>")
     .sound("sine").penv(8).pdecay(0.05).lpf(700)
     .attack(0.001).decay(0.1).sustain(0).release(0.03)
     .gain(carryingTheWords ? 0 : 0.09)
     .orbit(5).room(0).delay(0),
 
   sound("[~ white ~ white ~ white ~ white]")
+    .mask("<1!32 0!8 1!8>")
     .hpf(2800).lpf(5000)
     .attack(0.001).decay(0.02).sustain(0).release(0.01)
     .gain(carryingTheWords || listening ? 0 : 0.015)

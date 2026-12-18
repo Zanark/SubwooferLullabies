@@ -1,13 +1,13 @@
 {
   "title": "YeetThatGlowStick",
-  "description": "Original environment-only pixel artwork for the twelve-track YeetThatGlowStick game soundtrack: an abandoned cistern, worn rising stairs, broken rails, distant daylight and a cyan glowstick floating above its ripples. No characters, faces, bodies, character silhouettes or decorative droplet symbols. Seven editable native 256px layers; separately composed Cascadia Mono type.",
+  "description": "Original environment-only pixel artwork for the twelve-track YeetThatGlowStick game soundtrack: an abandoned cistern, worn rising stairs, broken rails, distant daylight and a cyan glowstick resting on the water surface. No characters, faces, bodies, character silhouettes or decorative droplet symbols. Editable native 256px scene and material-texture layers; separately composed Cascadia Mono type.",
   "source": "YeetThatGlowStick.spritecanvas.json",
-  "source_sha256": "ecc83d43e94bcc6a1658cf3e4935f3e80de89c8c26fddce238cdc0d5631d52c1",
-  "scene_sha256": "b7b06d121314f4ed91c3a8f096cc5fd04ff37baeaf465538237fa3bef21f9a62",
-  "design_sha256": "21fd4aec668c94f83e3f91964d4c52234a86cc676a86facba16ceb381a45838b",
-  "provenance_sha256": "c6526fb8a0127c67be9e2a3ae2e35e81418e047c1868e980d91575f2107d887f",
-  "export_sha256": "812dcd2a5917af062a15a8c8da190ba76e218fcd464db3fa805ab0d2fbc4ddc1",
-  "preview_sha256": "150f0ebc4dad612e657b36fe416a5158f3ffeac902f270abe849627bebed717f",
+  "source_sha256": "910ba2214663b3b24745a8c0d2f25851804c77fbd8dff5cb931937ef6c2d7153",
+  "scene_sha256": "7a204f2fe503d383f91585a55b5fa984879de8559f4688674c8dc2358987506b",
+  "design_sha256": "0fea035e68b78a3cd8c5714dac66f2ec3660f73d021ab0936bfd6c70c6053810",
+  "provenance_sha256": "1160f3db45eddf871bdc6dbbc31d80a1ba86cf111d8af1857b2ebc18611d5a37",
+  "export_sha256": "a20c6f581e2aa86ef6a0ee8563a3aa9ecef5493c1faa42d01bd931d053acec82",
+  "preview_sha256": "145be6301b4930fe3a48214ce52a9f1ad0ca7f497a9c603dd040ac465731e9fd",
   "medium": "pixel",
   "native_size": [
     256,
@@ -39,5 +39,8 @@
   "excluded_tracks": [
     "serenity",
     "euphoria"
-  ]
+  ],
+  "texture_sources_sha256": {
+    "texture.json": "894e156a3b8cd15f1da3db1cec435621d038e056a7da69ed3a123b8940515fd1"
+  }
 }

@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "title": "delight",
+  "medium": "pixel",
+  "light": [
+    122,
+    136,
+    115
+  ],
+  "layers": [
+    "texture-dither",
+    "texture-hatching"
+  ],
+  "regions": [
+    {
+      "name": "recessed wall bricks",
+      "layer": "architecture",
+      "shape": {
+        "rect": [
+          0,
+          24,
+          255,
+          219
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.55
+      },
+      "strength": 0.8,
+      "spacing": 6,
+      "exclude": {
+        "arches": [
+          [
+            129,
+            121,
+            74,
+            84,
+            74,
+            220
+          ]
+        ]
+      }
+    },
+    {
+      "name": "left stone plinth",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            57,
+            177
+          ],
+          [
+            130,
+            206
+          ],
+          [
+            130,
+            227
+          ],
+          [
+            57,
+            196
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": 0.41
+      },
+      "strength": 1,
+      "spacing": 6
+    },
+    {
+      "name": "right stone plinth",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            137,
+            204
+          ],
+          [
+            201,
+            174
+          ],
+          [
+            201,
+            194
+          ],
+          [
+            137,
+            225
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.45
+      },
+      "strength": 1,
+      "spacing": 6
+    },
+    {
+      "name": "left case side",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            57,
+            147
+          ],
+          [
+            130,
+            179
+          ],
+          [
+            130,
+            194
+          ],
+          [
+            57,
+            165
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": 0.43
+      },
+      "strength": 0.6,
+      "spacing": 5
+    },
+    {
+      "name": "right case side",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            137,
+            179
+          ],
+          [
+            201,
+            148
+          ],
+          [
+            201,
+            163
+          ],
+          [
+            137,
+            193
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.45
+      },
+      "strength": 0.65,
+      "spacing": 5
+    }
+  ],
+  "protection": "Original layers, opaque occluders, water, highlight cores, joints and silhouettes.",
+  "hatch_strength": 1.0,
+  "dither_strength": 1.0
+}

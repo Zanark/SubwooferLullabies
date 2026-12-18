@@ -1,7 +1,9 @@
-// YEET THAT GLOW STICK - LEVEL 3: "The Long Climb"
+// determination - YEET THAT GLOW STICK Level 3.
+// Former working title: "The Long Climb".
 // Blim: effort, wrong turns, traces of company, and a shaft that keeps going.
-// 32 bars at 96 BPM (80s). The headlamp is found toward the END of this level.
-// Preview export: 0-32, 48000 Hz, Multi Channel Orbits OFF. See CUE_SHEET.txt.
+// 48 bars at 96 BPM: 120 seconds. The headlamp is found toward the END of the level.
+// Export: cycles 0-48, 48000 Hz, Multi Channel Orbits OFF. The form loops.
+// Scene changes follow gameplay, never the passing of musical time. See CUE_SHEET.txt.
 
 const scene = 'climbing'; // 'climbing', 'locker-cinematic', or 'after-locker'
 const listening = false; // true previews a quieter, lead-free cassette mix.
@@ -35,9 +37,29 @@ const findAnotherWay = note(`<
   [f5 ~ d5 c5 bb4 ~ ~ ~]
   [e5 ~ c#5 ~ a4 ~ e5 ~]
 >`);
+const testTheFoothold = note(`<
+  [d5 ~ ~ a4 ~ e5 f5 ~]
+  [c5 ~ ~ a4 ~ d5 ~ f5]
+  [bb4 ~ d5 ~ ~ f5 d5 ~]
+  [a4 ~ ~ c#5 ~ e5 ~ ~]
+  [g4 ~ bb4 ~ ~ d5 f5 ~]
+  [a4 ~ d5 ~ e5 ~ f5 ~]
+  [f5 ~ d5 ~ ~ c5 bb4 ~]
+  [e5 ~ ~ d5 ~ c#5 e5 ~]
+>`);
+const reachAgain = note(`<
+  [a4 d5 ~ e5 f5 ~ a5 ~]
+  [c5 ~ d5 f5 ~ a5 g5 ~]
+  [bb4 ~ f5 d5 ~ a5 f5 ~]
+  [c#5 e5 ~ a5 ~ bb5 a5 ~]
+  [bb4 d5 ~ f5 ~ d5 bb4 ~]
+  [a4 ~ e5 f5 ~ a5 f5 e5]
+  [d5 ~ f5 ~ d5 c5 bb4 ~]
+  [a4 ~ c#5 e5 ~ d5 e5 ~]
+>`);
 
-// Only Blim's knowledge AFTER C-19 permits this smaller, unsettled reply.
-// It is not a cinematic reward jingle or a statement of the Guide's full fate.
+// Only Blim's knowledge AFTER C-19 permits these smaller, unsettled replies.
+// They are not a cinematic reward jingle or a statement of the Guide's full fate.
 const carryOn = note(`<
   [~ d5 ~ ~ a4 ~ ~ ~]
   [~ ~ f5 ~ e5 ~ ~ ~]
@@ -48,9 +70,25 @@ const carryOn = note(`<
   [d5 ~ ~ ~ ~ c5 ~ ~]
   [a4 ~ ~ ~ e5 ~ ~ ~]
 >`);
+const gatherYourself = note(`<
+  [~ a4 ~ ~ d5 ~ ~ ~]
+  [~ ~ e5 ~ ~ f5 ~ ~]
+  [~ d5 ~ ~ bb4 ~ ~ ~]
+  [~ e5 ~ ~ ~ c#5 ~ ~]
+  [g4 ~ ~ ~ bb4 ~ ~ ~]
+  [~ a4 ~ ~ d5 ~ e5 ~]
+  [~ d5 ~ ~ ~ bb4 ~ ~]
+  [a4 ~ ~ ~ ~ e5 ~ ~]
+>`);
 const melody = afterLocker
-  ? arrange([8, carryOn], [8, silence], [8, carryOn], [8, carryOn.mask("[1 0 0 0]")])
-  : arrange([8, reach], [8, findAnotherWay], [8, reach.mask("[1 0 1 0]")], [8, findAnotherWay]);
+  ? arrange(
+      [8, carryOn], [8, silence], [8, carryOn], [8, carryOn.mask("[1 0 0 0]")],
+      [8, gatherYourself], [8, carryOn.mask("[1 0 1 0]")]
+    )
+  : arrange(
+      [8, reach], [8, findAnotherWay], [8, reach.mask("[1 0 1 0]")], [8, findAnotherWay],
+      [8, testTheFoothold], [8, reachAgain]
+    );
 
 const music = stack(
   note(`<
@@ -88,12 +126,14 @@ const music = stack(
     .room(0.6).roomsize(2).roomfade(0.1),
 
   note("<[d2 ~ ~ d2 ~ ~ d2 ~] [d2 ~ ~ d2 ~ d2 ~ ~]>")
+    .mask("<1!32 0!2 1!14>")
     .sound("sine").penv(12).pdecay(0.045).lpf(700)
     .attack(0.001).decay(0.1).sustain(0).release(0.03)
     .gain(afterLocker ? 0.07 : 0.15)
     .orbit(4).room(0).delay(0),
 
   sound("[~ ~ white ~ ~ ~ white ~]")
+    .mask("<1!32 0!4 1!12>")
     .hpf(1800).lpf(4000)
     .attack(0.001).decay(0.035).sustain(0).release(0.015)
     .gain(listening ? 0 : (afterLocker ? 0.012 : 0.025))

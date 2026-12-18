@@ -3,13 +3,54 @@
   "baseline_revision": 3,
   "handoff_sha256": "5cb5aab8cfea938caed4423945c97dbc56aadf4b3797baeac340b4a4f227d3d2",
   "recipe": "../../../tools/pixel_cover_scenes.py",
-  "recipe_sha256": "b0a2ffd324f9899034efd1ccbff9cc1d94cf7f9349618e55ab12ed62c4a192e8",
+  "recipe_sha256": "aaecfc5dbb58611dead252fb2ab4073abe9bd1a77d3b8a86f24fdc1249501794",
   "native_pixels": [
     256,
     256
   ],
-  "editable_cells": 458752,
+  "editable_cells": 589824,
   "live_studio_mutated": false,
-  "revision_note": "Removed only decorative droplet pixels from the saved light cel. Original palette, all other pixels and typography preserved; no whole-scene requantization.",
-  "revision_recipe_sha256": "19e8e99a2a3756d963ec0e3b1f6c61382c9113a7c0b63300d97d03d13ca2f5c6"
+  "revision_note": "Dithered continuous-color illumination; corrected object support, perspective, physical contacts and light/reflection placement. Preserved project/layer/frame identity and separate typography.",
+  "previous_source_sha256": "3d8304d11158066a7b2888fc21d607e0b10358fad47575511313d7b2b0dd8022",
+  "surface_texture": {
+    "recipe": "../../../tools/cover_texture.py",
+    "recipe_sha256": "80d8a3cb9bbaac81c4eb20af15baadd063ffe540d8cb4204475f781b6b7b461d",
+    "configuration": "texture.json",
+    "configuration_sha256": "1c2e0478ef596dfb70cb46f10c54bd4a4664a34ef90dfb76f5c9ed8292a27db1",
+    "base_content_sha256": "f232f97c5d3d4ca5441f242cfed665f8f5044d2d66413438d4bd403996639ddf",
+    "generated_layers_sha256": {
+      "texture-dither": "13d81de656173ab06dee9cffd11cc71397a28b0ea94a750de35f46c751fc0029",
+      "texture-hatching": "ff59ac24657e5360610b78600ba001669d37f73fc9fb739ebc666bcc3f945fbe"
+    },
+    "material_regions": [
+      {
+        "material": "outer brick faces",
+        "eligible": 5990,
+        "hatch_cells": 840,
+        "dither_cells": 57
+      },
+      {
+        "material": "receding arch voussoirs",
+        "eligible": 5377,
+        "hatch_cells": 739,
+        "dither_cells": 426
+      },
+      {
+        "material": "left walkway top",
+        "eligible": 2319,
+        "hatch_cells": 135,
+        "dither_cells": 313
+      },
+      {
+        "material": "right walkway top",
+        "eligible": 2304,
+        "hatch_cells": 210,
+        "dither_cells": 363
+      }
+    ],
+    "original_art_layers_unchanged": true,
+    "typography_unchanged": true,
+    "live_studio_mutated": false,
+    "note": "Recipe replay is explicit and refuses modified art/effects. Normal export uses saved layers."
+  }
 }

@@ -1,0 +1,15 @@
+{
+  "file": "12 - Don't Look For Me.mp3",
+  "encoder": "lamejs1.2.1",
+  "kbps": 192,
+  "sampleRate": 48000,
+  "channels": 2,
+  "wav_sha256": "be7c9912a4b09432ab8721602b98bc12f7130b5e8d093422f7fb9b9b0a821550",
+  "mp3_sha256": "51e1869f82f54fba88e169928007ebaed8008fcdad3e6fd7a209a14f1e89d506",
+  "bytes": 3888741,
+  "created": "2026-10-12T21:34:09.377Z",
+  "gapless": false,
+  "encoder_sha256": "891234b06a1e4bb91d73584d0083b42d14eb82057639c460978a4c33ea702979",
+  "album": "Almost Us",
+  "note": "Full-length derivative; MP3 encoder delay/padding applies. WAV is the exact-time master."
+}

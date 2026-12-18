@@ -1,0 +1,3027 @@
+{
+  "schema_version": 1,
+  "requested_hold_plus_release_limits_seconds": {
+    "strings": 11.6,
+    "cello": 8.3,
+    "source": "Parent integration handoff, 2026-10-01",
+    "interpretation": "Instrument-wide maximum envelope budgets, not the duration of every pitch. Existing per-key covers_note_file_duration checks cover score note duration only, not added release. Some recorded files are shorter than these envelope budgets, and every file includes natural decay. No supplied loops exist. The integrating renderer may need separately documented crossfaded sustain extensions from inspected stable portions; none were created here."
+  },
+  "created_at": "2026-10-01T00:02:15.707216+00:00",
+  "base_directory": "C:\\devdesk\\homedesk\\SongsWorkspace\\Almost Us - Confession Edition\\production\\acoustic-sources\\bowed-recordings",
+  "library": {
+    "name": "VS Chamber Orchestra 2: Community Edition",
+    "publisher": "Versilian Studios",
+    "recording_credits": "Sam Gossner & Simon Dalzell",
+    "editing_credits": "Elan Hickler / Soundemote",
+    "instrument_performer_names": "Not identified in archived sources; library-level recording/editing credits only.",
+    "official_url": "https://versilian-studios.com/vsco-community/",
+    "repository_url": "https://github.com/sgossner/VSCO-2-CE",
+    "branch": "SFZ",
+    "commit": "6dd651d55dde97fd4028699be9d4481f26917891",
+    "license": "CC0-1.0",
+    "license_official_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license_source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/LICENSE",
+    "rights_verification": "Official publisher explicitly declares CC0/public domain; official repository contains CC0 1.0 Universal LICENSE. Readme.txt permits samples for ANY purpose, requests credit and asks not to sell raw samples. Isolated instrument notes for authorized local production; no publication.",
+    "credit": "VSCO 2 Community Edition by Versilian Studios / Sam Gossner and Simon Dalzell; sample cutting by Elan Hickler / Soundemote. https://versilian-studios.com/vsco-community/"
+  },
+  "source_documents": [
+    {
+      "source_path": "LICENSE",
+      "local_path": "originals\\LICENSE",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/LICENSE",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/LICENSE",
+      "bytes": 6555,
+      "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+      "git_blob_sha1": "670154e3538863b2d9891fd5483160fbdfc89164"
+    },
+    {
+      "source_path": "README.md",
+      "local_path": "originals\\README.md",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/README.md",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/README.md",
+      "bytes": 445,
+      "sha256": "7390b92b9d58c88e5a96f2be50c5551072c57a457275b5de2ef46a2a2fea71a0",
+      "git_blob_sha1": "3ea77a463213d8ad9b9121b291728f6ecac177c6"
+    },
+    {
+      "source_path": "Readme.txt",
+      "local_path": "originals\\Readme.txt",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Readme.txt",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Readme.txt",
+      "bytes": 1883,
+      "sha256": "e0c398cff9660ccc52588b8e4e1554941709996488805f04298bd6e0a7993fcf",
+      "git_blob_sha1": "b7a1941bcb77561148bd6abea2dfceb6e2edf9c2"
+    },
+    {
+      "source_path": "CelloEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\CelloEnsSusVib-Quiet.sfz",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/CelloEnsSusVib-Quiet.sfz",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/CelloEnsSusVib-Quiet.sfz",
+      "bytes": 1617,
+      "sha256": "387a04fda4b56f2ddda0f402cb7093e092c3ae97edbbae1263eebbcce9ac5821",
+      "git_blob_sha1": "dac0009b38effd46d19311bc5243d64be8bd1350"
+    },
+    {
+      "source_path": "ViolaEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\ViolaEnsSusVib-Quiet.sfz",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/ViolaEnsSusVib-Quiet.sfz",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/ViolaEnsSusVib-Quiet.sfz",
+      "bytes": 1631,
+      "sha256": "99ca4342aa259202d7fcaabf412ec48ac3a1feef21b988885c3d2de383f8585c",
+      "git_blob_sha1": "56d7c8097fed3a5158dcc0ad0c863ad7aa6fae74"
+    },
+    {
+      "source_path": "ViolinEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\ViolinEnsSusVib-Quiet.sfz",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/ViolinEnsSusVib-Quiet.sfz",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/ViolinEnsSusVib-Quiet.sfz",
+      "bytes": 1368,
+      "sha256": "4716680aae0affbf427f55ab5d1301ced2a43245714db7bef4bc9f742de41734",
+      "git_blob_sha1": "2750b93d68de0a49ed16c9731dc90f037ae2e762"
+    }
+  ],
+  "publisher_evidence": {
+    "local_path": "evidence\\publisher-page.html",
+    "download_url": "https://versilian-studios.com/vsco-community/",
+    "bytes": 176551,
+    "sha256": "90da80dd636b8a08a84f1fc0cd01a08b88fbdb4aa4e46d5a3c51a9216741ae9c",
+    "license_excerpts": [
+      ", and students around the world to create better sounding music for free and learn more about the process of sample library development. The library is under a Creative Commons 0 (i.e. public domain) license. That&#8217;s right, you can download 3 GB of samples for free with no rules, no royalties, no limits on how or when you can use it, no annoying e-mail signups, and so on. If you&#8217;re un",
+      " you can download the original .wav samples and build your own instruments in any format you desire! Bonus: includes VSCO 1 Percussion + Miscellania 1 &amp; 2. Licensed under CC0 (Creative Commons Zero) you can do whatever you want with these samples. If 3,000 samples sounds a bit daunting to work with, don&#8217;t worry; we put together a 256-sample pack and a 50-sample pack for a simpler exper"
+    ]
+  },
+  "score_snapshot": [
+    {
+      "path": "04 - Until Morning\\score.json",
+      "sha256": "665eb7c28d863e6f852cfa0126361384e184774cd2e329b5b2d4c7eb120e5c91",
+      "track_id": 4
+    },
+    {
+      "path": "05 - Tell Me Everything\\score.json",
+      "sha256": "e9c664a3222a346fb6149e0455d4678be5eb56f03ab5a1c228f59d402fbae675",
+      "track_id": 5
+    },
+    {
+      "path": "06 - This Is Getting Serious\\score.json",
+      "sha256": "b21c159aad04aaae91c57784d6d1431408e70d1609cc0d6dc752772a5476d190",
+      "track_id": 6
+    },
+    {
+      "path": "07 - I Think I'm Falling\\score.json",
+      "sha256": "7eef5acb871af7f9994ca99240f6f81ec7047d764adc453f5aeafba25ee65638",
+      "track_id": 7
+    },
+    {
+      "path": "09 - What If\\score.json",
+      "sha256": "4d8bf89ff6787a4226e602a9ec3e17301ee50f1f86cf128b02b10e2d54fdc78f",
+      "track_id": 9
+    },
+    {
+      "path": "11 - Almost Us\\score.json",
+      "sha256": "1a44ed1519b38a2d34a1825a2004f0db2621e688ab44c11bae54c1479f704cb0",
+      "track_id": 11
+    },
+    {
+      "path": "13 - Alone, But Not Empty\\score.json",
+      "sha256": "a9828a87068fb5a4fc385b006595f48bd026a99e14b7d62934195e1583d89ae9",
+      "track_id": 13
+    }
+  ],
+  "required_midi_keys": {
+    "strings": [
+      43,
+      45,
+      46,
+      48,
+      50,
+      53,
+      55,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      64,
+      65,
+      66,
+      67,
+      69,
+      71,
+      72,
+      74,
+      76,
+      79
+    ],
+    "cello": [
+      45,
+      47,
+      48,
+      50,
+      52,
+      53,
+      54,
+      55,
+      57,
+      58,
+      59,
+      60,
+      62,
+      64
+    ]
+  },
+  "selection": {
+    "dynamic": "Quiet patches, v1 recordings only",
+    "articulation": "Bowed sustain with vibrato (susvib); no pizzicato, tremolo, spiccato or impact samples",
+    "sample_count": 18,
+    "total_wav_bytes": 41141032,
+    "max_abs_transposition_semitones": 2,
+    "strings_register_split": [
+      {
+        "lokey": 43,
+        "hikey": 47,
+        "section": "cello"
+      },
+      {
+        "lokey": 48,
+        "hikey": 60,
+        "section": "viola"
+      },
+      {
+        "lokey": 61,
+        "hikey": 79,
+        "section": "violin"
+      }
+    ],
+    "cello_is_section_not_solo": true,
+    "strings_register_exceptions": [
+      {
+        "midi": 55,
+        "section": "cello",
+        "reason": "The nominal viola-55 file is shorter than track 11's 8.5-second note. Existing cello-57 transposed down two semitones provides 9.912510708662971 seconds of full-file playback."
+      },
+      {
+        "midi": 67,
+        "section": "violin",
+        "reason": "Existing violin-69 transposed down two semitones replaces violin-66 for track 4's 8.9-second note. This extends that sample's original lower key bound from 68 to 67 in the local descriptor only."
+      }
+    ]
+  },
+  "integration": {
+    "archive_policy": "Originals unmodified, including headers. This is a subset: archived full SFZ patches reference additional undownloaded regions. Use instrument_key_maps, not full upstream SFZ patches blindly.",
+    "pitch_policy": "Use numeric source_root_midi / SFZ pitch_keycenter. Filename octaves differ from scientific C4=MIDI60; do not infer roots from filenames or WAV metadata.",
+    "gain_policy": "Quiet SFZ v1 volume is +16 dB cello, +28 dB viola, +20 dB violin: source compensation, not normalized target gains. Apply deliberately with headroom; do not double-normalize or clip.",
+    "tuning_policy": "sfz_tune_cents is explicit tune or SFZ default zero. No independent acoustic tuning measurement/retuning was performed.",
+    "loop_policy": "Use only supplied SFZ or RIFF smpl loop metadata. Empty arrays mean no supplied loop points. No invented loops, time stretching, file edits, conversions, normalization or sample-bank import performed.",
+    "sustain_duration_policy": "available_unlooped_seconds is full file duration at target pitch, not guaranteed flat sustain. Release/room decay is part of the file. Duration warnings are lower bounds on sustain limitations. Review longest notes; deliberate derivative processing may be needed for longer sustain.",
+    "quality_boundary": "Recorded-source and PCM/container integrity verified. No listening/audition or subjective quality acceptance claimed.",
+    "velocity_policy": "Quiet SFZ assigns v1 across velocity 0-127. Only soft layer acquired; no dynamic morphing or round robin."
+  },
+  "patches": {
+    "cello": {
+      "source_sfz": "originals\\CelloEnsSusVib-Quiet.sfz",
+      "control": {
+        "default_path": "Strings\\Cello Section\\susvib\\"
+      },
+      "global": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "0"
+      },
+      "group": {},
+      "regions": [
+        {
+          "original_opcodes": {
+            "sample": "susvib_A2_v1_1.wav",
+            "lokey": "55",
+            "hikey": "58",
+            "pitch_keycenter": "57",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_A2_v1_1.wav",
+            "lokey": "55",
+            "hikey": "58",
+            "pitch_keycenter": "57",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_A2_v1_1.wav",
+          "root_midi": 57,
+          "lokey": 55,
+          "hikey": 58
+        },
+        {
+          "original_opcodes": {
+            "sample": "susvib_B1_v1_1.wav",
+            "lokey": "45",
+            "hikey": "48",
+            "pitch_keycenter": "47",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_B1_v1_1.wav",
+            "lokey": "45",
+            "hikey": "48",
+            "pitch_keycenter": "47",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_B1_v1_1.wav",
+          "root_midi": 47,
+          "lokey": 45,
+          "hikey": 48
+        },
+        {
+          "original_opcodes": {
+            "sample": "susvib_B3_v1_1.wav",
+            "lokey": "69",
+            "hikey": "72",
+            "pitch_keycenter": "71",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_B3_v1_1.wav",
+            "lokey": "69",
+            "hikey": "72",
+            "pitch_keycenter": "71",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_B3_v1_1.wav",
+          "root_midi": 71,
+          "lokey": 69,
+          "hikey": 72
+        },
+        {
+          "original_opcodes": {
+            "sample": "susvib_C1_v1_1.wav",
+            "lokey": "36",
+            "hikey": "37",
+            "pitch_keycenter": "36",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_C1_v1_1.wav",
+            "lokey": "36",
+            "hikey": "37",
+            "pitch_keycenter": "36",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_C1_v1_1.wav",
+          "root_midi": 36,
+          "lokey": 36,
+          "hikey": 37
+        },
+        {
+          "original_opcodes": {
+            "sample": "susvib_C3_v1_1.wav",
+            "lokey": "59",
+            "hikey": "61",
+            "pitch_keycenter": "60",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_C3_v1_1.wav",
+            "lokey": "59",
+            "hikey": "61",
+            "pitch_keycenter": "60",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_C3_v1_1.wav",
+          "root_midi": 60,
+          "lokey": 59,
+          "hikey": 61
+        },
+        {
+          "original_opcodes": {
+            "sample": "susvib_D2_v1_1.wav",
+            "lokey": "49",
+            "hikey": "51",
+            "pitch_keycenter": "50",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_D2_v1_1.wav",
+            "lokey": "49",
+            "hikey": "51",
+            "pitch_keycenter": "50",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_D2_v1_1.wav",
+          "root_midi": 50,
+          "lokey": 49,
+          "hikey": 51
+        },
+        {
+          "original_opcodes": {
+            "sample": "susvib_D4_v1_1.wav",
+            "lokey": "73",
+            "hikey": "75",
+            "pitch_keycenter": "74",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_D4_v1_1.wav",
+            "lokey": "73",
+            "hikey": "75",
+            "pitch_keycenter": "74",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_D4_v1_1.wav",
+          "root_midi": 74,
+          "lokey": 73,
+          "hikey": 75
+        },
+        {
+          "original_opcodes": {
+            "sample": "susvib_E1_v1_1.wav",
+            "lokey": "38",
+            "hikey": "41",
+            "pitch_keycenter": "40",
+            "lovel": "0",
+            "hivel": "41",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_E1_v1_1.wav",
+            "lokey": "38",
+            "hikey": "41",
+            "pitch_keycenter": "40",
+            "lovel": "0",
+            "hivel": "41"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_E1_v1_1.wav",
+          "root_midi": 40,
+          "lokey": 38,
+          "hikey": 41
+        },
+        {
+          "original_opcodes": {
+            "sample": "susvib_E1_v1_2.wav",
+            "lokey": "38",
+            "hikey": "41",
+            "pitch_keycenter": "40",
+            "lovel": "42",
+            "hivel": "127",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_E1_v1_2.wav",
+            "lokey": "38",
+            "hikey": "41",
+            "pitch_keycenter": "40",
+            "lovel": "42",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_E1_v1_2.wav",
+          "root_midi": 40,
+          "lokey": 38,
+          "hikey": 41
+        },
+        {
+          "original_opcodes": {
+            "sample": "susvib_E3_v1_1.wav",
+            "lokey": "62",
+            "hikey": "65",
+            "pitch_keycenter": "64",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_E3_v1_1.wav",
+            "lokey": "62",
+            "hikey": "65",
+            "pitch_keycenter": "64",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_E3_v1_1.wav",
+          "root_midi": 64,
+          "lokey": 62,
+          "hikey": 65
+        },
+        {
+          "original_opcodes": {
+            "sample": "susvib_F2_v1_1.wav",
+            "lokey": "52",
+            "hikey": "54",
+            "pitch_keycenter": "53",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_F2_v1_1.wav",
+            "lokey": "52",
+            "hikey": "54",
+            "pitch_keycenter": "53",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_F2_v1_1.wav",
+          "root_midi": 53,
+          "lokey": 52,
+          "hikey": 54
+        },
+        {
+          "original_opcodes": {
+            "sample": "susvib_F4_v1_1.wav",
+            "lokey": "76",
+            "hikey": "77",
+            "pitch_keycenter": "77",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_F4_v1_1.wav",
+            "lokey": "76",
+            "hikey": "77",
+            "pitch_keycenter": "77",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_F4_v1_1.wav",
+          "root_midi": 77,
+          "lokey": 76,
+          "hikey": 77
+        },
+        {
+          "original_opcodes": {
+            "sample": "susvib_G1_v1_1.wav",
+            "lokey": "42",
+            "hikey": "44",
+            "pitch_keycenter": "43",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_G1_v1_1.wav",
+            "lokey": "42",
+            "hikey": "44",
+            "pitch_keycenter": "43",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_G1_v1_1.wav",
+          "root_midi": 43,
+          "lokey": 42,
+          "hikey": 44
+        },
+        {
+          "original_opcodes": {
+            "sample": "susvib_G3_v1_1.wav",
+            "lokey": "66",
+            "hikey": "68",
+            "pitch_keycenter": "67",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "16"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "16",
+            "sample": "susvib_G3_v1_1.wav",
+            "lokey": "66",
+            "hikey": "68",
+            "pitch_keycenter": "67",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Cello Section\\susvib\\susvib_G3_v1_1.wav",
+          "root_midi": 67,
+          "lokey": 66,
+          "hikey": 68
+        }
+      ]
+    },
+    "viola": {
+      "source_sfz": "originals\\ViolaEnsSusVib-Quiet.sfz",
+      "control": {
+        "default_path": "Strings\\Viola Section\\susvib\\"
+      },
+      "global": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "1",
+        "ampeg_dynamic": "1",
+        "volume": "0"
+      },
+      "group": {},
+      "regions": [
+        {
+          "original_opcodes": {
+            "sample": "ViolaEns_susvib_A3_v1_1.wav",
+            "lokey": "67",
+            "hikey": "70",
+            "pitch_keycenter": "69",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "28"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "1",
+            "ampeg_dynamic": "1",
+            "volume": "28",
+            "sample": "ViolaEns_susvib_A3_v1_1.wav",
+            "lokey": "67",
+            "hikey": "70",
+            "pitch_keycenter": "69",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_A3_v1_1.wav",
+          "root_midi": 69,
+          "lokey": 67,
+          "hikey": 70
+        },
+        {
+          "original_opcodes": {
+            "sample": "ViolaEns_susvib_B2_v1_1.wav",
+            "lokey": "57",
+            "hikey": "60",
+            "pitch_keycenter": "59",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "28"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "1",
+            "ampeg_dynamic": "1",
+            "volume": "28",
+            "sample": "ViolaEns_susvib_B2_v1_1.wav",
+            "lokey": "57",
+            "hikey": "60",
+            "pitch_keycenter": "59",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_B2_v1_1.wav",
+          "root_midi": 59,
+          "lokey": 57,
+          "hikey": 60
+        },
+        {
+          "original_opcodes": {
+            "sample": "ViolaEns_susvib_B4_v1_1.wav",
+            "lokey": "81",
+            "hikey": "84",
+            "pitch_keycenter": "83",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "28"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "1",
+            "ampeg_dynamic": "1",
+            "volume": "28",
+            "sample": "ViolaEns_susvib_B4_v1_1.wav",
+            "lokey": "81",
+            "hikey": "84",
+            "pitch_keycenter": "83",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_B4_v1_1.wav",
+          "root_midi": 83,
+          "lokey": 81,
+          "hikey": 84
+        },
+        {
+          "original_opcodes": {
+            "sample": "ViolaEns_susvib_C2_v1_1.wav",
+            "lokey": "48",
+            "hikey": "48",
+            "pitch_keycenter": "48",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "28"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "1",
+            "ampeg_dynamic": "1",
+            "volume": "28",
+            "sample": "ViolaEns_susvib_C2_v1_1.wav",
+            "lokey": "48",
+            "hikey": "48",
+            "pitch_keycenter": "48",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_C2_v1_1.wav",
+          "root_midi": 48,
+          "lokey": 48,
+          "hikey": 48
+        },
+        {
+          "original_opcodes": {
+            "sample": "ViolaEns_susvib_C4_v1_1.wav",
+            "lokey": "71",
+            "hikey": "73",
+            "pitch_keycenter": "72",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "28"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "1",
+            "ampeg_dynamic": "1",
+            "volume": "28",
+            "sample": "ViolaEns_susvib_C4_v1_1.wav",
+            "lokey": "71",
+            "hikey": "73",
+            "pitch_keycenter": "72",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_C4_v1_1.wav",
+          "root_midi": 72,
+          "lokey": 71,
+          "hikey": 73
+        },
+        {
+          "original_opcodes": {
+            "sample": "ViolaEns_susvib_D2_v1_1.wav",
+            "lokey": "49",
+            "hikey": "50",
+            "pitch_keycenter": "50",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "28"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "1",
+            "ampeg_dynamic": "1",
+            "volume": "28",
+            "sample": "ViolaEns_susvib_D2_v1_1.wav",
+            "lokey": "49",
+            "hikey": "50",
+            "pitch_keycenter": "50",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_D2_v1_1.wav",
+          "root_midi": 50,
+          "lokey": 49,
+          "hikey": 50
+        },
+        {
+          "original_opcodes": {
+            "sample": "ViolaEns_susvib_D3_v1_1.wav",
+            "lokey": "61",
+            "hikey": "63",
+            "pitch_keycenter": "62",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "28"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "1",
+            "ampeg_dynamic": "1",
+            "volume": "28",
+            "sample": "ViolaEns_susvib_D3_v1_1.wav",
+            "lokey": "61",
+            "hikey": "63",
+            "pitch_keycenter": "62",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_D3_v1_1.wav",
+          "root_midi": 62,
+          "lokey": 61,
+          "hikey": 63
+        },
+        {
+          "original_opcodes": {
+            "sample": "ViolaEns_susvib_D5_v1_1.wav",
+            "lokey": "85",
+            "hikey": "86",
+            "pitch_keycenter": "86",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "28"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "1",
+            "ampeg_dynamic": "1",
+            "volume": "28",
+            "sample": "ViolaEns_susvib_D5_v1_1.wav",
+            "lokey": "85",
+            "hikey": "86",
+            "pitch_keycenter": "86",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_D5_v1_1.wav",
+          "root_midi": 86,
+          "lokey": 85,
+          "hikey": 86
+        },
+        {
+          "original_opcodes": {
+            "sample": "ViolaEns_susvib_E2_v1_1.wav",
+            "lokey": "51",
+            "hikey": "53",
+            "pitch_keycenter": "52",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "28"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "1",
+            "ampeg_dynamic": "1",
+            "volume": "28",
+            "sample": "ViolaEns_susvib_E2_v1_1.wav",
+            "lokey": "51",
+            "hikey": "53",
+            "pitch_keycenter": "52",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_E2_v1_1.wav",
+          "root_midi": 52,
+          "lokey": 51,
+          "hikey": 53
+        },
+        {
+          "original_opcodes": {
+            "sample": "ViolaEns_susvib_E4_v1_1.wav",
+            "lokey": "74",
+            "hikey": "77",
+            "pitch_keycenter": "76",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "28"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "1",
+            "ampeg_dynamic": "1",
+            "volume": "28",
+            "sample": "ViolaEns_susvib_E4_v1_1.wav",
+            "lokey": "74",
+            "hikey": "77",
+            "pitch_keycenter": "76",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_E4_v1_1.wav",
+          "root_midi": 76,
+          "lokey": 74,
+          "hikey": 77
+        },
+        {
+          "original_opcodes": {
+            "sample": "ViolaEns_susvib_F3_v1_1.wav",
+            "lokey": "64",
+            "hikey": "66",
+            "pitch_keycenter": "65",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "28"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "1",
+            "ampeg_dynamic": "1",
+            "volume": "28",
+            "sample": "ViolaEns_susvib_F3_v1_1.wav",
+            "lokey": "64",
+            "hikey": "66",
+            "pitch_keycenter": "65",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_F3_v1_1.wav",
+          "root_midi": 65,
+          "lokey": 64,
+          "hikey": 66
+        },
+        {
+          "original_opcodes": {
+            "sample": "ViolaEns_susvib_G2_v1_1.wav",
+            "lokey": "54",
+            "hikey": "56",
+            "pitch_keycenter": "55",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "28"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "1",
+            "ampeg_dynamic": "1",
+            "volume": "28",
+            "sample": "ViolaEns_susvib_G2_v1_1.wav",
+            "lokey": "54",
+            "hikey": "56",
+            "pitch_keycenter": "55",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_G2_v1_1.wav",
+          "root_midi": 55,
+          "lokey": 54,
+          "hikey": 56
+        },
+        {
+          "original_opcodes": {
+            "sample": "ViolaEns_susvib_G4_v1_1.wav",
+            "lokey": "78",
+            "hikey": "80",
+            "pitch_keycenter": "79",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "28"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "1",
+            "ampeg_dynamic": "1",
+            "volume": "28",
+            "sample": "ViolaEns_susvib_G4_v1_1.wav",
+            "lokey": "78",
+            "hikey": "80",
+            "pitch_keycenter": "79",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_G4_v1_1.wav",
+          "root_midi": 79,
+          "lokey": 78,
+          "hikey": 80
+        }
+      ]
+    },
+    "violin": {
+      "source_sfz": "originals\\ViolinEnsSusVib-Quiet.sfz",
+      "control": {
+        "default_path": "Strings\\Violin Section\\susVib\\"
+      },
+      "global": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "0"
+      },
+      "group": {},
+      "regions": [
+        {
+          "original_opcodes": {
+            "sample": "VlnEns_susVib_A2_v1.wav",
+            "lokey": "56",
+            "hikey": "57",
+            "pitch_keycenter": "57",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "20"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "20",
+            "sample": "VlnEns_susVib_A2_v1.wav",
+            "lokey": "56",
+            "hikey": "57",
+            "pitch_keycenter": "57",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_A2_v1.wav",
+          "root_midi": 57,
+          "lokey": 56,
+          "hikey": 57
+        },
+        {
+          "original_opcodes": {
+            "sample": "VlnEns_susVib_A3_v1.wav",
+            "lokey": "68",
+            "hikey": "70",
+            "pitch_keycenter": "69",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "20"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "20",
+            "sample": "VlnEns_susVib_A3_v1.wav",
+            "lokey": "68",
+            "hikey": "70",
+            "pitch_keycenter": "69",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_A3_v1.wav",
+          "root_midi": 69,
+          "lokey": 68,
+          "hikey": 70
+        },
+        {
+          "original_opcodes": {
+            "sample": "VlnEns_susVib_B2_v1.wav",
+            "lokey": "58",
+            "hikey": "60",
+            "pitch_keycenter": "59",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "20"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "20",
+            "sample": "VlnEns_susVib_B2_v1.wav",
+            "lokey": "58",
+            "hikey": "60",
+            "pitch_keycenter": "59",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_B2_v1.wav",
+          "root_midi": 59,
+          "lokey": 58,
+          "hikey": 60
+        },
+        {
+          "original_opcodes": {
+            "sample": "VlnEns_susVib_B4_v1.wav",
+            "lokey": "81",
+            "hikey": "84",
+            "pitch_keycenter": "83",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "20"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "20",
+            "sample": "VlnEns_susVib_B4_v1.wav",
+            "lokey": "81",
+            "hikey": "84",
+            "pitch_keycenter": "83",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_B4_v1.wav",
+          "root_midi": 83,
+          "lokey": 81,
+          "hikey": 84
+        },
+        {
+          "original_opcodes": {
+            "sample": "VlnEns_susVib_C4_v1.wav",
+            "lokey": "71",
+            "hikey": "73",
+            "pitch_keycenter": "72",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "20"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "20",
+            "sample": "VlnEns_susVib_C4_v1.wav",
+            "lokey": "71",
+            "hikey": "73",
+            "pitch_keycenter": "72",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_C4_v1.wav",
+          "root_midi": 72,
+          "lokey": 71,
+          "hikey": 73
+        },
+        {
+          "original_opcodes": {
+            "sample": "VlnEns_susVib_D3_v1.wav",
+            "lokey": "61",
+            "hikey": "63",
+            "pitch_keycenter": "62",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "20"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "20",
+            "sample": "VlnEns_susVib_D3_v1.wav",
+            "lokey": "61",
+            "hikey": "63",
+            "pitch_keycenter": "62",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_D3_v1.wav",
+          "root_midi": 62,
+          "lokey": 61,
+          "hikey": 63
+        },
+        {
+          "original_opcodes": {
+            "sample": "VlnEns_susVib_D5_v1.wav",
+            "lokey": "85",
+            "hikey": "86",
+            "pitch_keycenter": "86",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "20"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "20",
+            "sample": "VlnEns_susVib_D5_v1.wav",
+            "lokey": "85",
+            "hikey": "86",
+            "pitch_keycenter": "86",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_D5_v1.wav",
+          "root_midi": 86,
+          "lokey": 85,
+          "hikey": 86
+        },
+        {
+          "original_opcodes": {
+            "sample": "VlnEns_susVib_E4_v1.wav",
+            "lokey": "74",
+            "hikey": "77",
+            "pitch_keycenter": "76",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "20"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "20",
+            "sample": "VlnEns_susVib_E4_v1.wav",
+            "lokey": "74",
+            "hikey": "77",
+            "pitch_keycenter": "76",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_E4_v1.wav",
+          "root_midi": 76,
+          "lokey": 74,
+          "hikey": 77
+        },
+        {
+          "original_opcodes": {
+            "sample": "VlnEns_susVib_F#3_v1.wav",
+            "lokey": "64",
+            "hikey": "67",
+            "pitch_keycenter": "66",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "20"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "20",
+            "sample": "VlnEns_susVib_F#3_v1.wav",
+            "lokey": "64",
+            "hikey": "67",
+            "pitch_keycenter": "66",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_F#3_v1.wav",
+          "root_midi": 66,
+          "lokey": 64,
+          "hikey": 67
+        },
+        {
+          "original_opcodes": {
+            "sample": "VlnEns_susVib_G2_v1.wav",
+            "lokey": "55",
+            "hikey": "55",
+            "pitch_keycenter": "55",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "20"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "20",
+            "sample": "VlnEns_susVib_G2_v1.wav",
+            "lokey": "55",
+            "hikey": "55",
+            "pitch_keycenter": "55",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_G2_v1.wav",
+          "root_midi": 55,
+          "lokey": 55,
+          "hikey": 55
+        },
+        {
+          "original_opcodes": {
+            "sample": "VlnEns_susVib_G4_v1.wav",
+            "lokey": "78",
+            "hikey": "80",
+            "pitch_keycenter": "79",
+            "lovel": "0",
+            "hivel": "127",
+            "volume": "20"
+          },
+          "effective_opcodes": {
+            "ampeg_attack": "0.001",
+            "ampeg_release": "0.8",
+            "ampeg_dynamic": "1",
+            "volume": "20",
+            "sample": "VlnEns_susVib_G4_v1.wav",
+            "lokey": "78",
+            "hikey": "80",
+            "pitch_keycenter": "79",
+            "lovel": "0",
+            "hivel": "127"
+          },
+          "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_G4_v1.wav",
+          "root_midi": 79,
+          "lokey": 78,
+          "hikey": 80
+        }
+      ]
+    }
+  },
+  "samples": [
+    {
+      "original_opcodes": {
+        "sample": "susvib_G1_v1_1.wav",
+        "lokey": "42",
+        "hikey": "44",
+        "pitch_keycenter": "43",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "16"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "16",
+        "sample": "susvib_G1_v1_1.wav",
+        "lokey": "42",
+        "hikey": "44",
+        "pitch_keycenter": "43",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Cello Section\\susvib\\susvib_G1_v1_1.wav",
+      "root_midi": 43,
+      "lokey": 42,
+      "hikey": 44,
+      "id": "cello-43",
+      "section": "cello",
+      "source_sfz": "originals\\CelloEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_G1_v1_1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_G1_v1_1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_G1_v1_1.wav",
+      "bytes": 2161700,
+      "sha256": "9e5d24e8e28d6c7f650f9bb2b33d43c13e341a8bd33124c64e23881378b181ba",
+      "git_blob_sha1": "42a2731d11a4749c3026f0618e21a8c9370c2024",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 24,
+        "block_align": 6,
+        "frames": 360276,
+        "duration_seconds": 8.16952380952381,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2161656
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 16.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "susvib_B1_v1_1.wav",
+        "lokey": "45",
+        "hikey": "48",
+        "pitch_keycenter": "47",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "16"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "16",
+        "sample": "susvib_B1_v1_1.wav",
+        "lokey": "45",
+        "hikey": "48",
+        "pitch_keycenter": "47",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Cello Section\\susvib\\susvib_B1_v1_1.wav",
+      "root_midi": 47,
+      "lokey": 45,
+      "hikey": 48,
+      "id": "cello-47",
+      "section": "cello",
+      "source_sfz": "originals\\CelloEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_B1_v1_1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_B1_v1_1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_B1_v1_1.wav",
+      "bytes": 2372492,
+      "sha256": "4f95c087c4b8d87ee591e9d39c3c9caf085c6f1b9125eac3ca9e4e637da628ee",
+      "git_blob_sha1": "d6a4a2d1a688c6ccb4e1e1a56b878c9c93df468b",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 24,
+        "block_align": 6,
+        "frames": 395408,
+        "duration_seconds": 8.966167800453515,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2372448
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 16.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "ViolaEns_susvib_C2_v1_1.wav",
+        "lokey": "48",
+        "hikey": "48",
+        "pitch_keycenter": "48",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "28"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "1",
+        "ampeg_dynamic": "1",
+        "volume": "28",
+        "sample": "ViolaEns_susvib_C2_v1_1.wav",
+        "lokey": "48",
+        "hikey": "48",
+        "pitch_keycenter": "48",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_C2_v1_1.wav",
+      "root_midi": 48,
+      "lokey": 48,
+      "hikey": 48,
+      "id": "viola-48",
+      "section": "viola",
+      "source_sfz": "originals\\ViolaEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_C2_v1_1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Viola%20Section/susvib/ViolaEns_susvib_C2_v1_1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Viola%20Section/susvib/ViolaEns_susvib_C2_v1_1.wav",
+      "bytes": 2642360,
+      "sha256": "8b4e0e0985d245ac9ddc39cdd06cec5bd74fa80056c074736d6eb38fdccfe636",
+      "git_blob_sha1": "b1cfb66c1ab03bdb9adac7e347b427bc61524b94",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 24,
+        "block_align": 6,
+        "frames": 440386,
+        "duration_seconds": 9.98607709750567,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2642316
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 28.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "ViolaEns_susvib_D2_v1_1.wav",
+        "lokey": "49",
+        "hikey": "50",
+        "pitch_keycenter": "50",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "28"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "1",
+        "ampeg_dynamic": "1",
+        "volume": "28",
+        "sample": "ViolaEns_susvib_D2_v1_1.wav",
+        "lokey": "49",
+        "hikey": "50",
+        "pitch_keycenter": "50",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_D2_v1_1.wav",
+      "root_midi": 50,
+      "lokey": 49,
+      "hikey": 50,
+      "id": "viola-50",
+      "section": "viola",
+      "source_sfz": "originals\\ViolaEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_D2_v1_1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Viola%20Section/susvib/ViolaEns_susvib_D2_v1_1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Viola%20Section/susvib/ViolaEns_susvib_D2_v1_1.wav",
+      "bytes": 2359898,
+      "sha256": "49b09bcaec177f67382644913da5ca5582fe1d1d74a9f097edb6e0b5db43d35f",
+      "git_blob_sha1": "d508161e1c7a255d291f1d32f9605a9c215357aa",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 24,
+        "block_align": 6,
+        "frames": 393309,
+        "duration_seconds": 8.918571428571429,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2359854
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 28.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "ViolaEns_susvib_E2_v1_1.wav",
+        "lokey": "51",
+        "hikey": "53",
+        "pitch_keycenter": "52",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "28"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "1",
+        "ampeg_dynamic": "1",
+        "volume": "28",
+        "sample": "ViolaEns_susvib_E2_v1_1.wav",
+        "lokey": "51",
+        "hikey": "53",
+        "pitch_keycenter": "52",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_E2_v1_1.wav",
+      "root_midi": 52,
+      "lokey": 51,
+      "hikey": 53,
+      "id": "viola-52",
+      "section": "viola",
+      "source_sfz": "originals\\ViolaEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_E2_v1_1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Viola%20Section/susvib/ViolaEns_susvib_E2_v1_1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Viola%20Section/susvib/ViolaEns_susvib_E2_v1_1.wav",
+      "bytes": 2520044,
+      "sha256": "5c4c636583ce43b694583e8cbf7a14d1f3efcb0e871fe7dedff8a6b354c432bf",
+      "git_blob_sha1": "6401156b3518b6f39e95fdaefc74cc814d6aceb2",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 24,
+        "block_align": 6,
+        "frames": 420000,
+        "duration_seconds": 9.523809523809524,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2520000
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 28.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "ViolaEns_susvib_G2_v1_1.wav",
+        "lokey": "54",
+        "hikey": "56",
+        "pitch_keycenter": "55",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "28"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "1",
+        "ampeg_dynamic": "1",
+        "volume": "28",
+        "sample": "ViolaEns_susvib_G2_v1_1.wav",
+        "lokey": "54",
+        "hikey": "56",
+        "pitch_keycenter": "55",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_G2_v1_1.wav",
+      "root_midi": 55,
+      "lokey": 54,
+      "hikey": 56,
+      "id": "viola-55",
+      "section": "viola",
+      "source_sfz": "originals\\ViolaEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_G2_v1_1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Viola%20Section/susvib/ViolaEns_susvib_G2_v1_1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Viola%20Section/susvib/ViolaEns_susvib_G2_v1_1.wav",
+      "bytes": 2001644,
+      "sha256": "557c2e033951015c30765bf18266bce0dd0412e3ca646dd1a225c32422c60662",
+      "git_blob_sha1": "7c6dbafbe1f5de539b5861515f1bf39987e354cb",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 24,
+        "block_align": 6,
+        "frames": 333600,
+        "duration_seconds": 7.5646258503401365,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2001600
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 28.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "ViolaEns_susvib_B2_v1_1.wav",
+        "lokey": "57",
+        "hikey": "60",
+        "pitch_keycenter": "59",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "28"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "1",
+        "ampeg_dynamic": "1",
+        "volume": "28",
+        "sample": "ViolaEns_susvib_B2_v1_1.wav",
+        "lokey": "57",
+        "hikey": "60",
+        "pitch_keycenter": "59",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Viola Section\\susvib\\ViolaEns_susvib_B2_v1_1.wav",
+      "root_midi": 59,
+      "lokey": 57,
+      "hikey": 60,
+      "id": "viola-59",
+      "section": "viola",
+      "source_sfz": "originals\\ViolaEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_B2_v1_1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Viola%20Section/susvib/ViolaEns_susvib_B2_v1_1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Viola%20Section/susvib/ViolaEns_susvib_B2_v1_1.wav",
+      "bytes": 2861510,
+      "sha256": "ad96d747c5125adec8f069c49091ee3ba937efd4a5b909d3c4938f17e3c8513d",
+      "git_blob_sha1": "86e2428bca77c49d795e5e3d5be7dd9b022fce65",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 24,
+        "block_align": 6,
+        "frames": 476911,
+        "duration_seconds": 10.814308390022676,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2861466
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 28.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "VlnEns_susVib_D3_v1.wav",
+        "lokey": "61",
+        "hikey": "63",
+        "pitch_keycenter": "62",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "20"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "20",
+        "sample": "VlnEns_susVib_D3_v1.wav",
+        "lokey": "61",
+        "hikey": "63",
+        "pitch_keycenter": "62",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_D3_v1.wav",
+      "root_midi": 62,
+      "lokey": 61,
+      "hikey": 63,
+      "id": "violin-62",
+      "section": "violin",
+      "source_sfz": "originals\\ViolinEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_D3_v1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_D3_v1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_D3_v1.wav",
+      "bytes": 2061808,
+      "sha256": "583e660bc5daa4e094aef5fc014fbb92751040be8741ed7a16847306a1fe0a99",
+      "git_blob_sha1": "e47f9a53d487475fb049039ca7846e11c1ff830a",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 16,
+        "block_align": 4,
+        "frames": 515441,
+        "duration_seconds": 11.688004535147392,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2061764
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 20.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "VlnEns_susVib_F#3_v1.wav",
+        "lokey": "64",
+        "hikey": "67",
+        "pitch_keycenter": "66",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "20"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "20",
+        "sample": "VlnEns_susVib_F#3_v1.wav",
+        "lokey": "64",
+        "hikey": "67",
+        "pitch_keycenter": "66",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_F#3_v1.wav",
+      "root_midi": 66,
+      "lokey": 64,
+      "hikey": 67,
+      "id": "violin-66",
+      "section": "violin",
+      "source_sfz": "originals\\ViolinEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_F#3_v1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_F%233_v1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_F%233_v1.wav",
+      "bytes": 1585612,
+      "sha256": "8dc13d197373f0d1fe1b0744de57796800bde372906d3667398c55d473a383ea",
+      "git_blob_sha1": "996ca7e6b1d9541d2f2fd7f53ba88294693893e7",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 16,
+        "block_align": 4,
+        "frames": 396392,
+        "duration_seconds": 8.988480725623583,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 1585568
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 20.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "VlnEns_susVib_A3_v1.wav",
+        "lokey": "68",
+        "hikey": "70",
+        "pitch_keycenter": "69",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "20"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "20",
+        "sample": "VlnEns_susVib_A3_v1.wav",
+        "lokey": "68",
+        "hikey": "70",
+        "pitch_keycenter": "69",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_A3_v1.wav",
+      "root_midi": 69,
+      "lokey": 68,
+      "hikey": 70,
+      "id": "violin-69",
+      "section": "violin",
+      "source_sfz": "originals\\ViolinEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_A3_v1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v1.wav",
+      "bytes": 1890316,
+      "sha256": "72817a53dfd2eb61eca94658c14e1cab6017629ca2f27bab8e394c6675bfaad7",
+      "git_blob_sha1": "ec84b89a4b93ecdc7e23d0c023b897b6f151bca7",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 16,
+        "block_align": 4,
+        "frames": 472568,
+        "duration_seconds": 10.715827664399093,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 1890272
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 20.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "VlnEns_susVib_C4_v1.wav",
+        "lokey": "71",
+        "hikey": "73",
+        "pitch_keycenter": "72",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "20"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "20",
+        "sample": "VlnEns_susVib_C4_v1.wav",
+        "lokey": "71",
+        "hikey": "73",
+        "pitch_keycenter": "72",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_C4_v1.wav",
+      "root_midi": 72,
+      "lokey": 71,
+      "hikey": 73,
+      "id": "violin-72",
+      "section": "violin",
+      "source_sfz": "originals\\ViolinEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_C4_v1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v1.wav",
+      "bytes": 2063320,
+      "sha256": "c07edd5b2119fa1da2207aba996961b50dd616f69bbcf2300ab271bc6c16239f",
+      "git_blob_sha1": "6d81fcafba04ca992a8b85665a56e60337929ce0",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 16,
+        "block_align": 4,
+        "frames": 515819,
+        "duration_seconds": 11.696575963718821,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2063276
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 20.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "VlnEns_susVib_E4_v1.wav",
+        "lokey": "74",
+        "hikey": "77",
+        "pitch_keycenter": "76",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "20"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "20",
+        "sample": "VlnEns_susVib_E4_v1.wav",
+        "lokey": "74",
+        "hikey": "77",
+        "pitch_keycenter": "76",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_E4_v1.wav",
+      "root_midi": 76,
+      "lokey": 74,
+      "hikey": 77,
+      "id": "violin-76",
+      "section": "violin",
+      "source_sfz": "originals\\ViolinEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_E4_v1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_E4_v1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_E4_v1.wav",
+      "bytes": 2315540,
+      "sha256": "787fb4bcfb47d5c88ee1573c8db15f32d345386301be4a8eea6a825847413ae2",
+      "git_blob_sha1": "838b43d3c9e763898817869d411ab26463b7464f",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 16,
+        "block_align": 4,
+        "frames": 578874,
+        "duration_seconds": 13.12639455782313,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2315496
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 20.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "VlnEns_susVib_G4_v1.wav",
+        "lokey": "78",
+        "hikey": "80",
+        "pitch_keycenter": "79",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "20"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "20",
+        "sample": "VlnEns_susVib_G4_v1.wav",
+        "lokey": "78",
+        "hikey": "80",
+        "pitch_keycenter": "79",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Violin Section\\susVib\\VlnEns_susVib_G4_v1.wav",
+      "root_midi": 79,
+      "lokey": 78,
+      "hikey": 80,
+      "id": "violin-79",
+      "section": "violin",
+      "source_sfz": "originals\\ViolinEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_G4_v1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_G4_v1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_G4_v1.wav",
+      "bytes": 2330236,
+      "sha256": "ed2a89cf254432d2af073699fa43ebfa16cfbc5552c7fc964a184fc434eaaa39",
+      "git_blob_sha1": "81d3994ebbf467cbbc88bb2d2ad0dd94d96e7e04",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 16,
+        "block_align": 4,
+        "frames": 582548,
+        "duration_seconds": 13.2097052154195,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2330192
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 20.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "susvib_D2_v1_1.wav",
+        "lokey": "49",
+        "hikey": "51",
+        "pitch_keycenter": "50",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "16"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "16",
+        "sample": "susvib_D2_v1_1.wav",
+        "lokey": "49",
+        "hikey": "51",
+        "pitch_keycenter": "50",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Cello Section\\susvib\\susvib_D2_v1_1.wav",
+      "root_midi": 50,
+      "lokey": 49,
+      "hikey": 51,
+      "id": "cello-50",
+      "section": "cello",
+      "source_sfz": "originals\\CelloEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_D2_v1_1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_D2_v1_1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_D2_v1_1.wav",
+      "bytes": 2550956,
+      "sha256": "e8640dec9febc6e39fcf06b19d2c95a85d5ff8c38f13c9879e69f551eaf38ab8",
+      "git_blob_sha1": "8076f809d4f6a8057f3835e12d22751a25e39252",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 24,
+        "block_align": 6,
+        "frames": 425152,
+        "duration_seconds": 9.64063492063492,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2550912
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 16.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "susvib_F2_v1_1.wav",
+        "lokey": "52",
+        "hikey": "54",
+        "pitch_keycenter": "53",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "16"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "16",
+        "sample": "susvib_F2_v1_1.wav",
+        "lokey": "52",
+        "hikey": "54",
+        "pitch_keycenter": "53",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Cello Section\\susvib\\susvib_F2_v1_1.wav",
+      "root_midi": 53,
+      "lokey": 52,
+      "hikey": 54,
+      "id": "cello-53",
+      "section": "cello",
+      "source_sfz": "originals\\CelloEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_F2_v1_1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_F2_v1_1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_F2_v1_1.wav",
+      "bytes": 2186012,
+      "sha256": "162054eab4ba118924f8f8986cf1b17ccfd65211d1945743ffbae30b4953f901",
+      "git_blob_sha1": "78f52c49ddc8a357657d92b05cd89f15beb6c717",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 24,
+        "block_align": 6,
+        "frames": 364328,
+        "duration_seconds": 8.26140589569161,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2185968
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 16.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "susvib_A2_v1_1.wav",
+        "lokey": "55",
+        "hikey": "58",
+        "pitch_keycenter": "57",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "16"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "16",
+        "sample": "susvib_A2_v1_1.wav",
+        "lokey": "55",
+        "hikey": "58",
+        "pitch_keycenter": "57",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Cello Section\\susvib\\susvib_A2_v1_1.wav",
+      "root_midi": 57,
+      "lokey": 55,
+      "hikey": 58,
+      "id": "cello-57",
+      "section": "cello",
+      "source_sfz": "originals\\CelloEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_A2_v1_1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_A2_v1_1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_A2_v1_1.wav",
+      "bytes": 2336738,
+      "sha256": "c97a003184fdcb153d6b6c0bae8d82a90592a1b04b06bd7caaeda8b9776d5284",
+      "git_blob_sha1": "76df6b474aff133b2ac9d96bf2466cb6fd865c72",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 24,
+        "block_align": 6,
+        "frames": 389449,
+        "duration_seconds": 8.831043083900227,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2336694
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 16.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "susvib_C3_v1_1.wav",
+        "lokey": "59",
+        "hikey": "61",
+        "pitch_keycenter": "60",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "16"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "16",
+        "sample": "susvib_C3_v1_1.wav",
+        "lokey": "59",
+        "hikey": "61",
+        "pitch_keycenter": "60",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Cello Section\\susvib\\susvib_C3_v1_1.wav",
+      "root_midi": 60,
+      "lokey": 59,
+      "hikey": 61,
+      "id": "cello-60",
+      "section": "cello",
+      "source_sfz": "originals\\CelloEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_C3_v1_1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_C3_v1_1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_C3_v1_1.wav",
+      "bytes": 2444174,
+      "sha256": "a614ee7ca821b44660236e47b89620cf914ec6ad27a99bc0d9764f47dbe512e1",
+      "git_blob_sha1": "73ccb5dc2cc2a07926a1c41aa3c5621b19f420bf",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 24,
+        "block_align": 6,
+        "frames": 407355,
+        "duration_seconds": 9.237074829931974,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2444130
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 16.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    },
+    {
+      "original_opcodes": {
+        "sample": "susvib_E3_v1_1.wav",
+        "lokey": "62",
+        "hikey": "65",
+        "pitch_keycenter": "64",
+        "lovel": "0",
+        "hivel": "127",
+        "volume": "16"
+      },
+      "effective_opcodes": {
+        "ampeg_attack": "0.001",
+        "ampeg_release": "0.8",
+        "ampeg_dynamic": "1",
+        "volume": "16",
+        "sample": "susvib_E3_v1_1.wav",
+        "lokey": "62",
+        "hikey": "65",
+        "pitch_keycenter": "64",
+        "lovel": "0",
+        "hivel": "127"
+      },
+      "source_path": "Strings\\Cello Section\\susvib\\susvib_E3_v1_1.wav",
+      "root_midi": 64,
+      "lokey": 62,
+      "hikey": 65,
+      "id": "cello-64",
+      "section": "cello",
+      "source_sfz": "originals\\CelloEnsSusVib-Quiet.sfz",
+      "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_E3_v1_1.wav",
+      "download_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_E3_v1_1.wav",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE/blob/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_E3_v1_1.wav",
+      "bytes": 2456672,
+      "sha256": "d2f961e30bf64021cf4acbd88e0e7a1fd1840943ae78c62a711bcce3d109216e",
+      "git_blob_sha1": "63f4d6df3a25fb95f417b5d45b5f8bf6a11107bf",
+      "audio": {
+        "format_tag": 1,
+        "channels": 2,
+        "sample_rate": 44100,
+        "bits_per_sample": 24,
+        "block_align": 6,
+        "frames": 409438,
+        "duration_seconds": 9.284308390022677,
+        "riff_chunks": [
+          {
+            "id": "fmt ",
+            "size": 16
+          },
+          {
+            "id": "data",
+            "size": 2456628
+          }
+        ],
+        "smpl": null,
+        "inst": null
+      },
+      "sfz_tune_cents": 0.0,
+      "sfz_tune_explicit": false,
+      "sfz_volume_db": 16.0,
+      "sfz_transpose_semitones": 0,
+      "sfz_loop_opcodes": {},
+      "provided_loop_points": []
+    }
+  ],
+  "instrument_key_maps": {
+    "strings": [
+      {
+        "midi": 43,
+        "sample_id": "cello-43",
+        "transpose_semitones": 0,
+        "source_region_lokey": 42,
+        "source_region_hikey": 44,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 8.16952380952381,
+        "max_score_note_seconds": 7.3,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_G1_v1_1.wav",
+        "source_root_midi": 43,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 45,
+        "sample_id": "cello-47",
+        "transpose_semitones": -2,
+        "source_region_lokey": 45,
+        "source_region_hikey": 48,
+        "playback_rate_from_original": 0.8908987181403393,
+        "available_unlooped_seconds": 10.0641830747826,
+        "max_score_note_seconds": 7.3,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_B1_v1_1.wav",
+        "source_root_midi": 47,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 46,
+        "sample_id": "cello-47",
+        "transpose_semitones": -1,
+        "source_region_lokey": 45,
+        "source_region_hikey": 48,
+        "playback_rate_from_original": 0.9438743126816935,
+        "available_unlooped_seconds": 9.499323882413158,
+        "max_score_note_seconds": 7.3,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_B1_v1_1.wav",
+        "source_root_midi": 47,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 48,
+        "sample_id": "viola-48",
+        "transpose_semitones": 0,
+        "source_region_lokey": 48,
+        "source_region_hikey": 48,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 9.98607709750567,
+        "max_score_note_seconds": 5.7,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_C2_v1_1.wav",
+        "source_root_midi": 48,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 28.0
+      },
+      {
+        "midi": 50,
+        "sample_id": "viola-50",
+        "transpose_semitones": 0,
+        "source_region_lokey": 49,
+        "source_region_hikey": 50,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 8.918571428571429,
+        "max_score_note_seconds": 8.5,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_D2_v1_1.wav",
+        "source_root_midi": 50,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 28.0
+      },
+      {
+        "midi": 53,
+        "sample_id": "viola-52",
+        "transpose_semitones": 1,
+        "source_region_lokey": 51,
+        "source_region_hikey": 53,
+        "playback_rate_from_original": 1.0594630943592953,
+        "available_unlooped_seconds": 8.989279168397081,
+        "max_score_note_seconds": 8.5,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_E2_v1_1.wav",
+        "source_root_midi": 52,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 28.0
+      },
+      {
+        "midi": 55,
+        "sample_id": "cello-57",
+        "transpose_semitones": -2,
+        "source_region_lokey": 55,
+        "source_region_hikey": 58,
+        "playback_rate_from_original": 0.8908987181403393,
+        "available_unlooped_seconds": 9.912510708662971,
+        "max_score_note_seconds": 8.5,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_A2_v1_1.wav",
+        "source_root_midi": 57,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0,
+        "source_region_extension_semitones": 0,
+        "nominal_short_note_alternative": {
+          "sample_id": "viola-55",
+          "transpose_semitones": 0,
+          "available_unlooped_seconds": 7.5646258503401365,
+          "note": "Original on-pitch viola alternative remains archived unchanged. Its full-file duration is too short for the longest score note."
+        }
+      },
+      {
+        "midi": 57,
+        "sample_id": "viola-59",
+        "transpose_semitones": -2,
+        "source_region_lokey": 57,
+        "source_region_hikey": 60,
+        "playback_rate_from_original": 0.8908987181403393,
+        "available_unlooped_seconds": 12.138650746514092,
+        "max_score_note_seconds": 8.9,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_B2_v1_1.wav",
+        "source_root_midi": 59,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 28.0
+      },
+      {
+        "midi": 58,
+        "sample_id": "viola-59",
+        "transpose_semitones": -1,
+        "source_region_lokey": 57,
+        "source_region_hikey": 60,
+        "playback_rate_from_original": 0.9438743126816935,
+        "available_unlooped_seconds": 11.457360630249113,
+        "max_score_note_seconds": 7.3,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_B2_v1_1.wav",
+        "source_root_midi": 59,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 28.0
+      },
+      {
+        "midi": 59,
+        "sample_id": "viola-59",
+        "transpose_semitones": 0,
+        "source_region_lokey": 57,
+        "source_region_hikey": 60,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 10.814308390022676,
+        "max_score_note_seconds": 8.9,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_B2_v1_1.wav",
+        "source_root_midi": 59,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 28.0
+      },
+      {
+        "midi": 60,
+        "sample_id": "viola-59",
+        "transpose_semitones": 1,
+        "source_region_lokey": 57,
+        "source_region_hikey": 60,
+        "playback_rate_from_original": 1.0594630943592953,
+        "available_unlooped_seconds": 10.207347898760524,
+        "max_score_note_seconds": 8.9,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Viola Section\\susvib\\ViolaEns_susvib_B2_v1_1.wav",
+        "source_root_midi": 59,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 28.0
+      },
+      {
+        "midi": 61,
+        "sample_id": "violin-62",
+        "transpose_semitones": -1,
+        "source_region_lokey": 61,
+        "source_region_hikey": 63,
+        "playback_rate_from_original": 0.9438743126816935,
+        "available_unlooped_seconds": 12.383009451692732,
+        "max_score_note_seconds": 7.3,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_D3_v1.wav",
+        "source_root_midi": 62,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 20.0
+      },
+      {
+        "midi": 62,
+        "sample_id": "violin-62",
+        "transpose_semitones": 0,
+        "source_region_lokey": 61,
+        "source_region_hikey": 63,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 11.688004535147392,
+        "max_score_note_seconds": 8.9,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_D3_v1.wav",
+        "source_root_midi": 62,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 20.0
+      },
+      {
+        "midi": 64,
+        "sample_id": "violin-66",
+        "transpose_semitones": -2,
+        "source_region_lokey": 64,
+        "source_region_hikey": 67,
+        "playback_rate_from_original": 0.8908987181403393,
+        "available_unlooped_seconds": 10.089228486472766,
+        "max_score_note_seconds": 8.9,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_F#3_v1.wav",
+        "source_root_midi": 66,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 20.0
+      },
+      {
+        "midi": 65,
+        "sample_id": "violin-66",
+        "transpose_semitones": -1,
+        "source_region_lokey": 64,
+        "source_region_hikey": 67,
+        "playback_rate_from_original": 0.9438743126816935,
+        "available_unlooped_seconds": 9.522963603158045,
+        "max_score_note_seconds": 4.8913,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_F#3_v1.wav",
+        "source_root_midi": 66,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 20.0
+      },
+      {
+        "midi": 66,
+        "sample_id": "violin-66",
+        "transpose_semitones": 0,
+        "source_region_lokey": 64,
+        "source_region_hikey": 67,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 8.988480725623583,
+        "max_score_note_seconds": 3.8,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_F#3_v1.wav",
+        "source_root_midi": 66,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 20.0
+      },
+      {
+        "midi": 67,
+        "sample_id": "violin-69",
+        "transpose_semitones": -2,
+        "source_region_lokey": 68,
+        "source_region_hikey": 70,
+        "playback_rate_from_original": 0.8908987181403393,
+        "available_unlooped_seconds": 12.02810986951165,
+        "max_score_note_seconds": 8.9,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_A3_v1.wav",
+        "source_root_midi": 69,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 20.0,
+        "source_region_extension_semitones": 1,
+        "nominal_short_note_alternative": {
+          "sample_id": "violin-66",
+          "transpose_semitones": 1,
+          "available_unlooped_seconds": 8.48399606695061,
+          "note": "Original SFZ region alternative remains archived unchanged. Its transposed full-file duration is too short for the longest score note."
+        }
+      },
+      {
+        "midi": 69,
+        "sample_id": "violin-69",
+        "transpose_semitones": 0,
+        "source_region_lokey": 68,
+        "source_region_hikey": 70,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 10.715827664399093,
+        "max_score_note_seconds": 6.4,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_A3_v1.wav",
+        "source_root_midi": 69,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 20.0
+      },
+      {
+        "midi": 71,
+        "sample_id": "violin-72",
+        "transpose_semitones": -1,
+        "source_region_lokey": 71,
+        "source_region_hikey": 73,
+        "playback_rate_from_original": 0.9438743126816935,
+        "available_unlooped_seconds": 12.392090563930099,
+        "max_score_note_seconds": 3.63158,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_C4_v1.wav",
+        "source_root_midi": 72,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 20.0
+      },
+      {
+        "midi": 72,
+        "sample_id": "violin-72",
+        "transpose_semitones": 0,
+        "source_region_lokey": 71,
+        "source_region_hikey": 73,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 11.696575963718821,
+        "max_score_note_seconds": 0.94737,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_C4_v1.wav",
+        "source_root_midi": 72,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 20.0
+      },
+      {
+        "midi": 74,
+        "sample_id": "violin-76",
+        "transpose_semitones": -2,
+        "source_region_lokey": 74,
+        "source_region_hikey": 77,
+        "playback_rate_from_original": 0.8908987181403393,
+        "available_unlooped_seconds": 14.733879722291157,
+        "max_score_note_seconds": 1.72174,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_E4_v1.wav",
+        "source_root_midi": 76,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 20.0
+      },
+      {
+        "midi": 76,
+        "sample_id": "violin-76",
+        "transpose_semitones": 0,
+        "source_region_lokey": 74,
+        "source_region_hikey": 77,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 13.12639455782313,
+        "max_score_note_seconds": 1.72174,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_E4_v1.wav",
+        "source_root_midi": 76,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 20.0
+      },
+      {
+        "midi": 79,
+        "sample_id": "violin-79",
+        "transpose_semitones": 0,
+        "source_region_lokey": 78,
+        "source_region_hikey": 80,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 13.2097052154195,
+        "max_score_note_seconds": 1.38098,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Violin Section\\susVib\\VlnEns_susVib_G4_v1.wav",
+        "source_root_midi": 79,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 20.0
+      }
+    ],
+    "cello": [
+      {
+        "midi": 45,
+        "sample_id": "cello-47",
+        "transpose_semitones": -2,
+        "source_region_lokey": 45,
+        "source_region_hikey": 48,
+        "playback_rate_from_original": 0.8908987181403393,
+        "available_unlooped_seconds": 10.0641830747826,
+        "max_score_note_seconds": 3.03529,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_B1_v1_1.wav",
+        "source_root_midi": 47,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 47,
+        "sample_id": "cello-47",
+        "transpose_semitones": 0,
+        "source_region_lokey": 45,
+        "source_region_hikey": 48,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 8.966167800453515,
+        "max_score_note_seconds": 4.41176,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_B1_v1_1.wav",
+        "source_root_midi": 47,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 48,
+        "sample_id": "cello-47",
+        "transpose_semitones": 1,
+        "source_region_lokey": 45,
+        "source_region_hikey": 48,
+        "playback_rate_from_original": 1.0594630943592953,
+        "available_unlooped_seconds": 8.462935470041794,
+        "max_score_note_seconds": 3.03529,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_B1_v1_1.wav",
+        "source_root_midi": 47,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 50,
+        "sample_id": "cello-50",
+        "transpose_semitones": 0,
+        "source_region_lokey": 49,
+        "source_region_hikey": 51,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 9.64063492063492,
+        "max_score_note_seconds": 3.79412,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_D2_v1_1.wav",
+        "source_root_midi": 50,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 52,
+        "sample_id": "cello-53",
+        "transpose_semitones": -1,
+        "source_region_lokey": 52,
+        "source_region_hikey": 54,
+        "playback_rate_from_original": 0.9438743126816935,
+        "available_unlooped_seconds": 8.752654654007557,
+        "max_score_note_seconds": 4.1,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_F2_v1_1.wav",
+        "source_root_midi": 53,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 53,
+        "sample_id": "cello-53",
+        "transpose_semitones": 0,
+        "source_region_lokey": 52,
+        "source_region_hikey": 54,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 8.26140589569161,
+        "max_score_note_seconds": 7,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_F2_v1_1.wav",
+        "source_root_midi": 53,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 54,
+        "sample_id": "cello-53",
+        "transpose_semitones": 1,
+        "source_region_lokey": 52,
+        "source_region_hikey": 54,
+        "playback_rate_from_original": 1.0594630943592953,
+        "available_unlooped_seconds": 7.797728811580408,
+        "max_score_note_seconds": 2.27647,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_F2_v1_1.wav",
+        "source_root_midi": 53,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 55,
+        "sample_id": "cello-57",
+        "transpose_semitones": -2,
+        "source_region_lokey": 55,
+        "source_region_hikey": 58,
+        "playback_rate_from_original": 0.8908987181403393,
+        "available_unlooped_seconds": 9.912510708662971,
+        "max_score_note_seconds": 3.1,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_A2_v1_1.wav",
+        "source_root_midi": 57,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 57,
+        "sample_id": "cello-57",
+        "transpose_semitones": 0,
+        "source_region_lokey": 55,
+        "source_region_hikey": 58,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 8.831043083900227,
+        "max_score_note_seconds": 3.79412,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_A2_v1_1.wav",
+        "source_root_midi": 57,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 58,
+        "sample_id": "cello-57",
+        "transpose_semitones": 1,
+        "source_region_lokey": 55,
+        "source_region_hikey": 58,
+        "playback_rate_from_original": 1.0594630943592953,
+        "available_unlooped_seconds": 8.33539472107875,
+        "max_score_note_seconds": 2.325,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_A2_v1_1.wav",
+        "source_root_midi": 57,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 59,
+        "sample_id": "cello-60",
+        "transpose_semitones": -1,
+        "source_region_lokey": 59,
+        "source_region_hikey": 61,
+        "playback_rate_from_original": 0.9438743126816935,
+        "available_unlooped_seconds": 9.78633988214809,
+        "max_score_note_seconds": 5.5,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_C3_v1_1.wav",
+        "source_root_midi": 60,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 60,
+        "sample_id": "cello-60",
+        "transpose_semitones": 0,
+        "source_region_lokey": 59,
+        "source_region_hikey": 61,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 9.237074829931974,
+        "max_score_note_seconds": 5.5,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_C3_v1_1.wav",
+        "source_root_midi": 60,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 62,
+        "sample_id": "cello-64",
+        "transpose_semitones": -2,
+        "source_region_lokey": 62,
+        "source_region_hikey": 65,
+        "playback_rate_from_original": 0.8908987181403393,
+        "available_unlooped_seconds": 10.42128381260075,
+        "max_score_note_seconds": 5.5,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_E3_v1_1.wav",
+        "source_root_midi": 64,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      },
+      {
+        "midi": 64,
+        "sample_id": "cello-64",
+        "transpose_semitones": 0,
+        "source_region_lokey": 62,
+        "source_region_hikey": 65,
+        "playback_rate_from_original": 1.0,
+        "available_unlooped_seconds": 9.284308390022677,
+        "max_score_note_seconds": 5.5,
+        "covers_note_file_duration": true,
+        "local_path": "originals\\Strings\\Cello Section\\susvib\\susvib_E3_v1_1.wav",
+        "source_root_midi": 64,
+        "sfz_tune_cents": 0.0,
+        "sfz_volume_db": 16.0
+      }
+    ]
+  },
+  "duration_warnings": [],
+  "initial_duration_warnings_resolved_by_mapping_only": [
+    {
+      "instrument": "strings",
+      "midi": 55,
+      "sample_id": "viola-55",
+      "available_unlooped_seconds": 7.5646258503401365,
+      "max_score_note_seconds": 8.5,
+      "tracks": [
+        11
+      ]
+    },
+    {
+      "instrument": "strings",
+      "midi": 67,
+      "sample_id": "violin-66",
+      "available_unlooped_seconds": 8.48399606695061,
+      "max_score_note_seconds": 8.9,
+      "tracks": [
+        4
+      ]
+    }
+  ]
+}

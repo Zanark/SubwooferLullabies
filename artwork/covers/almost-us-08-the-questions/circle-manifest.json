@@ -1,0 +1,44 @@
+{
+  "title": "The Questions",
+  "renderer": "tools/circular_covers.py",
+  "renderer_sha256": "bf4207b6049c250100bfeb3314bd969941910045d7fec680f00527ff0843e5e9",
+  "scene_sha256": "e0091f9b42ccbef9949b63e1123c7af87d4460b7ee9a34ca81ff6cd6fc1f0070",
+  "text_bounds": [
+    {
+      "text": "The Questions",
+      "font_size": 144,
+      "placement": "upper_arc",
+      "bounds": [
+        570,
+        51,
+        1451,
+        239
+      ],
+      "baseline_radius": 879.5,
+      "arc_degrees": 55.6671,
+      "edge_clearance_px": 46.0079,
+      "black_rim_clearance_px": 5.0079
+    },
+    {
+      "text": "SUBWOOFER LULLABIES",
+      "font_size": 60,
+      "placement": "lower_arc",
+      "bounds": [
+        712,
+        1911,
+        1335,
+        2001
+      ],
+      "baseline_radius": 977.25,
+      "arc_degrees": 37.7437,
+      "edge_clearance_px": 46.0202,
+      "black_rim_clearance_px": 5.0202
+    }
+  ],
+  "export_sha256": "fd60f98ccf47ad05d974958dec7daa705dc77dc98f73e3fc2cecc86462d7b8fd",
+  "size": [
+    2048,
+    2048
+  ],
+  "mode": "RGBA"
+}

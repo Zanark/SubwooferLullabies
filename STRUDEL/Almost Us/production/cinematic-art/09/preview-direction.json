@@ -1,0 +1,27 @@
+{
+  "concept": "At the lip of a teal storm coast, one railway becomes three credible departures; an amber signal refuses to choose.",
+  "alt": "A low viewpoint over wet silver rails, detailed timber sleepers and dark gravel at a three-way coastal junction. An amber signal stands left; wires, a gantry and distant forked white lightning disappear into layered teal storm mist.",
+  "title_position": "bottom",
+  "title_color": "#F1EAE0",
+  "exposure": 0.35,
+  "render_concerns": [
+    "The left and right routes must visibly separate beyond the common switch sleepers, rather than read as parallel graphic stripes.",
+    "Keep silver running faces and amber lens legible without lifting the entire teal storm into daylight.",
+    "Fresh review should show earthy dark sleeper/ballast midtones, rounded eroded headlands and non-pyramidal stone fragments, not mint paving."
+  ],
+  "id": 9,
+  "title": "What If",
+  "color": "#366569",
+  "size": 900,
+  "engine": "BLENDER_EEVEE_NEXT",
+  "samples": 48,
+  "people": false,
+  "shadow_pool_mb": 1024,
+  "blender_version": "4.5.14 LTS",
+  "source_sha256": {
+    "artlib.py": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de",
+    "render_cover.py": "65a9d091f9e2e9d29cb94fa05163e6c7513e9b1e4530fb6c18ee588ba4ad8777",
+    "scenes_questions.py": "df7921dd07ed4c2062975ad0287ea864a53a3fa5241506c76d6ae2990b8f450c"
+  },
+  "origin": "Original procedural3D artwork; no external photography, stock images or human models."
+}

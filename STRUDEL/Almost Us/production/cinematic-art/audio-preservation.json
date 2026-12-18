@@ -1,0 +1,256 @@
+{
+  "checked": "2026-10-01T10:13:50.911Z",
+  "baseline": "production/drafts/svg-covers-v1/delivery-manifest.json",
+  "unchanged_files": 26,
+  "files": [
+    {
+      "id": 1,
+      "format": "wav",
+      "file": "01 - Someone\\01 - Someone.wav",
+      "sha256": "d31fd49eab959b60d8c45e95cca6bfa7efd1ee276d3fb569b055099401cff23e",
+      "unchanged": true
+    },
+    {
+      "id": 1,
+      "format": "mp3",
+      "file": "01 - Someone\\01 - Someone.mp3",
+      "sha256": "692547ca1ff0b76e763cafcb9de665effc0ceacbdceac99095a5ccb6cc8c0e20",
+      "unchanged": true
+    },
+    {
+      "id": 2,
+      "format": "wav",
+      "file": "02 - A Little Too Often\\02 - A Little Too Often.wav",
+      "sha256": "7786bd05d8ca726241ca467713fdefecd028d9d90e153749cd39ec02f91dd6a8",
+      "unchanged": true
+    },
+    {
+      "id": 2,
+      "format": "mp3",
+      "file": "02 - A Little Too Often\\02 - A Little Too Often.mp3",
+      "sha256": "8ed44c36ac9d9f60113fddc193bbad2b1720633f45d025aa15936434858038bf",
+      "unchanged": true
+    },
+    {
+      "id": 3,
+      "format": "wav",
+      "file": "03 - She Likes Me Too\\03 - She Likes Me Too.wav",
+      "sha256": "34bfe4c39439dc86801c0f57fb55371bd7adecbadd0323343a36bc30bb5629ba",
+      "unchanged": true
+    },
+    {
+      "id": 3,
+      "format": "mp3",
+      "file": "03 - She Likes Me Too\\03 - She Likes Me Too.mp3",
+      "sha256": "1c40d9414a2e0c59a2bf7ac29f273499f84040151e378eb201929e87352fac6d",
+      "unchanged": true
+    },
+    {
+      "id": 4,
+      "format": "wav",
+      "file": "04 - Until Morning\\04 - Until Morning.wav",
+      "sha256": "fa29414869101fd3e70bb0efe861dabc3ff72592654ccfd88d9eceb4c75f22ee",
+      "unchanged": true
+    },
+    {
+      "id": 4,
+      "format": "mp3",
+      "file": "04 - Until Morning\\04 - Until Morning.mp3",
+      "sha256": "6da3d6a8a980af1cd861b9f350490b6ede14e30f2b5d535fa8dfbef45f63e958",
+      "unchanged": true
+    },
+    {
+      "id": 5,
+      "format": "wav",
+      "file": "05 - Tell Me Everything\\05 - Tell Me Everything.wav",
+      "sha256": "9a659601183ebb56564adff19c9171afebdaf241f46855bdc97d84899ec55d18",
+      "unchanged": true
+    },
+    {
+      "id": 5,
+      "format": "mp3",
+      "file": "05 - Tell Me Everything\\05 - Tell Me Everything.mp3",
+      "sha256": "c9d36fcbe5b693c7e0c47989ede931ff1d963e7a984af391e050ff28745748b5",
+      "unchanged": true
+    },
+    {
+      "id": 6,
+      "format": "wav",
+      "file": "06 - This Is Getting Serious\\06 - This Is Getting Serious.wav",
+      "sha256": "62786162b2fb12881233ffe2dfbd0ba24108a7a877b8baa4ef50c6011ef2995b",
+      "unchanged": true
+    },
+    {
+      "id": 6,
+      "format": "mp3",
+      "file": "06 - This Is Getting Serious\\06 - This Is Getting Serious.mp3",
+      "sha256": "f5f00147484062aabddc617d3e840630f3e8539606b515492bbf7902787bf33c",
+      "unchanged": true
+    },
+    {
+      "id": 7,
+      "format": "wav",
+      "file": "07 - I Think I'm Falling\\07 - I Think I'm Falling.wav",
+      "sha256": "8980f35ca67255af787ecaa777beb716d8d6fe2e988d052cb08fac7810558f5f",
+      "unchanged": true
+    },
+    {
+      "id": 7,
+      "format": "mp3",
+      "file": "07 - I Think I'm Falling\\07 - I Think I'm Falling.mp3",
+      "sha256": "41d9ad5e8cee6a5ee266c68a7804aa559db6f972a41b28ebd62646cde68a99c8",
+      "unchanged": true
+    },
+    {
+      "id": 8,
+      "format": "wav",
+      "file": "08 - The Questions\\08 - The Questions.wav",
+      "sha256": "15282af3df3f956041eed5caaab1cfe912ba4265718a1f84a1c70efadfae6025",
+      "unchanged": true
+    },
+    {
+      "id": 8,
+      "format": "mp3",
+      "file": "08 - The Questions\\08 - The Questions.mp3",
+      "sha256": "4a2b53595f45a0e460fdd711c8eab538d0da659546cef2b61a2768a584dcc0c4",
+      "unchanged": true
+    },
+    {
+      "id": 9,
+      "format": "wav",
+      "file": "09 - What If\\09 - What If.wav",
+      "sha256": "edfda44cf2827421aad8334a88400d00af58ff58010610eb74fea26e1ecd42e1",
+      "unchanged": true
+    },
+    {
+      "id": 9,
+      "format": "mp3",
+      "file": "09 - What If\\09 - What If.mp3",
+      "sha256": "b20d7e8a9a4ec9d7097123d4608485b2a932f015d5f10b771f9ca240f4397df6",
+      "unchanged": true
+    },
+    {
+      "id": 10,
+      "format": "wav",
+      "file": "10 - The Answer\\10 - The Answer.wav",
+      "sha256": "986cca97504c1e901ad8e5be3f9a525136f2374d137f7d7525a0c69f68edf76c",
+      "unchanged": true
+    },
+    {
+      "id": 10,
+      "format": "mp3",
+      "file": "10 - The Answer\\10 - The Answer.mp3",
+      "sha256": "314737359751c8243f5bb655ef7802dfabe8964e9f2852d2f21bbe57d7cdd557",
+      "unchanged": true
+    },
+    {
+      "id": 11,
+      "format": "wav",
+      "file": "11 - Almost Us\\11 - Almost Us.wav",
+      "sha256": "4d3ccf64877de5948de5865e6a70dd949335f8ccaf4ae2e0a4b50c7432584235",
+      "unchanged": true
+    },
+    {
+      "id": 11,
+      "format": "mp3",
+      "file": "11 - Almost Us\\11 - Almost Us.mp3",
+      "sha256": "395cefd362a59b8047e61afc7a497cd901da3646772f4db416a312319a2f0934",
+      "unchanged": true
+    },
+    {
+      "id": 12,
+      "format": "wav",
+      "file": "12 - Don't Look For Me\\12 - Don't Look For Me.wav",
+      "sha256": "8b7dde5995aab5a6c29f1f6eb837389862035daed7409644abd4a9157a6c7253",
+      "unchanged": true
+    },
+    {
+      "id": 12,
+      "format": "mp3",
+      "file": "12 - Don't Look For Me\\12 - Don't Look For Me.mp3",
+      "sha256": "99910ae3ed1b0ea4224c910647ba17144826b36d04485623bc36a472349f42d8",
+      "unchanged": true
+    },
+    {
+      "id": 13,
+      "format": "wav",
+      "file": "13 - Alone, But Not Empty\\13 - Alone, But Not Empty.wav",
+      "sha256": "cd55413835a4a6d1edf448d67135713bcbc2ddf2a1315d8d811f08adc5942174",
+      "unchanged": true
+    },
+    {
+      "id": 13,
+      "format": "mp3",
+      "file": "13 - Alone, But Not Empty\\13 - Alone, But Not Empty.mp3",
+      "sha256": "473ddff3cef1f049427345364924caecc0f035f56043aa281e22328496936245",
+      "unchanged": true
+    }
+  ],
+  "legacy_art_archives": [
+    {
+      "legacy": "01 - Someone\\cover.svg",
+      "archive": "production\\drafts\\svg-covers-v1\\01 - Someone\\cover.svg",
+      "sha256": "1fd06d209eb0f658a7e49cb5e268fc3395879bdfacc7046bdd4f203b129eed41"
+    },
+    {
+      "legacy": "02 - A Little Too Often\\cover.svg",
+      "archive": "production\\drafts\\svg-covers-v1\\02 - A Little Too Often\\cover.svg",
+      "sha256": "70eee7cad753498ed5dddd70031234068f983094dd2a7751101ac511df1ba496"
+    },
+    {
+      "legacy": "03 - She Likes Me Too\\cover.svg",
+      "archive": "production\\drafts\\svg-covers-v1\\03 - She Likes Me Too\\cover.svg",
+      "sha256": "feffda7976a7063b306c218530de823d90915239747731af67ef57a073db6800"
+    },
+    {
+      "legacy": "04 - Until Morning\\cover.svg",
+      "archive": "production\\drafts\\svg-covers-v1\\04 - Until Morning\\cover.svg",
+      "sha256": "2145d1903174424012c254c0bafb29546c7b424d42affe64b5f11c1e4f9faeb8"
+    },
+    {
+      "legacy": "05 - Tell Me Everything\\cover.svg",
+      "archive": "production\\drafts\\svg-covers-v1\\05 - Tell Me Everything\\cover.svg",
+      "sha256": "f4862a998534b38172951f3028fef1b3997ae5c9d57ee0c1ff58180e686adf94"
+    },
+    {
+      "legacy": "06 - This Is Getting Serious\\cover.svg",
+      "archive": "production\\drafts\\svg-covers-v1\\06 - This Is Getting Serious\\cover.svg",
+      "sha256": "3b917ce0a55807f16b1c94421f1162fd2652c326a33e3b95550c5b9b3ed3ee0d"
+    },
+    {
+      "legacy": "07 - I Think I'm Falling\\cover.svg",
+      "archive": "production\\drafts\\svg-covers-v1\\07 - I Think I'm Falling\\cover.svg",
+      "sha256": "23fa5479265c1f93f3047414b56a1e92251a7e9a6ccb0915f548a1e36edac751"
+    },
+    {
+      "legacy": "08 - The Questions\\cover.svg",
+      "archive": "production\\drafts\\svg-covers-v1\\08 - The Questions\\cover.svg",
+      "sha256": "c96521c1b7f7c266be46f4a4521bd4bdf52ce57b30bdd58308db2ec4a38ad3f9"
+    },
+    {
+      "legacy": "09 - What If\\cover.svg",
+      "archive": "production\\drafts\\svg-covers-v1\\09 - What If\\cover.svg",
+      "sha256": "622b1888d16ef93816419bbd835e03d5a56201af52e997a3a31b371246bb7c8e"
+    },
+    {
+      "legacy": "10 - The Answer\\cover.svg",
+      "archive": "production\\drafts\\svg-covers-v1\\10 - The Answer\\cover.svg",
+      "sha256": "74befcca3150f1f3746e683d21276ff7a0801bd640cd0c0f287b178a4d663268"
+    },
+    {
+      "legacy": "11 - Almost Us\\cover.svg",
+      "archive": "production\\drafts\\svg-covers-v1\\11 - Almost Us\\cover.svg",
+      "sha256": "1b2b1b457af08f5ea2a588f434d1d390759e4ae67c698db35d1d0b865cb9ecf1"
+    },
+    {
+      "legacy": "12 - Don't Look For Me\\cover.svg",
+      "archive": "production\\drafts\\svg-covers-v1\\12 - Don't Look For Me\\cover.svg",
+      "sha256": "588ff4c31769d831f6522bed6c130d6045213385f5dd5ea02246f53a7a32ef57"
+    },
+    {
+      "legacy": "13 - Alone, But Not Empty\\cover.svg",
+      "archive": "production\\drafts\\svg-covers-v1\\13 - Alone, But Not Empty\\cover.svg",
+      "sha256": "18f050ecbc813961f98dac50b91c850759a964d7d7f2df0ffb818f38a2f42149"
+    }
+  ]
+}

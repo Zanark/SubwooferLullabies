@@ -66,8 +66,8 @@
   "baseline_revision": 3,
   "baseline_project_id": "7f7aa004-e631-4910-9e58-92f6e2702594",
   "baseline_sha256": "5cb5aab8cfea938caed4423945c97dbc56aadf4b3797baeac340b4a4f227d3d2",
-  "candidate_sha256": "d81f96f5ec62f58b579b3a1c0d519638f82089d0fd40b6f133c0f2cd5aa7625f",
-  "candidate_bytes": 11031762,
+  "candidate_sha256": "510228d195ac775fa241904f123990f5adc6f924f075885243efabe882296e70",
+  "candidate_bytes": 11048730,
   "studio_url": "http://127.0.0.1:4180",
   "songs": [
     {
@@ -93,10 +93,11 @@
         "#353F50FF"
       ],
       "editable": "Anticipation\\Anticipation.spritecanvas.json",
-      "project_sha256": "63125183ce2d360b13c6b1160a383f563bf402e7b3f3fcd0827f5708921cc724",
-      "native_sha256": "286b33a995f54c9aa52bf1ffb645efeed431bd0735cb0cce9fab4a5cc776809c",
-      "export_sha256": "884d767b9714cbf4d2b64766f5e6b66e32e8fd129bab3944db39424d5be289cf",
-      "protected_existing_cover_sha256": "551b7675ba5f4da98b0b5e4b6b176c9612370c0d3be14e116bb7399fa5f3a5b7"
+      "project_sha256": "35940a905f09f4373c2f0930340feea5cafe79a27fab7c52d12ac5186b7aff48",
+      "native_sha256": "4ec8e0871ee7a3b5fbb7f00b4ee05824c8af470a42fa8418daa3f3b665bd528b",
+      "export_sha256": "cc9535a8c86fdd34773fe0f63d7b941b8cb3bd7ca0f8f01fd5f1bcd7e0f78133",
+      "protected_existing_cover_sha256": "551b7675ba5f4da98b0b5e4b6b176c9612370c0d3be14e116bb7399fa5f3a5b7",
+      "preview_sha256": "f2ffa46c129004fc5c79ff84d5bcda39e14813fe9bc6dd5a3b32656d67493a42"
     },
     {
       "title": "Dismay",
@@ -121,10 +122,11 @@
         "#3E3E55FF"
       ],
       "editable": "Dismay\\Dismay.spritecanvas.json",
-      "project_sha256": "1339076081fb6e3b272bde24c6535f37003e24f73368a9ebe4bfe9a933b1b45b",
-      "native_sha256": "55d50ba58e4ab1002d0fe995f1e4e24e56fbf838c599daead5faa7ae2f51edd6",
-      "export_sha256": "9ab5fb34012a00147aca3852f4f69b6c9252bc6aec89ca88e452cbce1e46d34d",
-      "protected_existing_cover_sha256": "a56c57b12c650db445148135c9b3a3c37fc634d77bcdf586fb90ce9daeee7d87"
+      "project_sha256": "d300f59d3a96278d8305dd7f75c5415601e6f4b957fd36d4d4b91cc9fb2e67e6",
+      "native_sha256": "e190e2f17fd42bd94c456202d271f4a23a68fe67044bda3ee05a0eb37fe42b4f",
+      "export_sha256": "ebf14745d0f4a56ec194b14ea983cb4491295f86033634f3870ac56f1f96caea",
+      "protected_existing_cover_sha256": "a56c57b12c650db445148135c9b3a3c37fc634d77bcdf586fb90ce9daeee7d87",
+      "preview_sha256": "573d28511166bfbc94b4cb3a416c5714d06b13f777b00b28e54d71ed2132f948"
     },
     {
       "title": "Vulnerability",
@@ -149,10 +151,11 @@
         "#363B4FFF"
       ],
       "editable": "Vulnerability\\Vulnerability.spritecanvas.json",
-      "project_sha256": "ff7ee4c552fdbec268dc3a4ff7715bcf9d31e6ae4990e001a25ffebb9f125db3",
-      "native_sha256": "317507883ade2241f032f38c028b41cb56f9ed20bbc51c4020c98fc96f4d78b3",
-      "export_sha256": "d42815594e075ebc34e1f7643816e9b4c57e13c8539b62af0573cbde54a846bf",
-      "protected_existing_cover_sha256": "698d9897e07c4e1d2c2a33a99f84c126acd4f4b4a9b05f8405d39eb7812ba184"
+      "project_sha256": "e69d94752a99528720efe0b64b82b7f39d1c8c3d56d1d722a7c1e587882ea3eb",
+      "native_sha256": "e977a0709419ca044f7c976c39b45554e8fde98ec2254f34efa98f68dee73c9e",
+      "export_sha256": "45d00280f2ec4eadb80b0bbd09e4545a3904217704bde828d24a659ab934e1b0",
+      "protected_existing_cover_sha256": "698d9897e07c4e1d2c2a33a99f84c126acd4f4b4a9b05f8405d39eb7812ba184",
+      "preview_sha256": "011e856db55f61a6a6da1cf763cd253dcae4da54e0e28a0ac007a2bdcb5ad46d"
     },
     {
       "title": "Delight",
@@ -177,10 +180,11 @@
         "#3F464FFF"
       ],
       "editable": "Delight\\Delight.spritecanvas.json",
-      "project_sha256": "a4818bc2053d3bd158b08fa1798557d0694816d61a7edae39375ae276d224325",
-      "native_sha256": "f639f963ac764fac8abf7dc4ff296b9c3c1ff0d47b4ac775fd6dd63e6716b1ec",
-      "export_sha256": "0d793ec8be0fe1884daa693c27cb884872a06695a37e390b6d22edaa77662cfa",
-      "protected_existing_cover_sha256": "d7b533567959b7bc7cfb9ed65cdb8d7c46d543eea9831f02a2c4110b903686cd"
+      "project_sha256": "084464f6f3ff84579002a763a942161ad257e1bb5917083d9010600a2d703398",
+      "native_sha256": "f4f916224a13d29f6d0798337a9066e3d7493b8572a8c172374b0ac1f7b0171b",
+      "export_sha256": "ec655104b3aae2f033868627527cb1a44a4ab4ad4b084b60d4bbe2c1c6a99ddb",
+      "protected_existing_cover_sha256": "d7b533567959b7bc7cfb9ed65cdb8d7c46d543eea9831f02a2c4110b903686cd",
+      "preview_sha256": "06412b4dfb964a21fdb57b9953b5ac58faf738b83f0ef366627282bc15b6ff27"
     },
     {
       "title": "Curiosity",
@@ -205,10 +209,11 @@
         "#454152FF"
       ],
       "editable": "Curiosity\\Curiosity.spritecanvas.json",
-      "project_sha256": "e91fe43e5e8068eb14f6f352f2c0995adb0dc471e06e78c2ef7a3f19f5a3c0c1",
-      "native_sha256": "89a76ce32238137686b11cfbafde7e2da4465176a11186704c607c8204df2b4c",
-      "export_sha256": "f5ea7922800c6b29b025c7e87eefaca40c5e41a4c43819a2a2bf31da6e405927",
-      "protected_existing_cover_sha256": "d2dbf520a8d02e3dd2e1188d127bc307b28a55ce4e29c289c99a56398ebd20cb"
+      "project_sha256": "ec821cdc949dcdf0caa3cbefcc7a9051d3a3a0ddd0f34b25a11637a6360498cf",
+      "native_sha256": "01d78d35f233888d4310fc31e908c9e348632587e33b7351c86c4ee84d97da94",
+      "export_sha256": "c64288b2764e0b0f9f187b1571de86de1fc1d64864fb941c2b81a0892fb68bb3",
+      "protected_existing_cover_sha256": "d2dbf520a8d02e3dd2e1188d127bc307b28a55ce4e29c289c99a56398ebd20cb",
+      "preview_sha256": "b9607e18f9d29af1ab693a7064f01b52feb589d949a1db35d041789f3a67d257"
     },
     {
       "title": "Determination",
@@ -233,10 +238,11 @@
         "#3E3F52FF"
       ],
       "editable": "Determination\\Determination.spritecanvas.json",
-      "project_sha256": "291f3db3759905f09f00d7d0677e506970b769085864128ae9fea6f439dbb9af",
-      "native_sha256": "f2269b55b5a7707832f9689e253c16f57f8db2ed6f250a4d78cf68eb9252e069",
-      "export_sha256": "d28e0a2b5cb91c8cfc453391431abd792ee8e55390b48d4f235a8277f617e820",
-      "protected_existing_cover_sha256": "25420b15fdb9f2c37480a97e3dc61560fcdb7d4bf18b615e9337f8ec49483ca8"
+      "project_sha256": "f26ca3b391c89b0ef33a136ea4fc2039755895eba5dfa8b1cf4b436c239f6678",
+      "native_sha256": "44a1c8b4cab62d9511cbe3408618edc7589de2554667d4d70971fa930e399101",
+      "export_sha256": "50e9f78382591ab2b6e96d4ce20e181fbf9c3dfb08cbf2006fdf891b34372887",
+      "protected_existing_cover_sha256": "25420b15fdb9f2c37480a97e3dc61560fcdb7d4bf18b615e9337f8ec49483ca8",
+      "preview_sha256": "9d5e0f6b4e7dde556a6293821e5e53cb1765b87178cc5398eb2c09912fc96b8f"
     },
     {
       "title": "Loss",
@@ -261,10 +267,11 @@
         "#3C4253FF"
       ],
       "editable": "Loss\\Loss.spritecanvas.json",
-      "project_sha256": "b0d574cfec6d3673dfc0b3c21e6f06de9ca5d6ed2585216c6620c6780d985efe",
-      "native_sha256": "7beea919321e64f226a18ae5b529a9d879ed36aa3edc6f0b6f84338b11f7607d",
-      "export_sha256": "8b7b17e76aff7c6de427b83df4410c2694e95c489a5d1a1ca0473e908764e2d3",
-      "protected_existing_cover_sha256": "82102d22bfdcebf4f66532fc83c46524c2de14d353543daa0e6717bd55c57672"
+      "project_sha256": "3f827c0a0f730ba0bd2a849c13349062b750bde71196a49fd09cc4999b38b029",
+      "native_sha256": "0c6c7b0e8c592877b8fa4c3c58da1d6793672ccc6540454bc0ccb18bed603446",
+      "export_sha256": "98e3256ee0294bedd4eff64ccd46f5930c37bd7ec9a1285b24c9e0bb6c222b7b",
+      "protected_existing_cover_sha256": "82102d22bfdcebf4f66532fc83c46524c2de14d353543daa0e6717bd55c57672",
+      "preview_sha256": "7dcf9291a70f8b5fa83d0ff8f791e5ea40acbcfebbbb6aedb91590b3f7af6236"
     },
     {
       "title": "Courage",
@@ -289,10 +296,11 @@
         "#484450FF"
       ],
       "editable": "Courage\\Courage.spritecanvas.json",
-      "project_sha256": "313a6fe70c8e9ee64ea661aadd8510e8b10c849f7a2c04a68fa1d628486c74e4",
-      "native_sha256": "3c79ef5be2f749340132a40d3e55e15def45f45ec9101c11806139d4487bdc34",
-      "export_sha256": "cf4b0404ccc785ad17321d1c714700a67a814ef819c86bd3a35406a3287ce220",
-      "protected_existing_cover_sha256": "fa075484c49014c4f0caad6882a9ba8a583b209ca2731484b1bb2ad2ed7afa4e"
+      "project_sha256": "738a1b7e373b3c559b7a21c14ecc290197b0fabd4929da1ac093dd65c383dfd5",
+      "native_sha256": "f6492f33bbc86627b5d628020e0b3d7fab39ceb5c0d7697fb2cf017923f39faa",
+      "export_sha256": "fe165ae66632ba75c389923aa30e5e16a3717b080c4150dfe68b1bf232c51195",
+      "protected_existing_cover_sha256": "fa075484c49014c4f0caad6882a9ba8a583b209ca2731484b1bb2ad2ed7afa4e",
+      "preview_sha256": "d18b0932af88e9f3c21fbac9186e8907a3cb1f6f97a5b823b0628590d78d8f1e"
     },
     {
       "title": "Resilience",
@@ -317,10 +325,11 @@
         "#344156FF"
       ],
       "editable": "Resilience\\Resilience.spritecanvas.json",
-      "project_sha256": "f5f5c5eca02c36d65a631b728733133367a89b5dcc819cd625e93953047d91f3",
-      "native_sha256": "5edaaac083a73d5e6b67e0c23bb1e7b775e5428cc3b2a2aaaf1de35c4008ba62",
-      "export_sha256": "6740092c4a8e10bc90ef7dca2e176690379b56be7d973c69ae0f4f72d2125326",
-      "protected_existing_cover_sha256": "78f773bb798a7f1e63fd46d714b0ed4d8d3943c06388256f165a7d951dcbed36"
+      "project_sha256": "3178fbe2ef2aa5e03382e216b7b5d2361d10161169c9ca8ea675e5e44c61c597",
+      "native_sha256": "2a7037ffaa4cf03aff059233358493afa31e18b35474afa2fdbe80aeb56c03ee",
+      "export_sha256": "5c14404d9f243298be74104adfc99226a54c2cf1fa25392a46816d4627a29ca7",
+      "protected_existing_cover_sha256": "78f773bb798a7f1e63fd46d714b0ed4d8d3943c06388256f165a7d951dcbed36",
+      "preview_sha256": "1cea57789b417f36d4d622447863d6d12f5f70f7ec58ca5e3717f6152ef90051"
     },
     {
       "title": "Hope",
@@ -345,10 +354,11 @@
         "#3B4851FF"
       ],
       "editable": "Hope\\Hope.spritecanvas.json",
-      "project_sha256": "b6ba66cbd0248d73a1b0e0860ac4acf1e358f785308352b79fc8e5b5fce578c1",
-      "native_sha256": "5c0b3729122057df386343d30d52a41b6ebbb7a230b4f319329741322de33497",
-      "export_sha256": "22a5563d29261f1e55340cbfee6c567e8cd99a27166e595522d652a891cf6dd4",
-      "protected_existing_cover_sha256": "d8ed141ea8d7f694757e1d0310f262c6bff8e062406da953d5046e2505390915"
+      "project_sha256": "ee8e394d96b0f16bd15f291bf352216c2a7dbd3572dd02b20ef2596c77873b57",
+      "native_sha256": "3fbecdcc30ab125eda8560c18a1c3ad849a5adeb8d5f039f31affc46487aec01",
+      "export_sha256": "0681c331104f9ad2da22977fa897358ae746eea7c267fed50f55c298635a674e",
+      "protected_existing_cover_sha256": "d8ed141ea8d7f694757e1d0310f262c6bff8e062406da953d5046e2505390915",
+      "preview_sha256": "8ce101f0556d66ce7c93d69004391121fffe08243b83b7eb402796638dfe731c"
     },
     {
       "title": "Relief",
@@ -373,10 +383,11 @@
         "#4C5865FF"
       ],
       "editable": "Relief\\Relief.spritecanvas.json",
-      "project_sha256": "b5522d77f7117917535b178c33f6e91e72f583c9b96473db6497a8558b4a5fc5",
-      "native_sha256": "97eeb67794b8f07b7bdb3ec34a928025d89f09612b83bb54956c1fafa6d35df1",
-      "export_sha256": "18813c557ba77768d7a6e02246dd5e8c7e6eab43cb960319da77a921a4e11352",
-      "protected_existing_cover_sha256": "145f4141860467433d9fbde28f246826f37c7d75b337cb5c66b8b4cf9dc06534"
+      "project_sha256": "abd885b07b274fe762213d7fbe551ec45535b882f6307092dcd22b3a8e461f9d",
+      "native_sha256": "21d3c35f78f73c945f661a653b0f69c98eceb273b621dc3218f4aac1e22dfcbb",
+      "export_sha256": "e48e9f6d77590a4cbb16e027f5a5e0457b87da9cb38b0c7e12c1ae90151810f9",
+      "protected_existing_cover_sha256": "145f4141860467433d9fbde28f246826f37c7d75b337cb5c66b8b4cf9dc06534",
+      "preview_sha256": "90d43b8c0d15a1ff840b429dc05ef5128279b35346eec8085047f91829bd1e6d"
     },
     {
       "title": "Perseverance",
@@ -401,10 +412,11 @@
         "#3B4453FF"
       ],
       "editable": "Perseverance\\Perseverance.spritecanvas.json",
-      "project_sha256": "297db271afab1ac0072f9c5a4a5267ec1578369e3a12e7d128fd5dcc8ec8fd16",
-      "native_sha256": "4fafe47eef13b4c7ea00c44d76ad952758335f31d8e368dc10a588e663b16a2d",
-      "export_sha256": "5e8d690884cf0d4b2e3e37af5f25437277569ded102fe754e184f2c8dd3a11bf",
-      "protected_existing_cover_sha256": "ae790ba2ce3cf560d84a5d0b1aa84b535639fcce09073ba740468c756217839c"
+      "project_sha256": "8d6aca5823ec322e8a0537c254dabf2f06f8aca7896111f57ced8a1b29983393",
+      "native_sha256": "2df385a9d3c11727df2c083fdbf373ecffa630d14675d7f68a9785c0dff49378",
+      "export_sha256": "6e9160364aafad978aae0c6779c4654844c642ccc86571ba8672da84e99b17ac",
+      "protected_existing_cover_sha256": "ae790ba2ce3cf560d84a5d0b1aa84b535639fcce09073ba740468c756217839c",
+      "preview_sha256": "76b75f3a3df5beac3bca43cff2b1ea40591e79cf291c7315fcf2466581deef35"
     },
     {
       "title": "Serenity",
@@ -429,10 +441,11 @@
         "#344759FF"
       ],
       "editable": "Serenity\\Serenity.spritecanvas.json",
-      "project_sha256": "db6ff2e9d79314a71028ada479eaf825ffc6a767e688249f4a6b4eb268f7c018",
-      "native_sha256": "9eccb5df7e157ae78d288ba8df86834f9c6368c8d7d3a4b68d0146d0bbaf9d3e",
-      "export_sha256": "e5a37941e18fe7fc7ce7e940894daea53ec2d272fcb32a7c0c75c2256e6fb818",
-      "protected_existing_cover_sha256": "05023dbe8c70710a4ac242e0346e651127e7bc281c60b2a2bf8562897a8fa792"
+      "project_sha256": "f043777f44a72377a54a1e3240c191f5477f94c222f1c95841de9e1869eeab70",
+      "native_sha256": "f5133eb8b05fee239765634f743da4b36f9ae002282225a16b4dcc3989f5bf57",
+      "export_sha256": "b144fa0018f5eb20f8d12301ba03fc52362d16fa06e9e4a7be9784270ccf9c07",
+      "protected_existing_cover_sha256": "05023dbe8c70710a4ac242e0346e651127e7bc281c60b2a2bf8562897a8fa792",
+      "preview_sha256": "2bf07a303c8fdf2f35beea6add7d574afffbc8ca246d093f7b57d12ac887c278"
     },
     {
       "title": "Euphoria",
@@ -457,12 +470,13 @@
         "#403A58FF"
       ],
       "editable": "Euphoria\\Euphoria.spritecanvas.json",
-      "project_sha256": "656108292dafc258d753113d7bf746291ba941735ec6fd455187207c4f659667",
-      "native_sha256": "50adc7057ce1ff33dc5cd154a6d86165ffd21090a359f1971e8ea2cf51c98f62",
-      "export_sha256": "7d6658a4b34dae63831c918487c30d38365714fc5dd7e287869afa839127df51",
-      "protected_existing_cover_sha256": "bb67876ffcb0203fad40a24eecda17c3fe5e15e23597be640f93036234904d23"
+      "project_sha256": "553c875e3c26e8796c724b717fda925974aedf6091352cb1783e94b02a59e4ca",
+      "native_sha256": "1659f7a317c0014879028b5fc65adcb54eb09e4f00f52df9fd76936a449540c3",
+      "export_sha256": "f0c1e8812a0bff450ba3cbcc7c7c04e3812b16965914557f45c02f0b6c63c5e5",
+      "protected_existing_cover_sha256": "bb67876ffcb0203fad40a24eecda17c3fe5e15e23597be640f93036234904d23",
+      "preview_sha256": "9d5c2684e303c338c9409a51976a38871585be6ab1e8d86ae1328a8f3ef1cec4"
     }
   ],
   "description": "Original editable SpriteCanvas pixel art; 128x128 native, exact 16x export to 2048x2048 opaque RGBA PNG.",
-  "revision_note": "2026-09-27: character depictions remain removed; decorative droplet symbols removed from Anticipation, Vulnerability, Curiosity, Resilience and Serenity, including native/preview/full exports and matching collection frames. Environmental water, reflections and ripples retained; nine other covers preserved byte-for-byte."
+  "revision_note": "2026-09-27: all fourteen archival covers revised with localized neighboring-shade dithering and composition-specific support, perspective, lighting and reflection corrections. Consistency follow-up places Anticipation's stick on water, removes Delight's floating sparkle crosses, aligns Determination's rail/rung geometry and mounts, RGB-mixes translucent Courage/Hope beams, replaces Resilience's false nested depth rings with one flange and continuous interior, and matches Relief's lid diameter to its opening. Dismay remains a falling-debris cinematic. Character-free and decorative-droplet-free scenes, original fixed-width lettering, project/layer/frame metadata and palettes retained. All PNG sizes and collection frames match saved sources; current artwork and music are outside this archive-only pass."
 }

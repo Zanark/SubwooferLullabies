@@ -3,11 +3,72 @@
   "baseline_revision": 3,
   "handoff_sha256": "5cb5aab8cfea938caed4423945c97dbc56aadf4b3797baeac340b4a4f227d3d2",
   "recipe": "../../../tools/pixel_cover_scenes.py",
-  "recipe_sha256": "b0a2ffd324f9899034efd1ccbff9cc1d94cf7f9349618e55ab12ed62c4a192e8",
+  "recipe_sha256": "aaecfc5dbb58611dead252fb2ab4073abe9bd1a77d3b8a86f24fdc1249501794",
   "native_pixels": [
     256,
     256
   ],
-  "editable_cells": 458752,
-  "live_studio_mutated": false
+  "editable_cells": 589824,
+  "live_studio_mutated": false,
+  "revision_note": "Dithered continuous-color illumination; corrected object support, perspective, physical contacts and light/reflection placement. Preserved project/layer/frame identity and separate typography.",
+  "previous_source_sha256": "896f68f4d02ec67f1e124cb9be243e35accec4f813978f64823241d70b93fd78",
+  "surface_texture": {
+    "recipe": "../../../tools/cover_texture.py",
+    "recipe_sha256": "80d8a3cb9bbaac81c4eb20af15baadd063ffe540d8cb4204475f781b6b7b461d",
+    "configuration": "texture.json",
+    "configuration_sha256": "e0effe152c592242193797749bee3be1a9bf90bc687ccc48a62b03799dd5f7b2",
+    "base_content_sha256": "4412cdc251ae5e61b775c1f3efb64625e0e8351d1e5fa2c08d2dad540c183ad8",
+    "generated_layers_sha256": {
+      "texture-dither": "9d1cb1db76db9c2a8b11585655cdd553a39feb0b12440e53c3b1722981a48d87",
+      "texture-hatching": "899999e9116c30cc66417ab2c3a60175c2cb43c72174ab5a6d11c23867e4e0c6"
+    },
+    "material_regions": [
+      {
+        "material": "left broken shaft",
+        "eligible": 3331,
+        "hatch_cells": 373,
+        "dither_cells": 639
+      },
+      {
+        "material": "right broken shaft",
+        "eligible": 4280,
+        "hatch_cells": 520,
+        "dither_cells": 822
+      },
+      {
+        "material": "rubble 85 shaded fracture",
+        "eligible": 322,
+        "hatch_cells": 41,
+        "dither_cells": 65
+      },
+      {
+        "material": "rubble 175 shaded fracture",
+        "eligible": 686,
+        "hatch_cells": 116,
+        "dither_cells": 144
+      },
+      {
+        "material": "rubble 143 shaded fracture",
+        "eligible": 12,
+        "hatch_cells": 5,
+        "dither_cells": 1
+      },
+      {
+        "material": "rubble 57 shaded fracture",
+        "eligible": 34,
+        "hatch_cells": 1,
+        "dither_cells": 6
+      },
+      {
+        "material": "rubble 207 shaded fracture",
+        "eligible": 15,
+        "hatch_cells": 1,
+        "dither_cells": 2
+      }
+    ],
+    "original_art_layers_unchanged": true,
+    "typography_unchanged": true,
+    "live_studio_mutated": false,
+    "note": "Recipe replay is explicit and refuses modified art/effects. Normal export uses saved layers."
+  }
 }

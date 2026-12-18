@@ -9,6 +9,10 @@ route upward. The composition is new, not a collage or a reused song cover.
 There are no characters, bodies, faces or character silhouettes.
 There are no decorative droplet symbols or suspended drip accents; water is
 confined to the sewer surface and its grounded reflections and glowstick ripples.
+Depth and illumination use dithered color transitions instead of nested hard-edged
+halos. Feathered light passes preserve the masonry beneath them. The upper steps
+reach the exit throat, the raised hatch has a visible hinge, and the glowstick
+contacts the water surface.
 
 The album's exact metadata and folder name is **YeetThatGlowStick**. Its displayed
 title is **yeetthatglowstick**, matching the collection's lowercase typography.
@@ -26,8 +30,8 @@ masters or revised music sources.
 ## Editable sources and exports
 
 - [`YeetThatGlowStick.spritecanvas.json`](YeetThatGlowStick.spritecanvas.json):
-  native **256 x 256** SpriteCanvas v1 project, one static frame, seven independently
-  editable layers, **53** working swatches and **458,752** editable cells.
+  native **256 x 256** SpriteCanvas v1 project, one static frame, nine independently
+  editable layers, **48** unchanged working swatches and **589,824** editable cells.
 - [`scene.png`](scene.png): opaque native composite, rendered and validated through
   SpriteCanvas's shared model and PNG encoder.
 - [`design.json`](design.json): editable layout, lowercase title, caption, colors,
@@ -41,10 +45,26 @@ masters or revised music sources.
   drawing-recipe/helper hashes, dimensions, palette and non-mutation statements.
 - [`manifest.json`](manifest.json): album identity, scope and SHA-256 correspondence.
 
-The seven layers, in compositing order, are chamber depth, cistern masonry, rising
+The seven preserved scene layers, in compositing order, are chamber depth, cistern masonry, rising
 stairway, pipes and worn rails, water and reflections, daylight and glowstick,
 and broken foreground ledges. Transparent native pixels keep each object editable;
 the bottom layer makes the complete scene opaque.
+The working palette contains reusable material colors, not every interpolated
+lighting color or alpha value.
+
+Two additional transparent layers contain **ordered tonal stipple** and **material
+hatching**. [`texture.json`](texture.json) describes the curved cistern panels,
+axial service-pipe wear, stair risers and foreground stone. Marks follow each
+surface; deeper planar shade receives sparse crosshatching. Water, reflections,
+glowstick, exit-light core, rail edges and the seven original art layers are
+preserved. Typography is still composited separately and is unchanged.
+
+The shared [`texture recipe`](../../../tools/cover_texture.py) can replay these
+additive layers without redrawing the album. `python .\tools\cover_texture.py --check
+--titles YeetThatGlowStick` verifies deterministic replay; `--apply` explicitly
+regenerates the effects and refuses modified/locked art or manually edited texture
+pixels. Normal album export preserves saved texture edits instead. See the
+[current cover texture workflow](../../covers/README.md#material-mapped-dithering-and-hatching).
 
 ## Re-export saved edits
 
@@ -72,6 +92,9 @@ Existing sources or exports are protected. Add **`--redraw`** only when intentio
 discarding saved scene/design edits; it is invalid without `--draw`. A pending
 proposal, locked layer or existing pixel in the baseline is rejected. The handoff
 is validated but never overwritten. Retain your original handoff privately.
+An existing `texture.json` also blocks redrawing: archive the complete textured
+source folder before starting a deliberately new scene, rather than reusing
+stale material masks.
 
 ## Provenance and validation
 

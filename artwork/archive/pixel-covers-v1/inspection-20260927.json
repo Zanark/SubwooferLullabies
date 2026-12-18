@@ -1,0 +1,482 @@
+{
+  "scope": "artwork\\archive\\pixel-covers-v1",
+  "date": "2026-09-27",
+  "status": "saved-and-locally-validated",
+  "baseline_recipe_comparison": "All 14 saved projects matched the old recipe: zero differing cells on all 98 layers.",
+  "original_project_layer_frame_metadata_preserved": true,
+  "original_palettes_preserved": true,
+  "collection_editable_cells": 1605632,
+  "collection_palette_entries": 198,
+  "collection_sha256": "510228d195ac775fa241904f123990f5adc6f924f075885243efabe882296e70",
+  "dimensions": {
+    "native": [
+      128,
+      128
+    ],
+    "preview": [
+      512,
+      512
+    ],
+    "full": [
+      2048,
+      2048
+    ]
+  },
+  "layers_per_project": 7,
+  "shared_rendering": [
+    "validateProject",
+    "composite",
+    "encodePng"
+  ],
+  "checks_passed": [
+    "14 saved sources match maintained drawing recipe.",
+    "42 PNG byte outputs and collection frames match local shared-model rendering.",
+    "All source/native/preview/full-export/collection hashes match manifest.",
+    "All 28 enlarged PNGs equal exact nearest-neighbor native pixel copies.",
+    "All original project IDs, layer metadata, palettes, frame IDs/durations and lettering cells preserved.",
+    "No locked layers were present; recipe/export reject locked content.",
+    "Deprecated --install rejected before file writes.",
+    "Stale recipe snapshot rejected; hashes before/after both negative checks unchanged.",
+    "Both archival scripts passed node --check.",
+    "Consistency follow-up: compared every source and collection metadata/palette/lettering directly with the protected original archive ZIP; seven unaffected title sets remain byte-identical to the previous pass."
+  ],
+  "visual_review": {
+    "before": "Opened two sheets containing all 14 actual original native PNGs.",
+    "after": "Opened all 14 individual previews during the initial pass and its corrections. After the consistency follow-up, reopened final Anticipation, Delight, Determination, Courage, Resilience, Hope and Relief previews; verified all four files for each of the seven other titles unchanged; opened the new final sheet made from all 14 native PNGs.",
+    "method": "functions.view image calls; no live API or image-generation service.",
+    "limitations": "Internal composition review only: not physical certification, photorealistic simulation or user approval."
+  },
+  "titles": [
+    {
+      "title": "Anticipation",
+      "changes": "Feathered the nested arch-depth edges while preserving masonry seams. The glowstick now floats horizontally within the foreground water surface, with its dithered reflection immediately below.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 0,
+        "cover-architecture": 1225,
+        "cover-subject": 0,
+        "cover-details": 0,
+        "cover-lighting": 51,
+        "cover-foreground": 130,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Anticipation\\preview.png",
+      "preview_sha256": "f2ffa46c129004fc5c79ff84d5bcda39e14813fe9bc6dd5a3b32656d67493a42",
+      "native_sha256_before": "286b33a995f54c9aa52bf1ffb645efeed431bd0735cb0cce9fab4a5cc776809c",
+      "native_sha256_after": "4ec8e0871ee7a3b5fbb7f00b4ee05824c8af470a42fa8418daa3f3b665bd528b",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    },
+    {
+      "title": "Dismay",
+      "changes": "Feathered the hard lower void/basin boundary and added short debris fall trails; the intentionally falling cinematic composition and unsupported falling pieces are retained.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 0,
+        "cover-architecture": 0,
+        "cover-subject": 0,
+        "cover-details": 12,
+        "cover-lighting": 0,
+        "cover-foreground": 287,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Dismay\\preview.png",
+      "preview_sha256": "573d28511166bfbc94b4cb3a416c5714d06b13f777b00b28e54d71ed2132f948",
+      "native_sha256_before": "55d50ba58e4ab1002d0fe995f1e4e24e56fbf838c599daead5faa7ae2f51edd6",
+      "native_sha256_after": "e190e2f17fd42bd94c456202d271f4a23a68fe67044bda3ee05a0eb37fe42b4f",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    },
+    {
+      "title": "Vulnerability",
+      "changes": "Feathered tunnel-depth shade boundaries; extended the upper right ledge into the side wall and added a visible underside brace. The existing glowstick remains on the left ledge.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 0,
+        "cover-architecture": 683,
+        "cover-subject": 0,
+        "cover-details": 0,
+        "cover-lighting": 0,
+        "cover-foreground": 0,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Vulnerability\\preview.png",
+      "preview_sha256": "011e856db55f61a6a6da1cf763cd253dcae4da54e0e28a0ac007a2bdcb5ad46d",
+      "native_sha256_before": "317507883ade2241f032f38c028b41cb56f9ed20bbc51c4020c98fc96f4d78b3",
+      "native_sha256_after": "e977a0709419ca044f7c976c39b45554e8fde98ec2254f34efa98f68dee73c9e",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    },
+    {
+      "title": "Delight",
+      "changes": "Feathered the recess shadow; the supported tray rests on the floor and the glowstick lies on its top plane with a localized dithered glow. Removed all three floating sparkle crosses.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 0,
+        "cover-architecture": 257,
+        "cover-subject": 0,
+        "cover-details": 0,
+        "cover-lighting": 637,
+        "cover-foreground": 0,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Delight\\preview.png",
+      "preview_sha256": "06412b4dfb964a21fdb57b9953b5ac58faf738b83f0ef366627282bc15b6ff27",
+      "native_sha256_before": "f639f963ac764fac8abf7dc4ff296b9c3c1ff0d47b4ac775fd6dd63e6716b1ec",
+      "native_sha256_after": "f4f916224a13d29f6d0798337a9066e3d7493b8572a8c172374b0ac1f7b0171b",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    },
+    {
+      "title": "Curiosity",
+      "changes": "Added a restrained dithered wall-light transition behind the cassette and two feet contacting the shelf; cassette lettering, reels, arrow and masonry edges remain crisp.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 0,
+        "cover-architecture": 1010,
+        "cover-subject": 49,
+        "cover-details": 0,
+        "cover-lighting": 0,
+        "cover-foreground": 0,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Curiosity\\preview.png",
+      "preview_sha256": "b9607e18f9d29af1ab693a7064f01b52feb589d949a1db35d041789f3a67d257",
+      "native_sha256_before": "89a76ce32238137686b11cfbafde7e2da4465176a11186704c607c8204df2b4c",
+      "native_sha256_after": "01d78d35f233888d4310fc31e908c9e348632587e33b7351c86c4ee84d97da94",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    },
+    {
+      "title": "Determination",
+      "changes": "Source-aligned dithered hatch light; rails/rungs share one perspective calculation, increasing rung spacing toward the viewer. Hatch brackets, wall standoffs and lower contacts support the ladder; straps attach the light marker. Both broken-rung halves stay connected to their rails.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 1667,
+        "cover-architecture": 206,
+        "cover-subject": 1438,
+        "cover-details": 50,
+        "cover-lighting": 0,
+        "cover-foreground": 0,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Determination\\preview.png",
+      "preview_sha256": "9d5e0f6b4e7dde556a6293821e5e53cb1765b87178cc5398eb2c09912fc96b8f",
+      "native_sha256_before": "f2269b55b5a7707832f9689e253c16f57f8db2ed6f250a4d78cf68eb9252e069",
+      "native_sha256_after": "44a1c8b4cab62d9511cbe3408618edc7589de2554667d4d70971fa930e399101",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    },
+    {
+      "title": "Loss",
+      "changes": "Added a weak dithered lamp bounce within the locker and feet contacting the floor. The headlamp remains on its existing shelf; door, label and material outlines are retained.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 0,
+        "cover-architecture": 0,
+        "cover-subject": 540,
+        "cover-details": 32,
+        "cover-lighting": 0,
+        "cover-foreground": 0,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Loss\\preview.png",
+      "preview_sha256": "7dcf9291a70f8b5fa83d0ff8f791e5ea40acbcfebbbb6aedb91590b3f7af6236",
+      "native_sha256_before": "7beea919321e64f226a18ae5b529a9d879ed36aa3edc6f0b6f84338b11f7607d",
+      "native_sha256_after": "0c6c7b0e8c592877b8fa4c3c58da1d6793672ccc6540454bc0ccb18bed603446",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    },
+    {
+      "title": "Courage",
+      "changes": "Feathered tunnel-depth shadows and supported the lamp on a stone plinth. The feathered beam mixes emitted-light RGB with the actual underlying scene colors before native palette dithering, so architecture remains visible through the beam.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 0,
+        "cover-architecture": 965,
+        "cover-subject": 0,
+        "cover-details": 0,
+        "cover-lighting": 2126,
+        "cover-foreground": 0,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Courage\\preview.png",
+      "preview_sha256": "d18b0932af88e9f3c21fbac9186e8907a3cb1f6f97a5b823b0628590d78d8f1e",
+      "native_sha256_before": "3c79ef5be2f749340132a40d3e55e15def45f45ec9101c11806139d4487bdc34",
+      "native_sha256_after": "f6492f33bbc86627b5d628020e0b3d7fab39ceb5c0d7697fb2cf017923f39faa",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    },
+    {
+      "title": "Resilience",
+      "changes": "Replaced the alternating nested false-depth ellipses with a single bolted flange and a continuous RGB-shaded/dithered pipe interior. The glowstick floats horizontally on the water with a contact wake and aligned short reflections.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 0,
+        "cover-architecture": 3399,
+        "cover-subject": 49,
+        "cover-details": 0,
+        "cover-lighting": 0,
+        "cover-foreground": 58,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Resilience\\preview.png",
+      "preview_sha256": "1cea57789b417f36d4d622447863d6d12f5f70f7ec58ca5e3717f6152ef90051",
+      "native_sha256_before": "5edaaac083a73d5e6b67e0c23bb1e7b775e5428cc3b2a2aaaf1de35c4008ba62",
+      "native_sha256_after": "2a7037ffaa4cf03aff059233358493afa31e18b35474afa2fdbe80aeb56c03ee",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    },
+    {
+      "title": "Hope",
+      "changes": "Feathered the aperture halo and recess shadow; near-parallel shafts mix with underlying surface colors in RGB, followed by native dithering, instead of forming opaque light triangles. Existing roots and rooted plant remain.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 0,
+        "cover-architecture": 417,
+        "cover-subject": 0,
+        "cover-details": 0,
+        "cover-lighting": 3886,
+        "cover-foreground": 0,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Hope\\preview.png",
+      "preview_sha256": "8ce101f0556d66ce7c93d69004391121fffe08243b83b7eb402796638dfe731c",
+      "native_sha256_before": "5c0b3729122057df386343d30d52a41b6ebbb7a230b4f319329741322de33497",
+      "native_sha256_after": "3fbecdcc30ab125eda8560c18a1c3ad849a5adeb8d5f039f31affc46487aec01",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    },
+    {
+      "title": "Relief",
+      "changes": "Dithered sky/sun/inner-manhole shading and made the sun core brighter than its halo. The loose lid now has the same projected diameter as the opening, with its left edge naturally cropped by the frame. The glowstick lies on the pavement with a contact shadow.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 1229,
+        "cover-architecture": 0,
+        "cover-subject": 83,
+        "cover-details": 652,
+        "cover-lighting": 102,
+        "cover-foreground": 0,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Relief\\preview.png",
+      "preview_sha256": "90d43b8c0d15a1ff840b429dc05ef5128279b35346eec8085047f91829bd1e6d",
+      "native_sha256_before": "97eeb67794b8f07b7bdb3ec34a928025d89f09612b83bb54956c1fafa6d35df1",
+      "native_sha256_after": "21d3c35f78f73c945f661a653b0f69c98eceb273b621dc3218f4aac1e22dfcbb",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    },
+    {
+      "title": "Perseverance",
+      "changes": "Feathered the exit halo and replaced disconnected-looking diagonal route strips with continuous treads/risers, wall-connected landings and underside braces reaching the side walls.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 0,
+        "cover-architecture": 589,
+        "cover-subject": 476,
+        "cover-details": 0,
+        "cover-lighting": 0,
+        "cover-foreground": 0,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Perseverance\\preview.png",
+      "preview_sha256": "76b75f3a3df5beac3bca43cff2b1ea40591e79cf291c7315fcf2466581deef35",
+      "native_sha256_before": "4fafe47eef13b4c7ea00c44d76ad952758335f31d8e368dc10a588e663b16a2d",
+      "native_sha256_after": "2df385a9d3c11727df2c083fdbf373ecffa630d14675d7f68a9785c0dff49378",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    },
+    {
+      "title": "Serenity",
+      "changes": "Replaced hard underwater light wedges with aligned dithered shafts; added a seabed/contact shadow and third piano leg, extended piano and bench feet to the ground, and replaced concentric floor rings with short caustic traces.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 2877,
+        "cover-architecture": 100,
+        "cover-subject": 36,
+        "cover-details": 8,
+        "cover-lighting": 0,
+        "cover-foreground": 342,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Serenity\\preview.png",
+      "preview_sha256": "2bf07a303c8fdf2f35beea6add7d574afffbc8ca246d093f7b57d12ac887c278",
+      "native_sha256_before": "9eccb5df7e157ae78d288ba8df86834f9c6368c8d7d3a4b68d0146d0bbaf9d3e",
+      "native_sha256_after": "f5133eb8b05fee239765634f743da4b36f9ae002282225a16b4dcc3989f5bf57",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    },
+    {
+      "title": "Euphoria",
+      "changes": "Feathered the neon rim and localized pulse glow while retaining hard record-groove lines; added floor-contact cradle feet beneath the record motif. The pulse/city/grid remains a stylized graphic composition.",
+      "changed_cells_by_layer": {
+        "cover-atmosphere": 0,
+        "cover-architecture": 65,
+        "cover-subject": 642,
+        "cover-details": 0,
+        "cover-lighting": 84,
+        "cover-foreground": 84,
+        "cover-lettering": 0
+      },
+      "preview_opened": "Euphoria\\preview.png",
+      "preview_sha256": "9d5c2684e303c338c9409a51976a38871585be6ab1e8d86ae1328a8f3ef1cec4",
+      "native_sha256_before": "50adc7057ce1ff33dc5cd154a6d86165ffd21090a359f1971e8ea2cf51c98f62",
+      "native_sha256_after": "1659f7a317c0014879028b5fc65adcb54eb09e4f00f52df9fd76936a449540c3",
+      "palette_entries": 16,
+      "all_original_lettering_cells_unchanged": true
+    }
+  ],
+  "changed_files": [
+    "Anticipation\\Anticipation.spritecanvas.json",
+    "Anticipation\\cover.png",
+    "Anticipation\\native.png",
+    "Anticipation\\preview.png",
+    "Courage\\Courage.spritecanvas.json",
+    "Courage\\cover.png",
+    "Courage\\native.png",
+    "Courage\\preview.png",
+    "Curiosity\\Curiosity.spritecanvas.json",
+    "Curiosity\\cover.png",
+    "Curiosity\\native.png",
+    "Curiosity\\preview.png",
+    "Delight\\Delight.spritecanvas.json",
+    "Delight\\cover.png",
+    "Delight\\native.png",
+    "Delight\\preview.png",
+    "Determination\\Determination.spritecanvas.json",
+    "Determination\\cover.png",
+    "Determination\\native.png",
+    "Determination\\preview.png",
+    "Dismay\\Dismay.spritecanvas.json",
+    "Dismay\\cover.png",
+    "Dismay\\native.png",
+    "Dismay\\preview.png",
+    "Euphoria\\Euphoria.spritecanvas.json",
+    "Euphoria\\cover.png",
+    "Euphoria\\native.png",
+    "Euphoria\\preview.png",
+    "Hope\\Hope.spritecanvas.json",
+    "Hope\\cover.png",
+    "Hope\\native.png",
+    "Hope\\preview.png",
+    "Loss\\Loss.spritecanvas.json",
+    "Loss\\cover.png",
+    "Loss\\native.png",
+    "Loss\\preview.png",
+    "Perseverance\\Perseverance.spritecanvas.json",
+    "Perseverance\\cover.png",
+    "Perseverance\\native.png",
+    "Perseverance\\preview.png",
+    "README.md",
+    "Relief\\Relief.spritecanvas.json",
+    "Relief\\cover.png",
+    "Relief\\native.png",
+    "Relief\\preview.png",
+    "Resilience\\Resilience.spritecanvas.json",
+    "Resilience\\cover.png",
+    "Resilience\\native.png",
+    "Resilience\\preview.png",
+    "Serenity\\Serenity.spritecanvas.json",
+    "Serenity\\cover.png",
+    "Serenity\\native.png",
+    "Serenity\\preview.png",
+    "Vulnerability\\Vulnerability.spritecanvas.json",
+    "Vulnerability\\cover.png",
+    "Vulnerability\\native.png",
+    "Vulnerability\\preview.png",
+    "collection.spritecanvas.json",
+    "draw_pixel_covers.mjs",
+    "export_pixel_covers.mjs",
+    "manifest.json",
+    "inspection-20260927.json"
+  ],
+  "untouched_archive_file": "index.html",
+  "scope_note": "All art/script/document writes in this work were confined to this archive. No current artwork, STRUDEL, music/audio, website, live studio, application code, context stores, staging, commits or branches were changed by this worker.",
+  "consistency_followup": {
+    "changed_titles": [
+      {
+        "title": "Anticipation",
+        "changed_cells_by_layer": {
+          "cover-atmosphere": 0,
+          "cover-architecture": 0,
+          "cover-subject": 0,
+          "cover-details": 0,
+          "cover-lighting": 0,
+          "cover-foreground": 242,
+          "cover-lettering": 0
+        }
+      },
+      {
+        "title": "Delight",
+        "changed_cells_by_layer": {
+          "cover-atmosphere": 0,
+          "cover-architecture": 0,
+          "cover-subject": 0,
+          "cover-details": 0,
+          "cover-lighting": 27,
+          "cover-foreground": 0,
+          "cover-lettering": 0
+        }
+      },
+      {
+        "title": "Determination",
+        "changed_cells_by_layer": {
+          "cover-atmosphere": 0,
+          "cover-architecture": 206,
+          "cover-subject": 23,
+          "cover-details": 0,
+          "cover-lighting": 0,
+          "cover-foreground": 0,
+          "cover-lettering": 0
+        }
+      },
+      {
+        "title": "Courage",
+        "changed_cells_by_layer": {
+          "cover-atmosphere": 0,
+          "cover-architecture": 0,
+          "cover-subject": 0,
+          "cover-details": 0,
+          "cover-lighting": 1906,
+          "cover-foreground": 0,
+          "cover-lettering": 0
+        }
+      },
+      {
+        "title": "Resilience",
+        "changed_cells_by_layer": {
+          "cover-atmosphere": 0,
+          "cover-architecture": 3124,
+          "cover-subject": 0,
+          "cover-details": 0,
+          "cover-lighting": 0,
+          "cover-foreground": 0,
+          "cover-lettering": 0
+        }
+      },
+      {
+        "title": "Hope",
+        "changed_cells_by_layer": {
+          "cover-atmosphere": 0,
+          "cover-architecture": 0,
+          "cover-subject": 0,
+          "cover-details": 0,
+          "cover-lighting": 2373,
+          "cover-foreground": 0,
+          "cover-lettering": 0
+        }
+      },
+      {
+        "title": "Relief",
+        "changed_cells_by_layer": {
+          "cover-atmosphere": 0,
+          "cover-architecture": 0,
+          "cover-subject": 0,
+          "cover-details": 638,
+          "cover-lighting": 0,
+          "cover-foreground": 0,
+          "cover-lettering": 0
+        }
+      }
+    ],
+    "unchanged_titles": [
+      "Dismay",
+      "Vulnerability",
+      "Curiosity",
+      "Loss",
+      "Perseverance",
+      "Serenity",
+      "Euphoria"
+    ],
+    "unchanged_note": "All four files per listed unchanged title are byte-identical to the preceding reviewed archival pass. Dismay retains its deliberate falling cinematic.",
+    "rgb_light_note": "Courage/Hope beams and Resilience interior use RGB color mixing and native ordered palette dithering, not interpolation of unrelated palette indices or global blur."
+  }
+}

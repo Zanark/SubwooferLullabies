@@ -1,0 +1,32 @@
+Authored cassette backs and bounded library layout
+Workstream-ID: sl-06
+GitHub-Issue: https://github.com/Zanark/SubwooferLullabies/issues/6
+
+Status: DONE
+Milestone: Complete cassette presentation and intentionally messy desk
+Dependencies: 02_COVER_ARTWORK.todo, 04_ROOM_PLAYER_AND_CRT.todo, 05_ALMOST_US_IMPORT.todo
+Purpose: Complete the cassette front/back artwork contract and make the physical/library arrangement match the teenager-room design.
+
+Tasks:
+- [x] Define the cassette back-cover design and production format.
+- [x] Generate required back artwork beside the other song artwork formats.
+- [x] Scatter desk cassettes with controlled random-looking placement.
+- [x] Keep the searchable library fixed to one visible row of three larger covers.
+- [x] Preserve queue/library height alignment after the grid constraint.
+
+Acceptance criteria:
+- Every adopted song can resolve the cassette back artwork required by the 3D flip.
+- Desk cassettes look deliberately messy without breaking selection or drag behavior.
+- Search results never expand the library container beyond one visible three-cell row.
+- Queue and library panels remain visually aligned.
+
+Completion evidence:
+- `docs/cassette-back-cover-design-spec.md` records the authored back-cover contract.
+- Commit `0986216` added cassette backs and the messy desk arrangement.
+- Commit `5e798da` fixed the one-row, three-cover library shelf.
+- Current artwork directories retain back formats beside related cover assets.
+- This workstream history was backfilled from commits; visual preference remains distinct from universal acceptance.
+
+Completion log:
+- 2026-10-11: Cassette backs and messy desk completed.
+- 2026-10-12: Fixed one-row three-cover library completed.

@@ -4,7 +4,38 @@
     2048,
     2048
   ],
-  "recipe_sha256": "a255336cf9a2e0b337c33a9380752898743b0413d851a5c56b24f50658cd1b98",
+  "recipe_sha256": "aa2b234df4dae0fcc7833d48838c32c6e2e6204e72768f1d5f7d31cecb76b253",
+  "scene_sha256": "dd309b6c5d7d9e5a512b05ede39e70dbb60c9abdc99e053952d299c4dc88679d",
   "medium": "original smooth digital illustration",
-  "external_images": []
+  "external_images": [],
+  "revision_note": "Retained the tilted vinyl and cyan-to-coral waveform as a static light installation. Added a common grounded plinth, rear spindle stand and hub fastener, and two terminal posts supporting a single foreground light tube. Removed the unsupported orbit and parallel loose light threads.",
+  "rendering_notes": [
+    "The neon-style tube is an LED light sculpture, not a freely floating waveform. It stays in front of the record with consistent occlusion, subtle colored surface bounce and restrained material-edge highlights.",
+    "A continuous spiral supplies vinyl groove detail. These physical surface features are not concentric glow layers.",
+    "The rough floor reflection comes from the complete installation reflected at its contact plane, rather than a separately compressed decorative ellipse. Front-elevation projection and lighting are illustrative approximations, not a physical simulation.",
+    "Smooth supersampled 2048px RGB illustration. Sub-code-value tonal dithering treats quantization in low-contrast gradients, not retro stippling.",
+    "Original saved scene matched the preceding recipe exactly before revision. Updated scene reproduced byte-identically in an independent 2048px render. Native scene and unchanged-layout preview were visually inspected."
+  ],
+  "surface_texture": {
+    "recipe": "../../../tools/cover_texture.py",
+    "recipe_sha256": "80d8a3cb9bbaac81c4eb20af15baadd063ffe540d8cb4204475f781b6b7b461d",
+    "configuration": "texture.json",
+    "configuration_sha256": "f3531c73a9371e75852a605347e778d8667fe2ce4e9b04238bd68a4606e592f1",
+    "base_content_sha256": "dd309b6c5d7d9e5a512b05ede39e70dbb60c9abdc99e053952d299c4dc88679d",
+    "generated_layers_sha256": {
+      "texture-dither.png": "e35c2fe70fc8cb269873d9620ae7bbe5025b9fbda60dabec98843da5df940d32",
+      "texture-hatching.png": "6ad6af044e15f6bad0fcbf38c8587b0de3a38016ae45ca2932b8e6f014c2718a"
+    },
+    "material_regions": [
+      {
+        "material": "inclined vinyl intaglio and plinth; colored halo penumbra",
+        "hatch_pixels": 23643,
+        "dither_pixels": 56417
+      }
+    ],
+    "original_art_layers_unchanged": true,
+    "typography_unchanged": true,
+    "live_studio_mutated": false,
+    "note": "Recipe replay is explicit and refuses modified art/effects. Normal export uses saved layers."
+  }
 }

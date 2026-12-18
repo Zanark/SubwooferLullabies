@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "title": "dismay",
+  "medium": "pixel",
+  "light": [
+    127,
+    32,
+    159
+  ],
+  "layers": [
+    "texture-dither",
+    "texture-hatching"
+  ],
+  "regions": [
+    {
+      "name": "left broken shaft",
+      "layer": "architecture",
+      "shape": {
+        "polygon": [
+          [
+            0,
+            4
+          ],
+          [
+            102,
+            4
+          ],
+          [
+            84,
+            47
+          ],
+          [
+            45,
+            70
+          ],
+          [
+            0,
+            82
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.7
+      },
+      "strength": 0.9,
+      "spacing": 6
+    },
+    {
+      "name": "right broken shaft",
+      "layer": "architecture",
+      "shape": {
+        "polygon": [
+          [
+            160,
+            4
+          ],
+          [
+            255,
+            4
+          ],
+          [
+            255,
+            124
+          ],
+          [
+            212,
+            76
+          ],
+          [
+            178,
+            55
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": 0.9
+      },
+      "strength": 1,
+      "spacing": 6
+    },
+    {
+      "name": "rubble 85 shaded fracture",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            95,
+            79
+          ],
+          [
+            106,
+            105
+          ],
+          [
+            75,
+            121
+          ],
+          [
+            85,
+            100
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.55
+      },
+      "strength": 0.95,
+      "spacing": 5
+    },
+    {
+      "name": "rubble 175 shaded fracture",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            189,
+            88
+          ],
+          [
+            204,
+            122
+          ],
+          [
+            161,
+            146
+          ],
+          [
+            175,
+            117
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.55
+      },
+      "strength": 0.95,
+      "spacing": 5
+    },
+    {
+      "name": "rubble 143 shaded fracture",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            149,
+            50
+          ],
+          [
+            155,
+            67
+          ],
+          [
+            137,
+            74
+          ],
+          [
+            143,
+            62
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.55
+      },
+      "strength": 0.95,
+      "spacing": 5
+    },
+    {
+      "name": "rubble 57 shaded fracture",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            62,
+            140
+          ],
+          [
+            67,
+            155
+          ],
+          [
+            52,
+            160
+          ],
+          [
+            57,
+            150
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.55
+      },
+      "strength": 0.95,
+      "spacing": 5
+    },
+    {
+      "name": "rubble 207 shaded fracture",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            211,
+            160
+          ],
+          [
+            215,
+            173
+          ],
+          [
+            203,
+            176
+          ],
+          [
+            207,
+            168
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.55
+      },
+      "strength": 0.95,
+      "spacing": 5
+    }
+  ],
+  "protection": "Original layers, opaque occluders, water, highlight cores, joints and silhouettes.",
+  "hatch_strength": 1.0,
+  "dither_strength": 1.0
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Almost Us",
+  "people": false,
+  "size": 3000,
+  "concept": "Two rose-gold and champagne arcs almost complete a suspended orbit above a violet lake.",
+  "alt": "Two finely ribbed metallic arcs hover above a low limestone island. Warm inner seams stop short of meeting; violet mist, distant skerries and water reflections surround the open center.",
+  "blender_version": "4.5.14 LTS",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "samples": 128,
+  "origin": "Original procedural 3D album artwork; no stock imagery or human models.",
+  "source_sha256": {
+    "album_scene.py": "d047f27d5d05014b38b5b7e769ceb22e857384e82cf321756bad3ce3f3baa4de",
+    "artlib.py": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de"
+  }
+}

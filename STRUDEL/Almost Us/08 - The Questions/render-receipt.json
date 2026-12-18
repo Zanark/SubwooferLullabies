@@ -1,0 +1,18 @@
+{
+  "peak": 0.3826994299888611,
+  "rms": 0.036483140129241344,
+  "frames": 8064000,
+  "sampleRate": 48000,
+  "nonfinite": 0,
+  "events": 808,
+  "title": "The Questions",
+  "seconds": 168,
+  "rendered_at": "2026-10-12T21:15:59.960Z",
+  "file": "08 - The Questions.wav",
+  "score_sha256": "f2e6a8dab56f0efa30a2e2c5ac83a5e2a3fa12fa70dec746a529715219e34ce3",
+  "engine_sha256": "f2cdd64fd9295b482f5ae6f89d6b4f35be9d1aa1ec09e2016726d2d86f3ebb2e",
+  "bank_sha256": "a4ebea273902d44c5dee72f9e77a79e5a0337fe77f5747a500d590d906978c5c",
+  "wav_sha256": "2345545979933d7de45e472993ea76e5f16879434a1f237799de46474b761e6b",
+  "engine": "@strudel/core1.2.6 + superdough1.3.0",
+  "render": "Finite Strudel Haps through SuperDough, chunked48kHz stereo OfflineAudioContext; deterministic Web Audio room sends; no compressor/limiter."
+}

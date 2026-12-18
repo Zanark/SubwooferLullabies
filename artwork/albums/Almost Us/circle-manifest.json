@@ -1,0 +1,44 @@
+{
+  "title": "Almost Us",
+  "renderer": "tools/circular_covers.py",
+  "renderer_sha256": "bf4207b6049c250100bfeb3314bd969941910045d7fec680f00527ff0843e5e9",
+  "scene_sha256": "20eecae0f7abdeb80adbbc98c6f42a921dab4202794557d5ca0b7a5345f9f707",
+  "text_bounds": [
+    {
+      "text": "Almost Us",
+      "font_size": 144,
+      "placement": "upper_arc",
+      "bounds": [
+        724,
+        62,
+        1331,
+        197
+      ],
+      "baseline_radius": 879.25,
+      "arc_degrees": 39.6362,
+      "edge_clearance_px": 46.2994,
+      "black_rim_clearance_px": 5.2994
+    },
+    {
+      "text": "SUBWOOFER LULLABIES",
+      "font_size": 60,
+      "placement": "lower_arc",
+      "bounds": [
+        712,
+        1911,
+        1335,
+        2001
+      ],
+      "baseline_radius": 977.25,
+      "arc_degrees": 37.7437,
+      "edge_clearance_px": 46.0202,
+      "black_rim_clearance_px": 5.0202
+    }
+  ],
+  "export_sha256": "637f3ac3b9849d746171feb6f8bca1badbc323c3777eace72f5b32b9f4c32751",
+  "size": [
+    2048,
+    2048
+  ],
+  "mode": "RGBA"
+}

@@ -1,0 +1,149 @@
+// delight - YeetThatGlowStick album/release arrangement.
+// Developed from "Something Useful"; NOT a repeated item stinger or game replacement.
+// Export: Start cycle 0, End cycle 56. 120 BPM; 2s/cycle; exactly 112 seconds.
+// A small find becomes a playful tune: notice, explore, answer, wonder, return, pocket.
+// Synth-only; no sample banks or external recordings. No victory fanfare.
+// Stop, then Play from the beginning. Cycle 55-56 is the natural release tail.
+
+setcpm(120 / 4);
+
+const once = (start, bars, phrase) => phrase
+  .filterWhen(t => t >= 0 && t < bars)
+  .late(start);
+
+const lead = phrase => phrase.sound("square").lpf(2700)
+  .attack(0.005).decay(0.1).sustain(0.03).release(0.07)
+  .clip(0.58).gain(0.072)
+  .orbit(0).room(0.07).roomsize(0.65).roomfade(0.3).delay(0);
+const pluck = phrase => phrase.sound("triangle").lpf(2000)
+  .attack(0.008).decay(0.2).sustain(0.1).release(0.18)
+  .clip(0.64).gain(0.039)
+  .orbit(1).room(0.12).roomsize(0.85).roomfade(0.5).delay(0);
+const bass = phrase => phrase.sound("triangle").lpf(850)
+  .attack(0.005).decay(0.13).sustain(0.04).release(0.045)
+  .clip(0.55).gain(0.11).orbit(2).room(0).delay(0);
+const answer = phrase => phrase.sound("sine").lpf(2800)
+  .attack(0.005).decay(0.18).sustain(0).release(0.16)
+  .clip(0.6).gain(0.055)
+  .orbit(3).room(0.1).roomsize(0.75).roomfade(0.4).delay(0);
+
+// 0-4: the original three notes, spaced into a conversation rather than a jingle.
+const notice = stack(
+  lead(note("<[d5 ~ e5 ~ a5 ~ ~ ~] [~ ~ e5 d5 ~ a4 ~ ~] [d5 e5 ~ a5 ~ b5 a5 ~] [e5 ~ d5 ~ ~ ~ ~ ~]>")),
+  pluck(note("<[~ ~ [d4,a4] ~] [~ [a3,e4] ~ ~] [~ ~ [g3,b3] ~] [[d4,a4,e5] ~ ~ ~]>")),
+  bass(note("<[d3 ~ ~ ~] [a2 ~ ~ ~] [g2 ~ ~ ~] [d3 ~ a2 ~]>")),
+  answer(note("<~ [~ ~ ~ a5] ~ [~ ~ e6 ~]>"))
+);
+
+// 4-16: a twelve-bar first statement; each four-bar sentence has its own ending.
+const explore = stack(
+  lead(note(`<
+    [d5 e5 a5 ~ b5 a5 ~ e5]
+    [f#5 ~ e5 d5 ~ a4 d5 ~]
+    [g5 ~ e5 d5 b4 ~ d5 e5]
+    [a5 ~ g5 e5 ~ d5 ~ ~]
+    [d5 ~ e5 a5 f#5 ~ e5 d5]
+    [b4 d5 f#5 ~ a5 f#5 e5 ~]
+    [g5 a5 ~ b5 a5 g5 e5 ~]
+    [e5 ~ a5 g5 e5 ~ c5 ~]
+    [d5 e5 ~ a5 ~ f#5 e5 ~]
+    [b4 ~ d5 e5 f#5 ~ a5 ~]
+    [g5 f#5 e5 ~ d5 b4 d5 ~]
+    [e5 ~ a4 ~ d5 ~ ~ ~]
+  >`)),
+  pluck(note(`<
+    [~ [d4,a4] ~ [e4,a4]] [~ [b3,f#4] ~ [d4,f#4]]
+    [~ [g3,d4] ~ [b3,e4]] [~ [a3,e4] ~ [d4,e4]]
+    [~ [d4,a4] ~ [f#4,a4]] [~ [b3,f#4] ~ [d4,a4]]
+    [~ [g3,d4] ~ [b3,e4]] [~ [a3,e4] ~ [c4,e4]]
+    [~ [d4,a4] ~ [e4,a4]] [~ [b3,f#4] ~ [d4,a4]]
+    [~ [g3,d4] ~ [b3,d4]] [~ [a3,d4,e4] ~ ~]
+  >`)),
+  bass(note("<[d3 ~ a2 ~] [b2 ~ f#3 ~] [g2 ~ d3 ~] [a2 ~ e3 ~] [d3 ~ a2 d3] [b2 ~ f#3 ~] [g2 ~ d3 b2] [a2 ~ e3 ~] [d3 ~ a2 ~] [b2 ~ f#3 ~] [g2 ~ b2 ~] [a2 ~ d3 ~]>")),
+  answer(note("<~ [~ ~ a5 ~] ~ [~ ~ ~ e6] ~ [~ e6 ~ ~] ~ [~ ~ a5 ~] [~ ~ d6 ~] ~ [~ a5 ~ ~] [~ ~ e5 ~]>"))
+);
+
+// 16-28: lower sine melody answers the square voice; a new G-led harmonic route.
+const conversation = stack(
+  answer(note(`<
+    [b4 ~ d5 g5 ~ a5 g5 ~]
+    [f#5 e5 d5 ~ a4 ~ d5 ~]
+    [e5 ~ g5 b5 a5 ~ g5 e5]
+    [f#5 ~ e5 d5 ~ b4 ~ ~]
+    [g4 b4 d5 ~ e5 d5 b4 ~]
+    [a4 ~ d5 e5 ~ f#5 e5 ~]
+    [g5 ~ b5 a5 g5 ~ e5 d5]
+    [e5 ~ a5 ~ g5 e5 d5 ~]
+    [b4 d5 g5 a5 ~ g5 d5 ~]
+    [f#5 ~ a5 f#5 e5 d5 ~ a4]
+    [e5 g5 ~ a5 g5 e5 d5 ~]
+    [a4 ~ e5 ~ d5 ~ ~ ~]
+  >`)),
+  pluck(note("<[g3,b3,d4] [d4,f#4,a4] [e4,g4,b4] [b3,d4,f#4] [g3,b3,e4] [d4,f#4,a4] [e4,g4,b4] [a3,d4,e4] [g3,b3,d4] [d4,f#4,a4] [e4,g4,a4] [a3,d4,e4]>")),
+  bass(note("<[g2 ~ d3 ~] [d3 ~ a2 ~] [e3 ~ b2 ~] [b2 ~ f#3 ~] [g2 ~ b2 d3] [d3 ~ a2 ~] [e3 ~ b2 d3] [a2 ~ e3 ~] [g2 ~ d3 ~] [d3 ~ a2 ~] [e3 ~ b2 ~] [a2 ~ ~ e3]>")),
+  lead(note("<[~ ~ ~ d5] ~ [~ ~ e5 ~] ~ [~ d5 ~ ~] ~ [~ ~ b4 ~] ~ [~ ~ ~ d5] ~ [~ ~ e5 ~] [~ ~ a4 ~]>"))
+);
+
+// 28-36: wonder, not a drop; the bass takes a breath beneath a quieter melody.
+const wonder = stack(
+  answer(note(`<
+    [f#5 ~ e5 ~ d5 ~ a4 ~]
+    [b4 ~ d5 ~ f#5 ~ e5 ~]
+    [g5 ~ e5 d5 ~ b4 ~ ~]
+    [a4 ~ e5 ~ d5 ~ ~ ~]
+    [f#5 e5 ~ d5 ~ a4 b4 ~]
+    [d5 ~ f#5 a5 ~ f#5 ~ ~]
+    [g5 ~ e5 ~ b4 d5 e5 ~]
+    [a4 ~ d5 ~ e5 ~ ~ ~]
+  >`)),
+  pluck(note("<[d4,a4,e5] [b3,d4,a4] [g3,d4,a4] [a3,d4,e4] [d4,f#4,a4] [b3,d4,f#4] [g3,b3,e4] [a3,d4,e4]>")),
+  bass(note("<[d3 ~ ~ ~] [b2 ~ ~ ~] [g2 ~ ~ ~] [a2 ~ ~ e3] [d3 ~ ~ a2] [b2 ~ ~ f#3] [g2 ~ ~ d3] [a2 ~ e3 ~]>"))
+);
+
+// 36-48: the find is useful now; reprise changes its rhythm and hands off answers.
+const returnTune = stack(
+  lead(note(`<
+    [d5 ~ e5 a5 ~ b5 a5 e5]
+    [f#5 e5 ~ d5 a4 ~ d5 ~]
+    [g5 ~ a5 b5 ~ a5 g5 e5]
+    [a5 g5 e5 ~ d5 ~ a4 ~]
+    [d5 e5 a5 f#5 ~ e5 d5 ~]
+    [b4 ~ d5 f#5 a5 ~ f#5 ~]
+    [g5 e5 d5 ~ b4 d5 e5 ~]
+    [a4 ~ e5 g5 ~ e5 d5 ~]
+    [d5 e5 ~ a5 b5 a5 f#5 ~]
+    [d5 ~ f#5 e5 ~ d5 b4 ~]
+    [g5 f#5 e5 d5 ~ b4 d5 e5]
+    [a4 ~ e5 ~ d5 ~ ~ ~]
+  >`)),
+  pluck(note("<[~ [d4,a4] ~ [f#4,a4]] [~ [b3,f#4] ~ [d4,a4]] [~ [g3,d4] ~ [b3,e4]] [~ [a3,d4] ~ [a3,e4]] [~ [d4,a4] ~ [e4,a4]] [~ [b3,f#4] ~ [d4,f#4]] [~ [g3,d4] ~ [b3,d4]] [~ [a3,e4] ~ [d4,e4]] [~ [d4,a4] ~ [f#4,a4]] [~ [b3,f#4] ~ [d4,a4]] [~ [g3,d4] ~ [b3,e4]] [[a3,d4,e4] ~ [d4,a4] ~]>")),
+  bass(note("<[d3 a2 ~ d3] [b2 ~ f#3 ~] [g2 d3 ~ b2] [a2 ~ e3 ~] [d3 ~ a2 d3] [b2 ~ f#3 ~] [g2 ~ d3 b2] [a2 ~ e3 ~] [d3 ~ a2 ~] [b2 ~ f#3 ~] [g2 ~ b2 ~] [a2 ~ d3 ~]>")),
+  answer(note("<~ [~ ~ e6 ~] ~ [~ ~ ~ a5] ~ [~ ~ d6 ~] ~ [~ ~ ~ e6] [~ ~ d6 ~] ~ [~ ~ a5 ~] [~ ~ e5 ~]>"))
+);
+
+// 48-55: pocket the object, leave the open D-A-E colour; no repeated last flourish.
+const pocket = stack(
+  lead(note(`<
+    [d5 ~ e5 a5 ~ e5 d5 ~]
+    [b4 ~ d5 ~ f#5 e5 ~ ~]
+    [g5 ~ e5 d5 ~ b4 ~ ~]
+    [a4 ~ e5 ~ d5 ~ ~ ~]
+    [d5 e5 ~ a5 ~ ~ e5 ~]
+    [g5 e5 d5 ~ a4 ~ ~ ~]
+    [d5 ~ e5 ~ a4 ~ ~ ~]
+  >`)),
+  pluck(note("<[d4,a4,e5] [b3,d4,f#4] [g3,b3,d4] [a3,d4,e4] [d4,a4] [g3,b3,e4] [[d4,a4,e5]@3 ~]>")),
+  bass(note("<[d3 ~ a2 ~] [b2 ~ ~ f#3] [g2 ~ d3 ~] [a2 ~ ~ ~] [d3 ~ a2 ~] [g2 ~ a2 ~] [d3 ~ ~ ~]>")),
+  answer(note("<~ [~ ~ a5 ~] ~ [~ e5 ~ ~] [~ ~ d6 ~] ~ [d5 ~ ~ ~]>"))
+);
+
+stack(
+  once(0, 4, notice),
+  once(4, 12, explore),
+  once(16, 12, conversation),
+  once(28, 8, wonder),
+  once(36, 12, returnTune),
+  once(48, 7, pocket)
+)
+  .pan(0.5)
+  .filterWhen(t => t >= 0 && t < 55);

@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Almost Us - cinematic research and design</title>
+<style>:root{color-scheme:dark;font:17px/1.75 system-ui;background:#141b23;color:#e8e5df}
+body{max-width:950px;margin:40px auto;padding:0 24px}h1,h2{font-family:Georgia,serif;font-weight:400}
+a{color:#b9d7cc}article{border-top:1px solid #45515d;padding:16px 0}li{margin:12px 0}</style>
+<a href="../index.html">Album</a> / <a href="expression-comparison.html">Before and after</a>
+<h1>Cinematic contrast, not a louder preset</h1>
+<p>October 13, 2026. Research prompted by the user's rejection of the previous expressive edit
+and their reference to <em>Your Lie in April</em>. The anime's original underscore, classical
+performances and commercial opening/ending songs are different musical reference layers.
+No anime recording, melody, lyric or score was copied. No direct audition is claimed.</p>
+<article><h2>1. Reference landscape</h2>
+<p><strong>High confidence:</strong> Masaru Yokoyama composed the original underscore.
+His <a href="https://www.kimiuso.jp/special/05_04.html">official anime-site interview</a>
+describes the brief as transparent and contemporary, with the sound director encouraging brightness
+alongside melancholy. The first promotional-video music became a thematic anchor.
+He describes piano, violin, guitar, bass, drums, flute, breath/voice and electronic layers,
+including a custom piano-layout kalimba. This is evidence about his process, not a transcription
+or measured analysis of individual cues.</p>
+<p>The classical performances feature independent repertoire by composers including Chopin,
+Beethoven and Saint-Saens. Goose house, wacci, Coalamode and 7!! supply the commercial themes;
+they are not interchangeable with Yokoyama's underscore. See the
+<a href="https://en.wikipedia.org/wiki/Your_Lie_in_April">production and theme-song references</a>
+and <a href="https://www.cbr.com/how-your-lie-in-april-uses-beethoven-mozart-songs/">secondary
+discussion of repertoire and dramatic scenes</a>. These secondary interpretations are not composer testimony.</p></article>
+<article><h2>2. From composition to sound</h2>
+<p><strong>High confidence, local source:</strong> each <code>composition.mjs</code> writes finite
+events through <code>shared/phrasing.mjs:writer</code> and <code>shared/score.mjs:Score</code>.
+<code>shared/pattern.mjs:eventValue</code> maps those events to already-pitched local samples,
+with scalar gain, pan, low-pass, attack and release. <code>tools/render-browser.mjs:renderAlbumTrack</code>
+schedules the real Strudel/SuperDough events into a 48 kHz stereo OfflineAudioContext.
+<code>shared/mix.mjs:connectMix</code> supplies deterministic rooms and protected silence.
+There is no live performer, velocity-layer selection, sympathetic-pedal model or true bowed legato.</p>
+<p>The previous scores often changed note stress without strongly changing the overall foreground
+level. The new approach combines note dynamics with actual part withdrawal, new counterlines,
+register expansion and separately composed aftermath. It does not change the master gain,
+compress or normalize every song into a common level.</p></article>
+<article><h2>3. What classical architecture teaches</h2>
+<p><strong>Moderate confidence, sourced formal summaries:</strong>
+<a href="https://en.wikipedia.org/wiki/Ballade_No._1_(Chopin)">Chopin's First Ballade</a>
+develops contrasting themes and returns them in reversed order before its coda.
+<a href="https://en.wikipedia.org/wiki/Violin_Sonata_No._9_(Beethoven)">Beethoven's Kreutzer Sonata</a>
+contrasts a slow opening with an agitated main movement; familiar material changes meaning
+when it returns. <a href="https://en.wikipedia.org/wiki/Introduction_and_Rondo_Capriccioso">
+Saint-Saens' Introduction and Rondo Capriccioso</a> juxtaposes reflective introduction and
+rhythmically active principal material.</p>
+<p><strong>Design inference, not a claim about a particular anime cue:</strong> withhold a resolution,
+change the context of a familiar phrase, let a high point arrive later than expected, and write the
+aftermath as carefully as the climax. A quiet solo can carry greater dramatic weight than another
+layered tutti. None of these principles requires reproducing a composer's notes.</p></article>
+<article><h2>4. Applying the lesson without making thirteen copies</h2>
+<ol>
+<li>Finding a Home in You: bass-free shadow, opening piano voicings behind the high guitar, small coda.</li>
+<li>A Little Too Often: increasingly confident terraces separated by dry stop-time; unresolved final tag.</li>
+<li>She Likes Me Too: bright dance, kit-free bass valley, larger central piano return, lighter head-out.</li>
+<li>Until Morning: gradual withdrawal into the intimate conversation, slow dawn expansion, long release.</li>
+<li>Tell Me Everything: exposed cello with absent guitar statements, then contrary-motion duet crest.</li>
+<li>This Is Getting Serious: first confrontation, suspended doubt, broader second confrontation and dry decision.</li>
+<li>I Think I'm Falling: a real drop, patient twenty-second rebuild, late guitar apex with a lower piano answer.</li>
+<li>The Questions: exactly repeated piano dynamics; subtractive orchestration rather than cumulative climax.</li>
+<li>What If: two unequal waves separated by a bass-free hollow; low-register pressure, not triumphant release.</li>
+<li>The Answer: solo piano throughout; bare borrowed-minor low, widely voiced high point, small final theme.</li>
+<li>Almost Us: suspended grief, ascending strings against new descending cello, thirty-two-second aftermath.</li>
+<li>Don't Look For Me: early high point followed by a long retreat; empty breaths and two piano cues protected.</li>
+<li>Alone, But Not Empty: modest early daylight crest, accompaniment withdrawal, smaller accepting return.</li>
+</ol>
+<p>The user's demand for independent songs overrides the tempting soundtrack technique of sharing one
+theme across the entire album. These arcs keep different melodies, meters, harmony and lead roles.</p></article>
+<article><h2>5. Limits and acceptance</h2>
+<p>Gain and filter changes cannot turn a fixed soft sample into a real forceful bow or hammer strike.
+No fake tremolo, random timing jitter, chiptune or trailer percussion is added to disguise that limit.
+The audible result remains an original sample-based acoustic arrangement, not a live orchestra.</p>
+<p>Each score declares non-silent low/high windows and a minimum PCM contrast. Full renders are checked
+for clipping, actual window RMS, protected solos/endings and source-to-audio bindings. RMS is unweighted
+signal amplitude, not LUFS, emotion, beauty or listening acceptance. The comparison players retain their
+own original master levels and are not loudness-matched.</p>
+<p><strong>Unresolved:</strong> emotional effectiveness and realism require the listener's judgment.
+We did not obtain or analyze the exact notes, dynamics or audio of every named soundtrack cue.
+The official interview is the strongest show-specific evidence; generic film-scoring principles are
+explicitly distinguished from verified cue-level facts.</p></article>
+<h2>Further source trail</h2>
+<ul>
+<li><a href="https://web.archive.org/web/20191014132958/https://www.jasrac.or.jp/creators_view/yokoyama_masaru/">JASRAC composer's interview</a>: cross-genre process; not a cue analysis.</li>
+<li><a href="https://web.archive.org/web/20191014132954/https://www.kunitachi.ac.jp/introduction/kunion_cafe/interview/50on/ya/yokoyamamasaru.html">Kunitachi alumni interview</a>: compositional background and differing performance traditions.</li>
+<li><a href="https://www.izotope.jp/jp/artist/masaru-yokoyama/">iZotope artist profile</a>: digital-production context, not proof of a specific soundtrack signal chain.</li>
+<li><a href="https://web.archive.org/web/20220526183450id_/https://vgmdb.net/album/49046">Archived VGMdb OST credits</a>: secondary transcription of liner notes and personnel; not a first-party label page.</li>
+</ul></html>

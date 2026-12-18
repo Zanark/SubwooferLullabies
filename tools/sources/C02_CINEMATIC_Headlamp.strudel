@@ -1,0 +1,121 @@
+// loss - YeetThatGlowStick album/release arrangement.
+// Derived from "You Were Coming Back"; NOT a film-synced replacement.
+// Export: Start cycle 0, End cycle 40. 96 BPM; 2.5s/cycle; exactly 100 seconds.
+// Intimate absence -> remembered human traces -> grief -> weak light -> continue.
+// Synth-only. No cassette/Guide recording, film hold, VO or invented story event.
+// Stop, then Play from the beginning. Cycle 39-40 is the natural release tail.
+
+setcpm(96 / 4);
+
+const once = (start, bars, phrase) => phrase
+  .filterWhen(t => t >= 0 && t < bars)
+  .late(start);
+
+const memory = phrase => phrase.sound("sine").lpf(1900)
+  .attack(0.018).decay(0.32).sustain(0.12).release(0.34)
+  .clip(0.76).gain(0.078)
+  .orbit(0).room(0.2).roomsize(1.2).roomfade(0.8).delay(0);
+const traces = phrase => phrase.sound("triangle").fm(0.6).fmh(2).lpf(1750)
+  .attack(0.025).decay(0.26).sustain(0.08).release(0.3)
+  .clip(0.72).gain(0.057)
+  .orbit(1).room(0.16).roomsize(1).roomfade(0.65).delay(0);
+const warmth = phrase => phrase.sound("triangle").lpf(950)
+  .attack(0.24).decay(0.5).sustain(0.22).release(0.65)
+  .clip(0.82).gain(0.035)
+  .orbit(2).room(0.2).roomsize(1.4).roomfade(0.85).delay(0);
+const root = phrase => phrase.sound("triangle").lpf(580)
+  .attack(0.045).decay(0.4).sustain(0.17).release(0.3)
+  .clip(0.75).gain(0.075).orbit(3).room(0).delay(0);
+
+// 0-8: First Light has gaps, but the room never becomes an extended silent hold.
+const absence = stack(
+  memory(note(`<
+    [d4 ~ a3 ~ e4 ~ ~ ~]
+    [~ ~ d4 ~ a3 ~ ~ e4]
+    [f4 ~ e4 ~ d4 ~ ~ ~]
+    [a3 ~ ~ e4 ~ d4 ~ ~]
+    [d4 ~ a4 ~ e4 ~ d4 ~]
+    [f4 ~ a4 ~ g4 ~ e4 ~]
+    [d4 ~ c4 ~ a3 ~ d4 ~]
+    [e4 ~ ~ a3 ~ ~ ~ ~]
+  >`)),
+  warmth(note("<[d3,a3] [d3,e4] [f3,a3,e4] [a2,d3,e3] [d3,a3,e4] [f3,a3,c4] [bb2,f3,d4] [a2,e3,d4]>")),
+  root(note("<[d2 ~ ~ ~] [d2 ~ ~ a2] [f2 ~ ~ ~] [a2 ~ ~ ~] [d2 ~ ~ a2] [f2 ~ ~ c3] [bb1 ~ ~ f2] [a1 ~ ~ ~]>"))
+);
+
+// 8-16: A-C-D-E belongs to the traces Blim found, not a new scene from the Guide.
+const humanTraces = stack(
+  traces(note(`<
+    [a4 ~ c5 d5 e5 ~ d5 ~]
+    [c5 ~ a4 ~ g4 ~ a4 ~]
+    [a4 c5 ~ d5 ~ e5 c5 ~]
+    [d5 ~ c5 a4 ~ g4 ~ ~]
+    [a4 ~ c5 ~ d5 e5 ~ d5]
+    [f5 ~ e5 d5 c5 ~ a4 ~]
+    [bb4 ~ a4 g4 ~ d5 c5 ~]
+    [a4 ~ e5 ~ d5 ~ ~ ~]
+  >`)),
+  warmth(note("<[f3,a3,e4] [c3,g3,d4] [d3,f3,a3] [g3,bb3,d4] [f3,a3,e4] [bb2,f3,a3] [g3,bb3,d4] [a2,d3,e3]>")),
+  root(note("<[f2 ~ c3 ~] [c3 ~ g2 ~] [d2 ~ a2 ~] [g2 ~ d3 ~] [f2 ~ c3 ~] [bb1 ~ f2 ~] [g2 ~ d3 ~] [a1 ~ e2 ~]>")),
+  memory(note("<[~ ~ e4 ~] ~ [~ ~ a3 ~] [~ ~ e4 ~] ~ [~ ~ d4 ~] ~ [~ ~ a3 ~]>"))
+);
+
+// 16-24: the answer falls instead of rising; a small harmonic shadow, no climax.
+const grief = stack(
+  memory(note(`<
+    [e5 ~ d5 ~ c5 ~ a4 ~]
+    [d5 ~ c5 ~ a4 ~ f4 ~]
+    [bb4 ~ a4 g4 ~ f4 ~ d4]
+    [e4 ~ a4 ~ g4 ~ e4 ~]
+    [f4 ~ e4 ~ d4 ~ a3 ~]
+    [c5 ~ a4 ~ f4 ~ e4 ~]
+    [g4 ~ f4 d4 ~ c4 ~ ~]
+    [e4 ~ d4 ~ a3 ~ ~ ~]
+  >`)),
+  warmth(note("<[f3,a3,e4] [bb2,f3,a3] [g3,bb3,d4] [a2,e3,g3] [d3,f3,a3] [f3,a3,c4] [bb2,d3,f3] [a2,d3,e3]>")),
+  root(note("<[f2 ~ ~ c3] [bb1 ~ ~ f2] [g2 ~ ~ d3] [a1 ~ ~ e2] [d2 ~ ~ a2] [f2 ~ ~ c3] [bb1 ~ ~ ~] [a1 ~ ~ e2]>")),
+  traces(note("<~ [~ ~ d5 ~] ~ [~ ~ a4 ~] ~ [~ ~ c5 ~] [~ ~ a4 ~] ~>"))
+);
+
+// 24-32: the theme returns below its former register; warmth is only a weak lamp.
+const weakLight = stack(
+  traces(note(`<
+    [d4 ~ e4 a4 ~ f4 e4 ~]
+    [a4 ~ c5 d5 ~ c5 a4 ~]
+    [d5 ~ e5 a4 ~ g4 f4 ~]
+    [e4 ~ a4 ~ d4 ~ ~ ~]
+    [d4 e4 ~ a4 f4 ~ e4 d4]
+    [a4 ~ c5 ~ d5 ~ e5 d5]
+    [c5 a4 ~ g4 f4 ~ d4 ~]
+    [e4 ~ d4 a3 ~ e4 ~ ~]
+  >`)),
+  warmth(note("<[d3,f3,a3] [f3,a3,e4] [bb2,d3,f3] [a2,d3,e3] [d3,f3,a3] [f3,a3,c4] [g3,bb3,d4] [a2,d3,e3]>")),
+  root(note("<[d2 ~ a2 ~] [f2 ~ c3 ~] [bb1 ~ f2 ~] [a1 ~ e2 ~] [d2 ~ a2 ~] [f2 ~ c3 ~] [g2 ~ d3 ~] [a1 ~ e2 ~]>")),
+  memory(note("<[~ ~ e5 ~] ~ [~ ~ a4 ~] [~ ~ e4 ~] ~ [~ ~ a4 ~] [~ ~ d5 ~] [~ ~ e4 ~]>"))
+);
+
+// 32-39: keep the promise unresolved; a written seven-bar coda, not a VO gap.
+const continueOn = stack(
+  memory(note(`<
+    [d4 ~ a3 ~ e4 ~ d4 ~]
+    [a4 ~ c5 ~ d5 ~ c5 a4]
+    [f4 ~ e4 ~ d4 ~ a3 ~]
+    [g4 ~ f4 d4 ~ e4 ~ ~]
+    [a4 ~ e4 ~ d4 ~ ~ ~]
+    [d4 ~ e4 ~ a3 ~ ~ ~]
+    [a3 ~ e4 ~ ~ ~ ~ ~]
+  >`)),
+  warmth(note("<[d3,a3,e4] [f3,a3,e4] [bb2,d3,f3] [g3,bb3,d4] [a2,d3,e3] [d3,a3,e4] [[a3,e4]@3 ~]>")),
+  root(note("<[d2 ~ ~ a2] [f2 ~ ~ c3] [bb1 ~ ~ f2] [g2 ~ ~ d3] [a1 ~ ~ e2] [d2 ~ ~ ~] [a2 ~ ~ ~]>")),
+  traces(note("<~ [~ ~ e5 ~] ~ [~ ~ a4 ~] ~ [~ ~ d4 ~] ~>"))
+);
+
+stack(
+  once(0, 8, absence),
+  once(8, 8, humanTraces),
+  once(16, 8, grief),
+  once(24, 8, weakLight),
+  once(32, 7, continueOn)
+)
+  .pan(0.5)
+  .filterWhen(t => t >= 0 && t < 39);

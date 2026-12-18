@@ -1,0 +1,18 @@
+{
+  "peak": 0.6188938021659851,
+  "rms": 0.05948412014814588,
+  "frames": 8352000,
+  "sampleRate": 48000,
+  "nonfinite": 0,
+  "events": 1299,
+  "title": "What If",
+  "seconds": 174,
+  "rendered_at": "2026-10-12T21:16:57.388Z",
+  "file": "09 - What If.wav",
+  "score_sha256": "700ed62e72ddfe7336de4b80eb48dc31540b74fc3e616a4efdda41cc56fc4d64",
+  "engine_sha256": "f2cdd64fd9295b482f5ae6f89d6b4f35be9d1aa1ec09e2016726d2d86f3ebb2e",
+  "bank_sha256": "a4ebea273902d44c5dee72f9e77a79e5a0337fe77f5747a500d590d906978c5c",
+  "wav_sha256": "6b29949feba90264d9f9ff5866598d08c8104358281ebc4558ff3f54134a4cbc",
+  "engine": "@strudel/core1.2.6 + superdough1.3.0",
+  "render": "Finite Strudel Haps through SuperDough, chunked48kHz stereo OfflineAudioContext; deterministic Web Audio room sends; no compressor/limiter."
+}

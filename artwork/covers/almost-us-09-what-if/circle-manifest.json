@@ -1,0 +1,44 @@
+{
+  "title": "What If",
+  "renderer": "tools/circular_covers.py",
+  "renderer_sha256": "bf4207b6049c250100bfeb3314bd969941910045d7fec680f00527ff0843e5e9",
+  "scene_sha256": "7899054fc7c8898ac90373ee4676ea2616d81fb917c91c6543312a74208847a3",
+  "text_bounds": [
+    {
+      "text": "What If",
+      "font_size": 144,
+      "placement": "upper_arc",
+      "bounds": [
+        773,
+        48,
+        1284,
+        172
+      ],
+      "baseline_radius": 879.0,
+      "arc_degrees": 29.5605,
+      "edge_clearance_px": 46.1347,
+      "black_rim_clearance_px": 5.1347
+    },
+    {
+      "text": "SUBWOOFER LULLABIES",
+      "font_size": 60,
+      "placement": "lower_arc",
+      "bounds": [
+        712,
+        1911,
+        1335,
+        2001
+      ],
+      "baseline_radius": 977.25,
+      "arc_degrees": 37.7437,
+      "edge_clearance_px": 46.0202,
+      "black_rim_clearance_px": 5.0202
+    }
+  ],
+  "export_sha256": "dfab7ea6ee7bfa12107f0f57b86120c2502392d7b819f6d8ad8b39647c1bd822",
+  "size": [
+    2048,
+    2048
+  ],
+  "mode": "RGBA"
+}

@@ -1,0 +1,18 @@
+{
+  "peak": 0.42172327637672424,
+  "rms": 0.044783392104782944,
+  "frames": 2304000,
+  "sampleRate": 48000,
+  "nonfinite": 0,
+  "events": 201,
+  "title": "Acoustic pulse, piano response and compact tail proof",
+  "seconds": 48,
+  "rendered_at": "2026-10-01T07:08:18.661Z",
+  "file": "instrument-proof.wav",
+  "score_sha256": null,
+  "engine_sha256": "49f8e5d08772885d75766784395746e8cc24965d513a5eb3d07c02b8d97bf380",
+  "bank_sha256": "7054202cff4025097972aaac07d90d8dfb75b145e588231f0b4594c2dac7736d",
+  "wav_sha256": "ad1e4278a77e201dc39d9c976a14266ce140c2a59f710f279767acd22a9ea60a",
+  "engine": "@strudel/core1.2.6 + superdough1.3.0",
+  "render": "Finite Strudel Haps through SuperDough, chunked48kHz stereo OfflineAudioContext; deterministic Web Audio room sends; no compressor/limiter."
+}

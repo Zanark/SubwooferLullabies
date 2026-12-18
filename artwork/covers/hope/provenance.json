@@ -3,11 +3,42 @@
   "baseline_revision": 3,
   "handoff_sha256": "5cb5aab8cfea938caed4423945c97dbc56aadf4b3797baeac340b4a4f227d3d2",
   "recipe": "../../../tools/pixel_cover_scenes.py",
-  "recipe_sha256": "b0a2ffd324f9899034efd1ccbff9cc1d94cf7f9349618e55ab12ed62c4a192e8",
+  "recipe_sha256": "aaecfc5dbb58611dead252fb2ab4073abe9bd1a77d3b8a86f24fdc1249501794",
   "native_pixels": [
     256,
     256
   ],
-  "editable_cells": 458752,
-  "live_studio_mutated": false
+  "editable_cells": 589824,
+  "live_studio_mutated": false,
+  "revision_note": "Dithered continuous-color illumination; corrected object support, perspective, physical contacts and light/reflection placement. Preserved project/layer/frame identity and separate typography.",
+  "previous_source_sha256": "c844415dd47027fe9ad08d6fc7dfb835760484f565ad2c39842da328c92ea600",
+  "surface_texture": {
+    "recipe": "../../../tools/cover_texture.py",
+    "recipe_sha256": "80d8a3cb9bbaac81c4eb20af15baadd063ffe540d8cb4204475f781b6b7b461d",
+    "configuration": "texture.json",
+    "configuration_sha256": "41298c9fb49b3be2fdd7e737006ee797e4c174aff85d8097145e58c301c7ee43",
+    "base_content_sha256": "1576edcb8b97223e7d229570be3a826acf554a185733062a3c24fc4a23815426",
+    "generated_layers_sha256": {
+      "texture-dither": "42487f204e5b25165d667e31d1c18eafa7cbc26039a559f78115fa1640d67d1c",
+      "texture-hatching": "e99d4d109822727ae6ad1bdb54ca3bd30dfba02e3fdac8f686f7a8e978579dd3"
+    },
+    "material_regions": [
+      {
+        "material": "root chamber stone",
+        "eligible": 3670,
+        "hatch_cells": 530,
+        "dither_cells": 657
+      },
+      {
+        "material": "shaded soil shoulder",
+        "eligible": 5904,
+        "hatch_cells": 607,
+        "dither_cells": 867
+      }
+    ],
+    "original_art_layers_unchanged": true,
+    "typography_unchanged": true,
+    "live_studio_mutated": false,
+    "note": "Recipe replay is explicit and refuses modified art/effects. Normal export uses saved layers."
+  }
 }

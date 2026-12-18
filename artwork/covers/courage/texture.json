@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "title": "courage",
+  "medium": "pixel",
+  "light": [
+    112,
+    140,
+    170
+  ],
+  "layers": [
+    "texture-dither",
+    "texture-hatching"
+  ],
+  "regions": [
+    {
+      "name": "illuminated arch blocks",
+      "layer": "architecture",
+      "shape": {
+        "arches": [
+          [
+            203,
+            136,
+            113,
+            100,
+            10,
+            180
+          ],
+          [
+            203,
+            148,
+            75,
+            72,
+            7,
+            180
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "curve",
+        "center": [
+          203,
+          142
+        ],
+        "radii": [
+          108,
+          98
+        ]
+      },
+      "strength": 0.75,
+      "spacing": 5
+    },
+    {
+      "name": "lamp housing lower paint",
+      "layer": "subject",
+      "shape": {
+        "rect": [
+          66,
+          146,
+          100,
+          155
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": 0.1
+      },
+      "strength": 0.7,
+      "spacing": 5
+    },
+    {
+      "name": "lamp support rock",
+      "layer": "foreground",
+      "shape": {
+        "polygon": [
+          [
+            4,
+            199
+          ],
+          [
+            59,
+            177
+          ],
+          [
+            110,
+            177
+          ],
+          [
+            133,
+            189
+          ],
+          [
+            78,
+            215
+          ],
+          [
+            3,
+            221
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.2
+      },
+      "strength": 0.7,
+      "spacing": 7,
+      "exclude": {
+        "rect": [
+          101,
+          197,
+          181,
+          220
+        ]
+      }
+    }
+  ],
+  "protection": "Original layers, opaque occluders, water, highlight cores, joints and silhouettes.",
+  "hatch_strength": 1.0,
+  "dither_strength": 1.0
+}

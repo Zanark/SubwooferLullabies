@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "title": "hope",
+  "file": "cover-circle.png",
+  "renderer_sha256": "bf4207b6049c250100bfeb3314bd969941910045d7fec680f00527ff0843e5e9",
+  "scene_sha256": "4e071e9bc24c52e5b16fb39289ad260d2972518a87c301007f77caa0ddff6454",
+  "typography_sha256": "36177e6338388ad21dba1b614acb1f7ba45d63a05fb8f009541d7bb07b290894",
+  "circle_design_sha256": "e494efd048c875eca0fcedcc487fde797c18c9e23c6ba73c99b5b84bf62a4979",
+  "export_sha256": "b9473038729c2f48173b627f2bab7cfc718b39174d2dfb964fcb1f01397c3bd7",
+  "size": [
+    2048,
+    2048
+  ],
+  "mode": "RGBA",
+  "text_bounds": [
+    {
+      "text": "hope",
+      "font_size": 144,
+      "placement": "upper_arc",
+      "bounds": [
+        849,
+        59,
+        1191,
+        184
+      ],
+      "baseline_radius": 872.5,
+      "arc_degrees": 22.196,
+      "edge_clearance_px": 46.0488,
+      "black_rim_clearance_px": 5.0488
+    },
+    {
+      "text": "subwoofer lullabies",
+      "font_size": 60,
+      "placement": "lower_arc",
+      "bounds": [
+        700,
+        1917,
+        1346,
+        2001
+      ],
+      "baseline_radius": 977.25,
+      "arc_degrees": 39.2672,
+      "edge_clearance_px": 46.0079,
+      "black_rim_clearance_px": 5.0079
+    }
+  ]
+}

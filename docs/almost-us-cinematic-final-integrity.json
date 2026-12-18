@@ -1,0 +1,161 @@
+{
+  "revision": "cinematic-20261013",
+  "completedAt": "2026-10-12T22:00:46.887900+00:00",
+  "status": "complete-local-delivery",
+  "canonicalPromotedFiles": 125,
+  "destinationInstalledFiles": 153,
+  "importedArtifactsVerified": 1097,
+  "canonicalSourceMappingsVerified": 743,
+  "untouchedDestinationBaselineFiles": 1029,
+  "archivedV4FilesVerified": 767,
+  "unchangedCanonicalProtectedFiles": 606,
+  "historicalReviewBindingsVerified": 152,
+  "builtRevisedMp3s": 13,
+  "builtCatalogSongs": 27,
+  "tracks": [
+    {
+      "id": 1,
+      "title": "Finding a Home in You",
+      "wav_sha256": "1caa7bc13e2fac910961c154f9be0e9fc63941a7196ed16ddf686f97ea9544d4",
+      "mp3_sha256": "e6635ea9990b96aa620c6499b0a83195a7ffaf72290780dd8590d0028a7dfc82",
+      "contrastDb": 15.430902531114715,
+      "pcmPeak": 0.597320556640625,
+      "publicAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\site\\public\\audio\\almost-us-01-finding-a-home-in-you.mp3",
+      "builtAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\dist\\audio\\almost-us-01-finding-a-home-in-you.mp3"
+    },
+    {
+      "id": 2,
+      "title": "A Little Too Often",
+      "wav_sha256": "11db1c00ca35b17b8b6a780796e287bf57590487a7a7dff6eb317b458f03b5bf",
+      "mp3_sha256": "eacddbe66577cc0358a27b04cb79246f82f341a120b868b0da24a45527828c8e",
+      "contrastDb": 16.22261500904185,
+      "pcmPeak": 0.6142578125,
+      "publicAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\site\\public\\audio\\almost-us-02-a-little-too-often.mp3",
+      "builtAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\dist\\audio\\almost-us-02-a-little-too-often.mp3"
+    },
+    {
+      "id": 3,
+      "title": "She Likes Me Too",
+      "wav_sha256": "8a01451d6d2c124a0d3f36bdf3ec18d70938efc73551d3734bc2674e239cdc43",
+      "mp3_sha256": "f1b046e2d7410dbf2bda1de1575e025fdf0b86f75b6a89cfdba95833a36c80c6",
+      "contrastDb": 12.648258632673102,
+      "pcmPeak": 0.586395263671875,
+      "publicAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\site\\public\\audio\\almost-us-03-she-likes-me-too.mp3",
+      "builtAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\dist\\audio\\almost-us-03-she-likes-me-too.mp3"
+    },
+    {
+      "id": 4,
+      "title": "Until Morning",
+      "wav_sha256": "dac931e247b2c88bd9c23d5349abffc58492bd19f0c653a2df978b22a2b8a49a",
+      "mp3_sha256": "9064c1f11824e20da7df82b46868719520da732a3d555f9c02f7b2eccc565c31",
+      "contrastDb": 17.29782782989278,
+      "pcmPeak": 0.722381591796875,
+      "publicAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\site\\public\\audio\\almost-us-04-until-morning.mp3",
+      "builtAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\dist\\audio\\almost-us-04-until-morning.mp3"
+    },
+    {
+      "id": 5,
+      "title": "Tell Me Everything",
+      "wav_sha256": "8df9724a99a2317384070ace4de2a96160e985ed4de1d566af25c014fc5a345d",
+      "mp3_sha256": "b7c666a6f652e526525dd631bb6c632944c23d424a3c29031e743d2146ab8792",
+      "contrastDb": 13.912974056017777,
+      "pcmPeak": 0.37115478515625,
+      "publicAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\site\\public\\audio\\almost-us-05-tell-me-everything.mp3",
+      "builtAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\dist\\audio\\almost-us-05-tell-me-everything.mp3"
+    },
+    {
+      "id": 6,
+      "title": "This Is Getting Serious",
+      "wav_sha256": "ce0bb636810c8f914a84a935dd66cce22a51dab494b9366081bfe61c7a698c2c",
+      "mp3_sha256": "cc82da9c2ba3a0d81b76d901bbaa5ebb349b941ed06e7b523d13e6883527356e",
+      "contrastDb": 21.448858682338415,
+      "pcmPeak": 0.590179443359375,
+      "publicAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\site\\public\\audio\\almost-us-06-this-is-getting-serious.mp3",
+      "builtAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\dist\\audio\\almost-us-06-this-is-getting-serious.mp3"
+    },
+    {
+      "id": 7,
+      "title": "I Think I'm Falling",
+      "wav_sha256": "2f7fb38a9a7dfc1c4dae0ca428b1231e6c64786d26277618ce85c98606025d3f",
+      "mp3_sha256": "4313f8e94f509017054f8d480ddadcf8fde6efba9d4f8acdfb47e106c646fce0",
+      "contrastDb": 20.357003786404018,
+      "pcmPeak": 0.7381591796875,
+      "publicAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\site\\public\\audio\\almost-us-07-i-think-i-m-falling.mp3",
+      "builtAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\dist\\audio\\almost-us-07-i-think-i-m-falling.mp3"
+    },
+    {
+      "id": 8,
+      "title": "The Questions",
+      "wav_sha256": "2345545979933d7de45e472993ea76e5f16879434a1f237799de46474b761e6b",
+      "mp3_sha256": "c876b056a1c0b11a328e258e1d797343fe3014988d71c53db9a7d4f38ebf18be",
+      "contrastDb": 11.831724824648912,
+      "pcmPeak": 0.3826904296875,
+      "publicAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\site\\public\\audio\\almost-us-08-the-questions.mp3",
+      "builtAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\dist\\audio\\almost-us-08-the-questions.mp3"
+    },
+    {
+      "id": 9,
+      "title": "What If",
+      "wav_sha256": "6b29949feba90264d9f9ff5866598d08c8104358281ebc4558ff3f54134a4cbc",
+      "mp3_sha256": "878ea441df3140e787dac8df423a2293edb551414715fe771a7fcacbcc1ba259",
+      "contrastDb": 20.76652472236484,
+      "pcmPeak": 0.618865966796875,
+      "publicAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\site\\public\\audio\\almost-us-09-what-if.mp3",
+      "builtAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\dist\\audio\\almost-us-09-what-if.mp3"
+    },
+    {
+      "id": 10,
+      "title": "The Answer",
+      "wav_sha256": "42c1130b21fbecab239230a66795ad75f854d27687b475c42aebadc13681f813",
+      "mp3_sha256": "85ad4681a32709e8333e8c5f837fef04040238a4abcd2285c00f56d1c874240d",
+      "contrastDb": 14.564209463268483,
+      "pcmPeak": 0.52630615234375,
+      "publicAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\site\\public\\audio\\almost-us-10-the-answer.mp3",
+      "builtAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\dist\\audio\\almost-us-10-the-answer.mp3"
+    },
+    {
+      "id": 11,
+      "title": "Almost Us",
+      "wav_sha256": "6582fe07d63d0b8516d4443313b8e9696bcbbac66e27e55d3e90c5ab4618aad1",
+      "mp3_sha256": "2899f548c3c2c49f5a646a67045b0a2d36b7841cbb9970312f1f841489c0ef3c",
+      "contrastDb": 22.05515796273567,
+      "pcmPeak": 0.544036865234375,
+      "publicAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\site\\public\\audio\\almost-us-11-almost-us.mp3",
+      "builtAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\dist\\audio\\almost-us-11-almost-us.mp3"
+    },
+    {
+      "id": 12,
+      "title": "Don't Look For Me",
+      "wav_sha256": "be7c9912a4b09432ab8721602b98bc12f7130b5e8d093422f7fb9b9b0a821550",
+      "mp3_sha256": "51e1869f82f54fba88e169928007ebaed8008fcdad3e6fd7a209a14f1e89d506",
+      "contrastDb": 14.072902984941432,
+      "pcmPeak": 0.484771728515625,
+      "publicAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\site\\public\\audio\\almost-us-12-don-t-look-for-me.mp3",
+      "builtAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\dist\\audio\\almost-us-12-don-t-look-for-me.mp3"
+    },
+    {
+      "id": 13,
+      "title": "Alone, But Not Empty",
+      "wav_sha256": "8273a7389d45f02443977ef176f7f143ea225bed1a47a9afd74aa23b6ca8b3ee",
+      "mp3_sha256": "446ab73c670f4bec338a7f43b92c1a15c1f2946ee8ad82c8321d1afd97af4377",
+      "contrastDb": 10.764231345607325,
+      "pcmPeak": 0.595947265625,
+      "publicAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\site\\public\\audio\\almost-us-13-alone-but-not-empty.mp3",
+      "builtAudio": "C:\\devdesk\\homedesk\\SubwooferLullabies\\dist\\audio\\almost-us-13-alone-but-not-empty.mp3"
+    }
+  ],
+  "browserEvidence": {
+    "C:\\Users\\mishrad\\.copilot\\session-state\\e9473eef-5192-4ede-8ea8-d7efdb3d59db\\files\\cinematic-20261013\\canonical-browser\\browser-receipt.json": "a84f6b0e0f28f8f365570faa04233a14b887b915dc2fbd1d86cd5f638fa4c1f7",
+    "C:\\Users\\mishrad\\.copilot\\session-state\\e9473eef-5192-4ede-8ea8-d7efdb3d59db\\files\\cinematic-20261013\\canonical-browser\\comparison-check.json": "298291640db75419f1e1fda0add1a7f9e306fc59b3a71cde09411bb6dcf3aeef",
+    "C:\\Users\\mishrad\\.copilot\\session-state\\e9473eef-5192-4ede-8ea8-d7efdb3d59db\\files\\cinematic-20261013\\destination-browser\\browser-receipt.json": "a84f6b0e0f28f8f365570faa04233a14b887b915dc2fbd1d86cd5f638fa4c1f7",
+    "C:\\Users\\mishrad\\.copilot\\session-state\\e9473eef-5192-4ede-8ea8-d7efdb3d59db\\files\\cinematic-20261013\\destination-browser\\comparison-check.json": "235cb28d02eccc6839409c7dd4f457078cce696754dc481151173f48837b429a"
+  },
+  "cleanup": {
+    "rendererPortClosed": true,
+    "installationStagingRemoved": true,
+    "beforeCopiesPreserved": true,
+    "candidateDocumentCheck": "Completed checks, then Edge process exit stalled; explicitly stopped only verified owned browser 18000 and crash handler 28640. Profile removed. Subsequent canonical/installed runs exited normally."
+  },
+  "limits": "Score/signal and muted-browser evidence, not an audition, cinematic-perfection certification or listening acceptance.",
+  "published": false
+}

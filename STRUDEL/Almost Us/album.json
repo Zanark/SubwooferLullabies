@@ -1,0 +1,1264 @@
+{
+  "title": "Almost Us",
+  "revision": "cinematic-20261013",
+  "duration": 2344,
+  "tracks": [
+    {
+      "id": 1,
+      "title": "Finding a Home in You",
+      "bpm": 112,
+      "duration": 168,
+      "act": "The Signal",
+      "color": "#a9bfd0",
+      "revision": "cinematic-20261013",
+      "meter": "6/8",
+      "identity": {
+        "style": "Compound-time nylon folk",
+        "meter": "6/8",
+        "key": "E minor",
+        "tonic": 4,
+        "lead": "guitar",
+        "instruments": [
+          "guitar",
+          "piano",
+          "bass",
+          "harmonic"
+        ],
+        "rhythm": "Two lilting dotted-quarter pulses; independent bass-and-treble fingerstyle, no drum backbeat.",
+        "harmony": "Em(add9), Cmaj7, Am6, B7; contrasting G/D and F# half-diminished bridge.",
+        "form": "Instrumental verse and answering refrain, darker middle, short guitar coda.",
+        "avoid": "No A-C-D-E album hook, no brush/kick loop, no constant piano doubling."
+      },
+      "folder": "01 - Finding a Home in You",
+      "events": 861,
+      "scenes": [
+        {
+          "start": 0,
+          "end": 19.285714285714285,
+          "name": "A small leap across the room",
+          "detail": "The nylon head leaps B3-G4 and returns; thumb and treble articulate two dotted-quarter pulses."
+        },
+        {
+          "start": 19.285714285714285,
+          "end": 45,
+          "name": "The answer takes its time",
+          "detail": "A lower answering verse, mobile bass and occasional three-note piano punctuation."
+        },
+        {
+          "start": 45,
+          "end": 70.71428571428572,
+          "name": "The question becomes a refrain",
+          "detail": "More open treble pinches, a broader guitar answer and the original leaping head."
+        },
+        {
+          "start": 70.71428571428572,
+          "end": 90,
+          "name": "A shadow in the doorway",
+          "detail": "F-sharp half-diminished and altered B7 darken a lower, chromatically inflected guitar middle."
+        },
+        {
+          "start": 90,
+          "end": 115.71428571428572,
+          "name": "Still worth asking",
+          "detail": "The head returns with a clearer G arrival and receding answer; the next sentence reaches B4 without handing the lead to piano."
+        },
+        {
+          "start": 115.71428571428572,
+          "end": 135,
+          "name": "Less certain, more present",
+          "detail": "Longer lower-register phrases and fewer treble notes expose the two-pulse lilt."
+        },
+        {
+          "start": 135,
+          "end": 156,
+          "name": "One last look",
+          "detail": "A fragmented continuation precedes the last complete head; a D-sharp doorway resolves on the guitar-only coda."
+        },
+        {
+          "start": 156,
+          "end": 168,
+          "name": "Only the strings remember",
+          "detail": "Bare measured nylon, one harmonic and an E-minor added-ninth ending; no rhythm-section tail."
+        }
+      ],
+      "notes": [
+        "Entirely new E-minor6/8 writing at112 quarter BPM: six eighths group3+3, not a straight backbeat.",
+        "Guitar remains the melodic lead. B3-G4-F#4-E4 opens a leaping/returning head; piano offers only sparse background answers.",
+        "Em(add9)-Cmaj7-Am6-B7 frames the refrain; F# half-diminished, B7(b9) and G/D distinguish the dark middle.",
+        "Eight contiguous scenes develop the head, lower verse, darker middle and measured guitar-only156-168s coda.",
+        "Guitar and harmonic are the only instruments from156s; no drums, global album motifs or free-solo accompaniment template are used.",
+        "This source revision has not received user listening acceptance; scheduling validation is not a listening or clipping assessment.",
+        "October13 edit: individual head accents, a reconsidered90s return, fragmented135s continuation, thinner lower verse and an explicit D#-E coda arrival. No BPM, instrumentation, sample or master-bus change.",
+        "Cinematic revision: the dark middle loses bass, not merely volume. Piano voicings gradually open behind the high guitar answer at96-114s; a single broad crest gives way to a small guitar-only coda. No copied anime material."
+      ],
+      "source_sha256": "b37bfb84fc5552677e9268e6c8e737afb4abeebcb08c5dce40f3d43fae9c4395",
+      "score_sha256": "0112c603e3ef49eeef26cb07d34086c4ac03dbab3186c9b3dbe453676c789afb"
+    },
+    {
+      "id": 2,
+      "title": "A Little Too Often",
+      "bpm": 104,
+      "duration": 174,
+      "act": "The Signal",
+      "color": "#8fc8b8",
+      "revision": "cinematic-20261013",
+      "meter": "2/4",
+      "identity": {
+        "style": "Intimate bossa nova",
+        "meter": "2/4",
+        "key": "A major",
+        "tonic": 9,
+        "lead": "piano",
+        "instruments": [
+          "piano",
+          "guitar",
+          "bass",
+          "brush"
+        ],
+        "rhythm": "Two-bar anticipated nylon chord comping and root/fifth bass; no continuous guitar arpeggio.",
+        "harmony": "A6/9, C#m7, F#m9, Bm7, E13, Dmaj7 with secondary-dominant turns.",
+        "form": "Clipped piano refrain, conversational verses, stop-time middle and unfinished tag.",
+        "avoid": "No repeated natural-A-minor progression or guitar/piano lead trading every eight bars."
+      },
+      "folder": "02 - A Little Too Often",
+      "events": 1634,
+      "scenes": [
+        {
+          "start": 0,
+          "end": 18.46153846153846,
+          "name": "A thought arrives before the beat",
+          "detail": "A clipped C-sharp/G-sharp piano head over two-bar bossa anticipation, not picked guitar."
+        },
+        {
+          "start": 18.46153846153846,
+          "end": 46.153846153846146,
+          "name": "Look up, look away",
+          "detail": "Longer piano sentences answer the short head; Dmaj7 and secondary dominants extend the conversation."
+        },
+        {
+          "start": 46.153846153846146,
+          "end": 73.84615384615384,
+          "name": "A little too often",
+          "detail": "The head returns at full piano weight while nylon voicings anticipate each new two-bar cell."
+        },
+        {
+          "start": 73.84615384615384,
+          "end": 92.30769230769229,
+          "name": "Try not to answer",
+          "detail": "Stop-time: one dry ensemble punctuation per four bars; piano supplies the intervening motion."
+        },
+        {
+          "start": 92.30769230769229,
+          "end": 119.99999999999999,
+          "name": "The small smile comes back",
+          "detail": "The bossa resumes, the original head is intact, and its answer is carried higher rather than doubled."
+        },
+        {
+          "start": 119.99999999999999,
+          "end": 147.69230769230768,
+          "name": "Not quite an admission",
+          "detail": "A falling piano counter-sentence, fewer chord tones and a B7-to-E turn change the density."
+        },
+        {
+          "start": 147.69230769230768,
+          "end": 166.15384615384613,
+          "name": "The habit has its own rhythm",
+          "detail": "A concise head-out and a displaced reply settle back into the two-beat bass, without a fade."
+        },
+        {
+          "start": 166.15384615384613,
+          "end": 174,
+          "name": "Caught before the next word",
+          "detail": "One final refrain fragment, then an unresolved live-level E-dominant gesture cuts exactly at174s."
+        }
+      ],
+      "notes": [
+        "New A-major2/4 intimate bossa at104 quarter BPM. Piano alone carries the recurring melodic head.",
+        "The head begins C#5-G#4, leaves a half-quarter rest, and answers B4-A4-E5-C#5; its syncopated contour is not an album-wide motif.",
+        "Nylon plays compact simultaneous chord voicings with an anticipated next harmony on beat3.5 of each four-quarter/two-bar cell; it never supplies a rolling arpeggio.",
+        "Root/fifth bass and soft brushes support A6/9-C#m7-F#m9-Bm7-E13, with Dmaj7, C#7, F#7 and B7 detours.",
+        "Eight contiguous scenes include a dry stop-time middle and an unfinished174s hard stop. No kick, snare, hat or synthetic lead is used.",
+        "User acceptance and rendered headroom remain unverified; this is an authored score, not a claim that the user has heard or approved it.",
+        "October13 edit: the9.375s head becomes a three-note answer and real melodic space; refrain long notes connect while pickups stay clipped. A lean B/F-to-A/F# inner-voice move makes the late C#7-to-F#m arrival explicit.",
+        "Cinematic revision: three increasingly confident terraces surround a percussion-free stop-time low. Lower piano answers join only the last terrace; the dominant tag remains unresolved instead of becoming a generic triumphant finale."
+      ],
+      "source_sha256": "c503072a81cd374d1db908d4377607c458c67e60add0c9473367325d77b71efa",
+      "score_sha256": "01ce8114189def24f630263ba7948e1f9ba6623d335810335f88187083e065a3"
+    },
+    {
+      "id": 3,
+      "title": "She Likes Me Too",
+      "bpm": 144,
+      "duration": 180,
+      "act": "The Signal",
+      "color": "#efd28b",
+      "revision": "cinematic-20261013",
+      "meter": "3/4",
+      "identity": {
+        "style": "Buoyant piano jazz waltz",
+        "meter": "3/4",
+        "key": "F major",
+        "tonic": 5,
+        "lead": "piano",
+        "instruments": [
+          "piano",
+          "bass",
+          "brush",
+          "bell"
+        ],
+        "rhythm": "Three walking quarter notes per bar with swung upper pickups, no guitar.",
+        "harmony": "F6, D7, Gm9, C13, Bbmaj7, Bdim7, F/A; distinct ii-V and chromatic approaches.",
+        "form": "Waltz head, two contrasting piano choruses, brief bass-led break, head out.",
+        "avoid": "No acoustic-pop backbeat, no nylon eighth-note bed, no A3 quote."
+      },
+      "folder": "03 - She Likes Me Too",
+      "events": 1444,
+      "scenes": [
+        {
+          "start": 0,
+          "end": 20,
+          "name": "Three steps, then a smile",
+          "detail": "Tiny bell, immediate walking bass and a piano head with a fourth leap, E-F neighbor and swung pickups."
+        },
+        {
+          "start": 20,
+          "end": 45,
+          "name": "The room seems lighter",
+          "detail": "A lower piano chorus moves through Bbmaj7 and Bdim7 before ii-V turns bring the head back."
+        },
+        {
+          "start": 45,
+          "end": 75,
+          "name": "A buoyant interpretation",
+          "detail": "Long lyrical peaks alternate with clipped chromatic answers; three-quarter walking never becomes a backbeat."
+        },
+        {
+          "start": 75,
+          "end": 90,
+          "name": "Let the bass finish the sentence",
+          "detail": "A newly written36-note bass chorus leads; piano shells occur only every other bar with two short comments."
+        },
+        {
+          "start": 90,
+          "end": 120,
+          "name": "The head comes around again",
+          "detail": "The original piano theme returns, followed by a wide-register lyrical chorus and a different ii-V answer."
+        },
+        {
+          "start": 120,
+          "end": 145,
+          "name": "A less obvious reading",
+          "detail": "D-minor and G7 colors introduce descending chromatic piano language before the last four bars recover F."
+        },
+        {
+          "start": 145,
+          "end": 165,
+          "name": "The hopeful version",
+          "detail": "Head-out: two undoubled piano statements, lighter shells and the same unmistakable three-beat bass."
+        },
+        {
+          "start": 165,
+          "end": 180,
+          "name": "An ordinary, lovely ending",
+          "detail": "A final head and bright reply lead to a short Gm-C-F turnaround and a held F, without a borrowed album quote."
+        }
+      ],
+      "notes": [
+        "New F-major jazz waltz in3/4 at144 quarter BPM: bass attacks all three quarters while piano pickups use explicit2:1 swing lengths.",
+        "The head opens C5-F5-E5-F5, alternates broad intervals with held lyrical notes, and turns through F# over D7 into Gm9-C13.",
+        "F6-D7-Gm9-C13 and Bbmaj7-Bdim7-F/A support two different piano choruses and a bass-led75-90s break.",
+        "Piano is the sole principal melodic lead; there is no guitar, kick, snare, string pad or inherited A3 motif.",
+        "The sole bell event is a tiny F6 before0.1s, not a copied notification. The title remains a hopeful interpretation, not evidence of mutual feelings.",
+        "Eight contiguous scenes end at180s. User listening acceptance and rendered peak headroom are unknown.",
+        "October13 edit: swung head stress and light neighbors; three explicitly shaped bass-chorus sentences with reduced piano competition; selected diatonic/common-tone walking approaches. The140.208s full head is replaced by a harmony-directed turnaround and breath before145s.",
+        "Cinematic revision: a bright opening falls into a truly kit-free bass solo, then the piano returns with fresh resonant chord punctuation. The central restored dance is larger than the head-out; joy does not require louder drums."
+      ],
+      "source_sha256": "136786de75c4996f1f876996f4512d4445e86c3fbd758ea8f654aee47fab2236",
+      "score_sha256": "b46f56ed750d7295b8fc9b1fbeea5ff92afc46008e716400049958734af90c60"
+    },
+    {
+      "id": 4,
+      "title": "Until Morning",
+      "bpm": 102,
+      "duration": 204,
+      "act": "The Signal",
+      "color": "#427778",
+      "revision": "cinematic-20261013",
+      "meter": "12/8",
+      "identity": {
+        "style": "After-hours soul in twelve",
+        "meter": "12/8",
+        "key": "Bb major",
+        "tonic": 10,
+        "lead": "piano",
+        "instruments": [
+          "piano",
+          "rhodes",
+          "bass",
+          "brush",
+          "snare"
+        ],
+        "rhythm": "Four triplet-feel pulses, held lower piano voicings and sparse warm Rhodes; no guitar.",
+        "harmony": "Bbmaj9, Ebmaj7, Gm9, Cm9, F13, Ebm6; blue thirds and borrowed-minor bridge.",
+        "form": "Low-register lyrical head, expanding soul refrain, quiet96-108s bridge, warm return.",
+        "avoid": "No straight-eighth arpeggio bed or high pentatonic guitar melody."
+      },
+      "folder": "04 - Until Morning",
+      "events": 879,
+      "scenes": [
+        {
+          "start": 0,
+          "end": 28.235294117647058,
+          "name": "The low voice in the room",
+          "detail": "A low piano head speaks over four compound pulses; held voicings replace all picked patterns."
+        },
+        {
+          "start": 28.235294117647058,
+          "end": 56.470588235294116,
+          "name": "There is time for the whole sentence",
+          "detail": "Longer piano answers and a borrowed-minor aside sit above sparse warm Rhodes."
+        },
+        {
+          "start": 56.470588235294116,
+          "end": 84.70588235294117,
+          "name": "Closer without getting louder",
+          "detail": "The original low-register head and an expanded lyrical reply carry a more articulated twelve-eighth groove."
+        },
+        {
+          "start": 84.70588235294117,
+          "end": 96,
+          "name": "The room grows smaller",
+          "detail": "Blue-third turns lead through Ebm6 and F13 while every bass and percussion tail is cleared before96s."
+        },
+        {
+          "start": 96,
+          "end": 108,
+          "name": "Only this conversation",
+          "detail": "Exactly96-108s: an explicitly elastic piano/Rhodes parenthesis, prepared by a released groove and a blue-third pickup into108."
+        },
+        {
+          "start": 108,
+          "end": 136.23529411764707,
+          "name": "The pulse finds us again",
+          "detail": "Bass and brushed/snare pulses return at108s beneath the intact head and a newly higher answer."
+        },
+        {
+          "start": 136.23529411764707,
+          "end": 164.47058823529412,
+          "name": "The story changes the light",
+          "detail": "Abmaj7-Eb/G and a rising piano reply broaden the harmony; Rhodes remains support, never a lead."
+        },
+        {
+          "start": 164.47058823529412,
+          "end": 192.70588235294116,
+          "name": "One more thing",
+          "detail": "A full head-out, descending answer and final borrowed-minor turn keep the conversation moving."
+        },
+        {
+          "start": 192.70588235294116,
+          "end": 204,
+          "name": "The sentence settles",
+          "detail": "One compact last head, a downward piano reply and a warm held Bb end the song, not an ambient waiting section."
+        }
+      ],
+      "notes": [
+        "New Bb-major12/8 after-hours soul at102 quarter BPM. Each bar has six quarter beats and four dotted-quarter pulses at0/1.5/3/4.5.",
+        "Low/mid piano is the only lead: F3-Bb3-Ab3-F3, a breath, then Db4-D4-F4 supplies a blue-third rhetorical turn.",
+        "Piano accompaniment uses held block/dyad voicings; occasional Rhodes colors never double the hook or become a synthetic lead.",
+        "Bbmaj9-Ebmaj7-Gm9-Cm9-F13 is interrupted by Ebm6, D7 and Abmaj7/Eb-over-G colors; no guitar or arpeggio bed is present.",
+        "Nine contiguous scenes include exact96/108s boundaries. Bass, brushes and snare have no onsets or direct tails inside that interval.",
+        "Longer statements, short triplet-grid turns and a compact204s ending distinguish this from the jazz waltz and free piano tracks.",
+        "User listening acceptance is unknown. No rendering, listening approval or measured no-clipping result is claimed by this score.",
+        "October13 edit: low-head tension/resolution has individual touch; accompaniment releases by94.6 before the96-108 elastic piano/Rhodes parenthesis, with an authored re-entry pickup. Upper Rhodes is omitted under selected rising melody passages, not replaced with more layers.",
+        "Cinematic revision: Rhodes withdraws before the96-108s intimate scene. The return grows over thirty seconds into a high piano-lit dawn rather than jumping straight to full strength; the long final scene releases that weight."
+      ],
+      "source_sha256": "3e4efbca8d0b325431b5ac22a08fca6d8b41683dbc8152df8eafbbd66420b0bf",
+      "score_sha256": "891346014373512e055dd2b7a64d49994300b9a88317f9a4caee18eab3ba5b15"
+    },
+    {
+      "id": 5,
+      "title": "Tell Me Everything",
+      "bpm": 100,
+      "duration": 184,
+      "act": "The Possibility",
+      "color": "#e2d3b5",
+      "revision": "cinematic-20261013",
+      "meter": "5/4",
+      "identity": {
+        "style": "Five-beat cello and nylon conversation",
+        "meter": "5/4",
+        "key": "D major",
+        "tonic": 2,
+        "lead": "cello",
+        "instruments": [
+          "cello",
+          "guitar"
+        ],
+        "rhythm": "Audible3+2 chamber pulse in guitar voicings under an independent sustained cello theme.",
+        "harmony": "Dmaj9, Bm7, Gmaj7, Em9, A7sus4, F#m7 with moving inner thirds.",
+        "form": "Cello question, guitar answer, longer arch, exposed duet middle, intertwined return.",
+        "avoid": "No rhythm section, no piano, no B-call/B-response album template."
+      },
+      "folder": "05 - Tell Me Everything",
+      "events": 559,
+      "scenes": [
+        {
+          "start": 0,
+          "end": 24,
+          "name": "Question / room for the answer",
+          "detail": "A foreground cello voice opens a four-bar D-major question. Nylon chords mark three beats, then two; the guitar answers only after the bowed arch."
+        },
+        {
+          "start": 24,
+          "end": 48,
+          "name": "Details / what made you smile",
+          "detail": "The cello question returns over B-minor and G-major inner voices; short upper-guitar sentences occupy its breaths."
+        },
+        {
+          "start": 48,
+          "end": 78,
+          "name": "Longer thought / more than a detail",
+          "detail": "The cello reaches E4, then unfolds a separately written descending arch. Dmaj9, F#m7 and Em9 change the direction of the dialogue."
+        },
+        {
+          "start": 78,
+          "end": 102,
+          "name": "Listening / an exposed duet",
+          "detail": "Only three-note and two-beat nylon replies remain under an intimate cello restatement; there is no rhythm section to remove."
+        },
+        {
+          "start": 102,
+          "end": 132,
+          "name": "Understanding / two different sentences",
+          "detail": "The original cello hook returns before a new low-to-high sentence; the guitar replies in its own register without taking over the hook."
+        },
+        {
+          "start": 132,
+          "end": 156,
+          "name": "Open question / a wider invitation",
+          "detail": "A higher interior turn in the cello phrase meets changing D, Bm9, G and A-suspended voicings, still grouped three plus two."
+        },
+        {
+          "start": 156,
+          "end": 174,
+          "name": "Ordinary words / no need to rush",
+          "detail": "The unaltered cello question comes back softly; a short guitar response and one bowed F-sharp leave room for the cadence."
+        },
+        {
+          "start": 174,
+          "end": 184,
+          "name": "Still listening / a small D-major ending",
+          "detail": "The cello descends from E4 to D3, and a final nylon Dmaj9 answers. The invitation is the narrator’s, not proof of a mutual commitment."
+        }
+      ],
+      "notes": [
+        "Fully rebuilt in D major, 5/4, 100 quarter-note BPM, 184 seconds; eight contiguous scenes. The guitar articulates a three-beat chord and a two-beat answer, not a fingerpicked pop loop.",
+        "Primary hook: D3 A3 F#3 E3 C#4 B3 A3 G3 E4 D4; quarter-beat lengths 1.5,1.5,2,3,2,1.5,1.5,2,1.5,3.5. The cello voice, never the guitar, owns every hook.",
+        "Hook starts: 0.06,24.06,48.06,84,102.06,132.06,156.06 seconds. The 48/132-second forms open the interior contour; other cello sentences and guitar answers are separately authored.",
+        "Only cello and nylon guitar. The cello voice uses a recorded cello-section source, not a claimed solo-cellist performance. Moving notes have length-aware0.15-0.18s releases; isolated cadential notes retain longer releases.",
+        "No shared album-cell imports, piano, bass, percussion, pads or ambient filler. Score-level envelope checks are not listening approval; bowed balance and the audible three-plus-two feel still require the parent render.",
+        "October13 edit: long cello notes use .88 gate/.18 release while shorter transitions remain separate; every head has a distinct bow-weight map. Three scheduled guitar answers in78-102 are omitted, and the114.2 answer retains the cello D before descending away.",
+        "Cinematic revision: the duet stays a duet. The listening passage loses whole guitar statements; at the late crest a new descending nylon counterline answers the ascending cello, then both retreat. Scale comes from counter-motion and withheld participation, not an added orchestra."
+      ],
+      "source_sha256": "7321bf6b4a73ba4b37202e3026686e15a0e2a06a77a20e261951dad5dc78d8ba",
+      "score_sha256": "d5deeaa4861d742e7f68455831d1364fbbf790dcff320149c5c5810808aa1586"
+    },
+    {
+      "id": 6,
+      "title": "This Is Getting Serious",
+      "bpm": 120,
+      "duration": 180,
+      "act": "The Possibility",
+      "color": "#8094a4",
+      "revision": "cinematic-20261013",
+      "meter": "4/4",
+      "identity": {
+        "style": "Restrained chamber tango",
+        "meter": "4/4",
+        "key": "D minor",
+        "tonic": 2,
+        "lead": "piano",
+        "instruments": [
+          "piano",
+          "cello",
+          "strings"
+        ],
+        "rhythm": "Clipped habanera bass and piano-octave accents; bowed replies, no guitar or drum kit.",
+        "harmony": "Dm, Gm6, A7(b9), Bbmaj7, Edim7; harmonic-minor C# tension and contrary bass.",
+        "form": "Tango subject, bowed answer, displaced development, suspended middle and decisive reprise.",
+        "avoid": "No rolling eighth-note piano/guitar accompaniment or ambient string pad under every bar."
+      },
+      "folder": "06 - This Is Getting Serious",
+      "events": 1166,
+      "scenes": [
+        {
+          "start": 0,
+          "end": 16,
+          "name": "Subject / a thought with an edge",
+          "detail": "A clipped piano theme leaves deliberate rests around C-sharp. The lower hand states a dotted habanera; short cello and string replies close the sentence."
+        },
+        {
+          "start": 16,
+          "end": 40,
+          "name": "Conversation / possible futures",
+          "detail": "Dm, Gm6, Bbmaj7 and A7-flat-nine support short hypothetical questions, with bowed answers only between the piano statements."
+        },
+        {
+          "start": 40,
+          "end": 64,
+          "name": "Development / moving the accent",
+          "detail": "Offbeat piano chords shift against the unchanged habanera; the right hand develops a new upper contour and touches E diminished."
+        },
+        {
+          "start": 64,
+          "end": 88,
+          "name": "Subject / saying it plainly",
+          "detail": "The compact theme returns with selected octave accents. Cello and strings answer separately rather than making a constant pad."
+        },
+        {
+          "start": 88,
+          "end": 112,
+          "name": "Suspended middle / leave it unanswered",
+          "detail": "The habanera breaks into two isolated bass placements. Longer piano suspensions and small bowed replies soften the question without becoming a waltz."
+        },
+        {
+          "start": 112,
+          "end": 140,
+          "name": "Reprise / facing the question",
+          "detail": "The dotted bass returns; D minor, Gm6 and A7-flat-nine sharpen the subject while new piano continuations keep the passage moving."
+        },
+        {
+          "start": 140,
+          "end": 164,
+          "name": "Decision / still only a possibility",
+          "detail": "A restrained stronger piano reprise opens toward Bb, contracts through E diminished and resolves C-sharp to D."
+        },
+        {
+          "start": 164,
+          "end": 180,
+          "name": "Coda / no promise invented",
+          "detail": "One final subject, a low cello reply and spaced piano chords settle on D minor. The narrator can ask about a future without declaring one agreed."
+        }
+      ],
+      "notes": [
+        "Fully rebuilt as a restrained D-minor chamber tango: 4/4, 120 quarter-note BPM, 180 seconds, eight contiguous scenes. Piano is foreground; there is no guitar, drum kit or separate bass instrument.",
+        "Hook slots: A4,rest,D5,C#5,D5,F5,E5,rest,C#5,D5,A4; quarter-beat lengths .75,.25,.5,.5,1,1,1,.5,.5,1,1. Clipped lower-octave accents are tagged hook-harmony, never hook.",
+        "Habanera bass onsets within each bar are 0,1.5,2,3 quarter beats: the dotted-quarter/eighth/quarter/quarter pattern, not four even walking notes. The suspended 88-112s middle intentionally fragments it.",
+        "Harmonic-minor C# resolves into D; Dm, Gm6, A7(b9), Bbmaj7 and E diminished carry the development. The exposed middle, displaced accents and short bowed answers are distinct from the surrounding songs.",
+        "Cello and strings use recorded section sources as intermittent replies, not a live-chamber claim or constant wash. All hooks have a single piano melody phrase; no inherited album themes are imported.",
+        "Marriage, family and a shared future remain narrator questions. Scheduling validation does not establish listening approval or subjective tango feel; the parent still needs to inspect the recorded balance.",
+        "October13 edit: individual clipped subject stress, a C# / rest / D fragment instead of the96.05 full theme, and an exposed A7-to-Dm cadence at162 with the right-hand D at162.1. The112.05 full return remains intact; no blanket legato.",
+        "Cinematic revision: the first confrontation is interrupted by a near-bare suspended middle. A newly continuous cello counterline and delayed upper suspension make the second confrontation broader, before a dry, smaller D-minor decision."
+      ],
+      "source_sha256": "3f6528f25588ab6cab114d2afa760b2ecdd9f0246fee829eb0255065a64569df",
+      "score_sha256": "6f38a6084ce498f79f3a66c88a3b7cf536a511f7ab888afd5ee0b7f0d45ce70c"
+    },
+    {
+      "id": 7,
+      "title": "I Think I'm Falling",
+      "bpm": 124,
+      "duration": 192,
+      "act": "The Possibility",
+      "color": "#dba358",
+      "revision": "cinematic-20261013",
+      "meter": "4/4",
+      "identity": {
+        "style": "Open-strum acoustic pop",
+        "meter": "4/4",
+        "key": "G major",
+        "tonic": 7,
+        "lead": "guitar",
+        "instruments": [
+          "guitar",
+          "piano",
+          "bass",
+          "kick",
+          "snare",
+          "brush"
+        ],
+        "rhythm": "Audible full-chord down/up strokes, buoyant backbeat and a high double-stop chorus.",
+        "harmony": "Gadd9, D/F#, Em7, Cadd9; Bm7-Am7-D suspended lift rather than the old A-minor loop.",
+        "form": "Immediate chorus hook, verse, lifted refrain,112-118s dry guitar break,136s full return.",
+        "avoid": "No fingerpicked arpeggio bed, no imported COUNTER melody, no busy synthetic hat ostinato."
+      },
+      "folder": "07 - I Think I'm Falling",
+      "events": 3170,
+      "scenes": [
+        {
+          "start": 0,
+          "end": 16,
+          "name": "Refrain / the day opens",
+          "detail": "A high nylon melody leaps from B4 to G5 and resolves through F-sharp; lower double stops and audible down/up chord strokes make an immediate G-major refrain."
+        },
+        {
+          "start": 16,
+          "end": 44,
+          "name": "Verse / a lighter ordinary day",
+          "detail": "The guitar sings a lower, separately written verse over open strums and brushes. Sparse piano chords support rather than answer every phrase."
+        },
+        {
+          "start": 44,
+          "end": 60,
+          "name": "Lift / let the thought rise",
+          "detail": "Bm7, Am7 and suspended D open the register and strengthen the backbeat without strings or busy hats."
+        },
+        {
+          "start": 60,
+          "end": 88,
+          "name": "Chorus / I think I am falling",
+          "detail": "G, D/F-sharp, Em and C carry the double-stop refrain; full down/up strums and warm kick/snare distinguish the chorus from the verse."
+        },
+        {
+          "start": 88,
+          "end": 112,
+          "name": "Turn / noticing the good part",
+          "detail": "A changing bass route and a shorter guitar sentence approach the exact 112-second boundary. Every earlier non-guitar envelope is bounded there."
+        },
+        {
+          "start": 112,
+          "end": 118,
+          "name": "Breakdown / only the guitar",
+          "detail": "Exactly 112-118 seconds has only quiet guitar chords and a stripped melody. No non-guitar onset or authored release tail crosses into this scene."
+        },
+        {
+          "start": 118,
+          "end": 136,
+          "name": "Rebuild / one part at a time",
+          "detail": "Piano chord support enters at 118 seconds, bass at 130, and percussion stays absent until 136. There are no strings at any point."
+        },
+        {
+          "start": 136,
+          "end": 176,
+          "name": "Full return / let the good part be good",
+          "detail": "Forty seconds of full open-strum pop restore the high double stops, moving bass, kick and snare. A later upper answer changes the register without importing another song’s theme."
+        },
+        {
+          "start": 176,
+          "end": 192,
+          "name": "Coda / the feeling is mine",
+          "detail": "The kit leaves at 176, the refrain loses its lower double stops, and a short G-add-nine cadence ends the song without declaring the feeling mutual."
+        }
+      ],
+      "notes": [
+        "Fully rebuilt in G major, 4/4, 124 quarter-note BPM, 192 seconds. Nine contiguous scenes retain the exact browser chapter at 112 seconds.",
+        "Hook pitches: D5 B4 G5 F#5 E5 D5 B4 D5 E5 G5 F#5 G5; quarter-beat lengths 1,.5,1.5,.5,.5,2,1,1,1.5,.5,2,4. The B4-to-G5 leap and held upper answer are newly authored, not the old counter.",
+        "Each hook is one monophonic nylon lead phrase. Simultaneous lower notes have their own hook-harmony tag and phrase IDs. Full guitar chords sweep low-to-high for downstrokes and high-to-low for upstrokes.",
+        "Chorus strokes fall at beats 0,1,1.5,2.5,3,3.5: down/down/up/up/down/up. This is not a fingerpicked eighth-note bed or the low-register three-plus-three-plus-two rumba of another song.",
+        "Only guitar, piano, bass, kick, snare and brush. No strings or hats. Piano remains sparse chord support; the guitar owns all themes.",
+        "112-118s: guitar only, with all earlier non-guitar envelopes bounded at 112. Piano enters at exactly118, bass130, drums136; no percussion onset or authored tail in112-136. Room-return muting belongs to the parent mix.",
+        "The full136-176s return increases chord-stroke density, bass movement, double stops and real kick/snare support rather than using compression or limiting. No rendered-loudness or listening approval is claimed.",
+        "Acoustic samples are scheduled performances, not a claimed live band. This joyful narration describes a feeling, not independently verified mutual commitment.",
+        "October13 edit: ordinary0-112 accompaniment stays on one clock, followed by explicitly elastic112/118/136 entries and one136-based return/coda clock. Chord harmony is retained across split bars. Upper strum notes and lower doubles leave selected G5 arrivals open; the early A5 answer is lowered so later A5/B5 has a distinct role. Every hook has authored touch.",
+        "Cinematic revision: piano vacates the approach to the dry guitar break. The136s return is only the start of a twenty-second rebuild; a new lower piano answer sits beneath the late high-guitar apex. Drums are not the climax mechanism; the coda gives the full band back its space."
+      ],
+      "source_sha256": "887407d1d624c422d3fc72e863c8b4c26b74e35379f3598e8d973aabe714cf6f",
+      "score_sha256": "e3515fcfbc0a5c18be56c8f474a2e39c81cf2a12fb81518b0dc239ff0967f944"
+    },
+    {
+      "id": 8,
+      "title": "The Questions",
+      "bpm": 112,
+      "duration": 168,
+      "act": "The Self-Check",
+      "color": "#769bbd",
+      "revision": "cinematic-20261013",
+      "meter": "7/8",
+      "identity": {
+        "style": "Seven-eighths piano counterpoint",
+        "meter": "7/8",
+        "key": "B minor",
+        "tonic": 11,
+        "lead": "piano",
+        "instruments": [
+          "piano",
+          "guitar",
+          "bass"
+        ],
+        "rhythm": "Uneven3+2+2 ostinato and a separate angular question; no drums, waltz or backbeat.",
+        "harmony": "B minor pedal, Gmaj7/B, Em/B and F# suspended; C# is withheld until the last pass.",
+        "form": "Four30-second piano passes at15/45/75/105, subtract guitar then bass; separate intro/coda.",
+        "avoid": "No A-C-D-E theme; piano must not become the flowing Ab-major solo of track10."
+      },
+      "folder": "08 - The Questions",
+      "events": 808,
+      "scenes": [
+        {
+          "start": 0,
+          "end": 7.5,
+          "name": "A question with an uneven step",
+          "detail": "B-F#-D leaps above a low three-plus-two-plus-two piano ground. The full twelve-note subject starts immediately."
+        },
+        {
+          "start": 7.5,
+          "end": 15,
+          "name": "Turn the question inward",
+          "detail": "An independent falling answer and short inner-voice counterpoint establish the chamber texture before the four worlds."
+        },
+        {
+          "start": 15,
+          "end": 45,
+          "name": "First world: held by company",
+          "detail": "Sixteen exact seven-eighth bars: the piano subject and answering phrase have bass and quiet nylon chord punctuation."
+        },
+        {
+          "start": 45,
+          "end": 75,
+          "name": "Second world: no guitar",
+          "detail": "Every piano note and control repeats exactly. Only the bass remains outside the piano."
+        },
+        {
+          "start": 75,
+          "end": 105,
+          "name": "Third world: no bass",
+          "detail": "The unchanged angular subject, lower grouping and contrary inner notes now belong to piano alone."
+        },
+        {
+          "start": 105,
+          "end": 135,
+          "name": "Fourth world: the intrusive note",
+          "detail": "The identical piano world acquires only four separated MIDI61 inner notes. No other pitch, control or part changes."
+        },
+        {
+          "start": 135,
+          "end": 150,
+          "name": "Ask beyond the experiment",
+          "detail": "Piano continues its full question and falling answer over a reordered minor-pedal route, without a rhythm-section return."
+        },
+        {
+          "start": 150,
+          "end": 168,
+          "name": "The question remains melodic",
+          "detail": "One more complete statement leads into a changed answer and a compact upward-reaching tag. Touch stays present through the ending."
+        }
+      ],
+      "notes": [
+        "Complete new B-minor composition: 112 quarter-note BPM, true7/8, 168 seconds. A bar is1.875s; its lower accents occur at quarter offsets0,1.5,2.5 (3+2+2 eighths).",
+        "The twelve-note subject is B4 F#5 D5 A4 B4 E5 F#5 D5 B4 A4 D5 F#4; quarter lengths are1,.5,2,.5,1,2,1.5,.5,1.5,1,1.5,1. Each statement spans four bars.",
+        "Four30-second worlds begin15/45/75/105. The104-note piano template, including relative phrase IDs, repeats exactly; the last pass adds four MIDI61 notes only.",
+        "MIDI61 is the requested added pitch; standard MIDI naming calls it C#4. No C# pitch is scheduled outside the fourth pass.",
+        "Pass1 is piano+bass+guitar; pass2 is piano+bass; pass3/4 are piano only. Nylon plays quiet chord punctuation, never the melody. There are no drums or sustained synthetic layers.",
+        "B-minor pentatonic questions, Em/B and Gmaj7/B color, and F#-B-E suspension replace the inherited natural-A-minor material. Intro and coda remain composed melody, not an early fade.",
+        "October13 edit: angular question, longer falling answer,3+2+2 ground and contrary voice have separate articulation/touch. The improved104-note piano template still repeats exactly in all four worlds. Offbeat nylon punctuation and bass arrivals clarify the removed companions; the four permitted C#4 intrusions have an authored weight arc.",
+        "Cinematic revision: this is the deliberate subtractive exception, not a thirteenth crescendo. The same phrase-level dynamic arch repeats byte-identically in all four piano worlds; stronger first-world companions make their loss structural. The changed final answer reaches outward, then contracts. No extra notes enter the protected104-note experiment."
+      ],
+      "source_sha256": "1fd308973d825452f8edfc28d31596168e3f71a00eb8eeaeac2663641e3e2d15",
+      "score_sha256": "f2e6a8dab56f0efa30a2e2c5ac83a5e2a3fa12fa70dec746a529715219e34ce3"
+    },
+    {
+      "id": 9,
+      "title": "What If",
+      "bpm": 132,
+      "duration": 174,
+      "act": "The Self-Check",
+      "color": "#366569",
+      "revision": "cinematic-20261013",
+      "meter": "4/4",
+      "identity": {
+        "style": "Dark nylon rumba",
+        "meter": "4/4",
+        "key": "C# Phrygian",
+        "tonic": 1,
+        "lead": "guitar",
+        "instruments": [
+          "guitar",
+          "bass",
+          "brush",
+          "snare"
+        ],
+        "rhythm": "Low-register3+3+2 strum accents, short treble answers and abrupt rests, not even picking.",
+        "harmony": "C#m-D-C#m, Bm-A-G#sus; D natural is the tense Phrygian neighbor.",
+        "form": "Insistent low hook, contrasting treble question, sparse bridge, tightening refrain and collapse.",
+        "avoid": "No piano, no major-pop down/up pattern from07, no A-minor white-key melody."
+      },
+      "folder": "09 - What If",
+      "events": 1299,
+      "scenes": [
+        {
+          "start": 0,
+          "end": 14.545454545454545,
+          "name": "The low neighbor",
+          "detail": "A compact C#-D-C# nylon melody meets short three-plus-three-plus-two chord strums. The real D-natural neighbor is present from the first second."
+        },
+        {
+          "start": 14.545454545454545,
+          "end": 43.63636363636363,
+          "name": "Deep strings, short silences",
+          "detail": "Low statements alternate with independently falling answers. C#m-D-C#m opens onto Bm-A-G#sus4 without an even fingerpicked bed."
+        },
+        {
+          "start": 43.63636363636363,
+          "end": 72.72727272727272,
+          "name": "Ask from the treble",
+          "detail": "A contrasting upper-string question rises to A4, then falls through D natural. Dark lower strums stay short and separated."
+        },
+        {
+          "start": 72.72727272727272,
+          "end": 94.54545454545455,
+          "name": "An interpretation left alone",
+          "detail": "Brushes and snare leave. Sparse two-stroke chord punctuation, isolated bass and a slower descending guitar line leave actual gaps."
+        },
+        {
+          "start": 94.54545454545455,
+          "end": 123.63636363636363,
+          "name": "Return to the low sentence",
+          "detail": "The original minor-neighbor hook returns without changing instruments or borrowing the bright pop strum of the previous song."
+        },
+        {
+          "start": 123.63636363636363,
+          "end": 152.72727272727272,
+          "name": "Less room between thoughts",
+          "detail": "Two contracted three-bar statements gain one-bar answers. Falling four-bar phrases prevent the tightening from becoming a continuous run."
+        },
+        {
+          "start": 152.72727272727272,
+          "end": 163.63636363636363,
+          "name": "Remove the insistence",
+          "detail": "The last full low hook is followed by a short descent. Fewer chord strokes and no snare begin the collapse before the remaining pulse cuts."
+        },
+        {
+          "start": 163.63636363636363,
+          "end": 174,
+          "name": "Only the wood and the question",
+          "detail": "Rhythm disappears; seven low nylon notes, two bass memories and one small C#-minor chord complete the ending. No inherited album quote appears."
+        }
+      ],
+      "notes": [
+        "Complete new C#-Phrygian nylon rumba: 132 quarter-note BPM,4/4,174 seconds. Only guitar,bass,brush,snare are scheduled.",
+        "The first twelve-note theme is C#3 D3 C#3 G#3 E3 D3 F#3 E3 C#3 B2 D3 C#3. Quarter lengths:.5,.5,2,1,1.5,.5,1,1,1.5,.5,2,4. It starts at0s.",
+        "Chord strokes at quarter offsets0,1.5,3 explicitly articulate3+3+2 eighths; short holds leave gaps. The upper notes within a stroke are a strum, not an even fingerpicking loop.",
+        "The eight-bar harmonic route is C#m,C#m,D,C#m,Bm,A,G#sus4(no5),C#m. The suspended dominant omits D# so every pitched event remains inside C# Phrygian.",
+        "Deep low-string hooks, independent stepwise falling answers, an upper G#-A question, a12-bar percussion-free bridge, contracted three-bar returns and a rhythm-free collapse make separate formal states.",
+        "The hook is monophonic; no piano, kick, hats, synthetic pads, natural-A-minor inherited themes or bright high-register pop backbeat occur.",
+        "October13 edit: D-neighbor tension and C# resolutions receive distinct touch. The109.091s full theme becomes a low fragment and breath; contracted phrases begin over D, suspend, then find the C# root. The last chord loses a voice and weight so the final low sentence remains foreground.",
+        "Cinematic revision: a bass-free modal hollow separates two unequal waves. The first rises into the treble; the larger second stays rooted in low Phrygian pressure with a new D-C# echo, then the rhythm collapses instead of offering a triumphant release."
+      ],
+      "source_sha256": "6552c010ead4bade083880186d0cfee44163e591a86dea2c1660e00a7ede3674",
+      "score_sha256": "700ed62e72ddfe7336de4b80eb48dc31540b74fc3e616a4efdda41cc56fc4d64"
+    },
+    {
+      "id": 10,
+      "title": "The Answer",
+      "bpm": 88,
+      "duration": 156,
+      "act": "The Self-Check",
+      "color": "#454958",
+      "revision": "cinematic-20261013",
+      "meter": "free",
+      "identity": {
+        "style": "Rubato upright-piano nocturne",
+        "meter": "free",
+        "key": "Ab major",
+        "tonic": 8,
+        "lead": "piano",
+        "instruments": [
+          "piano"
+        ],
+        "rhythm": "Authored unequal phrase lengths and breathing placements; broad chords, no repeated ostinato.",
+        "harmony": "Abmaj9, Fm9, Dbmaj7, Bbm9, Eb13, Dbm6; descending inner voice and private resolution.",
+        "form": "Lyrical piano statement, answering development, wider middle, restrained return and153s silence.",
+        "avoid": "No grid-loop arpeggio throughout, no percussion, no shared truncated A quote."
+      },
+      "folder": "10 - The Answer",
+      "events": 330,
+      "scenes": [
+        {
+          "start": 0,
+          "end": 19,
+          "name": "An answer in one voice",
+          "detail": "A wide Ab-major chord and independent bass make room for the new twelve-note melody. Unequal note lengths replace a bar-locked accompaniment loop."
+        },
+        {
+          "start": 19,
+          "end": 40,
+          "name": "Say it with more space",
+          "detail": "The theme returns at23.4s with a longer breath; bass and upper chords arrive on different authored clocks."
+        },
+        {
+          "start": 40,
+          "end": 62,
+          "name": "The sentence opens",
+          "detail": "A separately written answer grows through F5 and folds back. Fm9,Dbmaj7 and Bbm9 move toward an Eb13 punctuation."
+        },
+        {
+          "start": 62,
+          "end": 83,
+          "name": "A borrowed shade",
+          "detail": "Db minor-six introduces Fb against the falling inner register. Melody continues while lower notes and chord placements thin unevenly."
+        },
+        {
+          "start": 83,
+          "end": 105,
+          "name": "Recognize the decision",
+          "detail": "The original Ab-Eb-C-Bb theme returns at85.2s, slightly more compact, before another independently paced reply."
+        },
+        {
+          "start": 105,
+          "end": 128,
+          "name": "A wider last thought",
+          "detail": "One high G5 arrival is supported by broad voicings, not a repeated arpeggio. The response settles through F and Db."
+        },
+        {
+          "start": 128,
+          "end": 148,
+          "name": "The familiar phrase without insistence",
+          "detail": "A final complete theme follows the borrowed-minor color and dominant. Its cadence is new, not a truncated quote from another song."
+        },
+        {
+          "start": 148,
+          "end": 153,
+          "name": "Release the last chord",
+          "detail": "The melody resolves onto Ab; a small, widely voiced final chord and bass release before153s."
+        },
+        {
+          "start": 153,
+          "end": 156,
+          "name": "Three seconds left unplayed",
+          "detail": "No source onset, hold or release enters this interval. Exact master/reverb silence is the parent mix responsibility."
+        }
+      ],
+      "notes": [
+        "Complete new Ab-major rubato nocturne:156 seconds, nominal88 quarter-note BPM, free meter. Piano is the only instrument; accompaniment times are authored in seconds, not generated from bars.",
+        "The first theme is Ab4 Eb5 C5 Bb4 Db5 C5 Ab4 G4 Bb4 Eb4 F4 Ab4, beginning0.18s. Its unequal onset spacings in seconds are.72,.46,1.35,.58,.84,1.52,.64,.91,1.68,.73,1.26,1.94.",
+        "The complete theme returns at23.4 and85.2s with timing scales1.06 and.97. The132.2s return preserves opening timing and lengthens its last arrival by.15s rather than accelerating the whole thought.",
+        "Widely voiced Abmaj9,Fm9,Dbmaj7,Bbm9,Eb13 and borrowed Dbm6 punctuation sits above separately placed piano bass. No repeated left-hand arpeggio, drum groove,7/8 ostinato or imported A quote occurs.",
+        "Nine contiguous scenes include the final breathing release and153-156s source silence. The last chord begins150.18s and its final source tail ends152.149s; the parent mix supplies the exact153s master/reverb mute.",
+        "All performance claims here describe written notes and scheduling only; no actual solo player, listening approval or acoustic recording session is implied.",
+        "October13 edit: individually weighted melody and a shaped G5 arch; bass meets melody at.18,64 and85.2 while chord attacks intentionally anticipate or follow. The last full theme breathes at opening speed, and one late chord punctuation is removed.153-156 silence and final source releases stay protected.",
+        "Cinematic revision: the borrowed-minor passage loses upper chord punctuation, leaving melody and low piano. New widely spaced resonance supports the sole G5 climax; no strings are needed. The final familiar theme is much smaller, and the protected three-second silence remains."
+      ],
+      "source_sha256": "c5d3fc7ae80e71b93f9259debaac4224b95585dd1345ceabd327ca30467b1c1f",
+      "score_sha256": "653abe5c61b5cb40f456009bce47f900243adf6444e4caac1a480b82d2e51804"
+    },
+    {
+      "id": 11,
+      "title": "Almost Us",
+      "bpm": 126,
+      "duration": 204,
+      "act": "Almost Us",
+      "color": "#9a88ad",
+      "revision": "cinematic-20261013",
+      "meter": "3/4",
+      "identity": {
+        "style": "Bowed chamber elegy",
+        "meter": "3/4",
+        "key": "G minor",
+        "tonic": 7,
+        "lead": "strings",
+        "instruments": [
+          "strings",
+          "cello",
+          "piano"
+        ],
+        "rhythm": "Long bowed arcs over three-beat piano/cello movement; no guitar and no drum kit.",
+        "harmony": "Gm(add9), Ebmaj7, Cm6, D7, Bb/D; aching appoggiaturas and chromatic bass descent.",
+        "form": "Bowed theme, lower cello reply, harmonic detour,132-172s chamber climax, intimate cadence.",
+        "avoid": "No transposed07 hook/counter or acoustic-pop accompaniment. Not a minor copy of03."
+      },
+      "folder": "11 - Almost Us",
+      "events": 733,
+      "scenes": [
+        {
+          "start": 0,
+          "end": 24,
+          "name": "The future has a shape",
+          "detail": "A bowed D-Eb-D upper neighbor opens an eight-bar G-minor melody, with separate short-ornament articulation. Cello answers in its own register."
+        },
+        {
+          "start": 24,
+          "end": 52,
+          "name": "Rooms that were never built",
+          "detail": "The complete string theme returns, then a different longer sentence leans through Cm6 and D7. No guitar, drum kit or inherited album counter is present."
+        },
+        {
+          "start": 52,
+          "end": 80,
+          "name": "A descending foundation",
+          "detail": "G, F-sharp, F and E-flat move below a newly rising bowed line. Cello takes a low answer while piano replaces its grounding role."
+        },
+        {
+          "start": 80,
+          "end": 108,
+          "name": "The imagined ordinary life",
+          "detail": "The original head returns before a quieter cello response and a short string question. This remains grief for an imagined future, not an accusation."
+        },
+        {
+          "start": 108,
+          "end": 132,
+          "name": "A door held open",
+          "detail": "Longer suspensions and the dominant interrupt the home route. Piano and cello keep the three-beat motion small while the upper voice searches."
+        },
+        {
+          "start": 132,
+          "end": 172,
+          "name": "All the years at once",
+          "detail": "Foreground strings become stronger and reach G5; cello answers at foreground level. Extra low bowed sustains and piano resonance make this fuller than the opening, without percussion."
+        },
+        {
+          "start": 172,
+          "end": 190,
+          "name": "The rooms become a room",
+          "detail": "The additional bowed voice disappears. A smaller string sentence and exposed cello answer restore the scale of one imagined room."
+        },
+        {
+          "start": 190,
+          "end": 204,
+          "name": "Leaving the light low",
+          "detail": "Brief bowed phrases rest between low piano dyads. The last G-minor/add-nine resonance is intimate rather than a final ensemble swell."
+        }
+      ],
+      "notes": [
+        "Distinctness revision: the latest rejection of near-identical song bodies overrides the old requirement to lower track 07 or repeat an album A theme. This is a new G-minor bowed chamber song in actual 3/4 at 126 quarter notes per minute, not a transposition of either track 07 or the F-major piano waltz.",
+        "The twelve-note head is D5 Eb5 D5 Bb4 A4 G4 Bb4 C5 F#4 G4 A4 G4; quarter-beat lengths are 2.5/.5/3/1.5/.5/4/2/1/1/2/1.5/4.5. Its complete statements begin at .18, 24.18, 80.18 and 132.15 seconds; cello has a separate eight-note answer.",
+        "Gm(add9), Ebmaj7, Cm6, D7 and Bb/D are voiced through sustained shells, three-beat middle-voice motion and a G-F#-F-Eb bass detour. Piano does not carry the foreground melody; no guitar, bass patch or drum kit is used.",
+        "Strings and cello are recorded quiet ensemble/section sources, not live solo performances. Short ornaments have bounded fast attacks and short releases; longer moving notes retain small overlaps rather than stacking0.48s tails. Isolated final notes retain wider releases.",
+        "The 132-172s climax adds independent low bowed sustains, louder foreground writing, more piano resonance and wider source placement. The parent owns final stereo-width automation and audio verification; source density is not an aesthetic verdict.",
+        "The fiction mourns an imagined shared future without making claims about the user or another real person. The ending contracts to piano and brief bowed breaths.",
+        "October13 edit: explicit neighbor/arrival touch and length-aware bow articulation; continuous accompaniment clocks0-52 and52-190, with the52-second counter-motion deliberately establishing the latter. Eb/F rises align with F#/F bass descent; the final dominant prepares132 and G5 is the shaped apex.172 remains the contraction, not another swell.",
+        "Cinematic revision: piano falls away under the door suspension. The132s reprise climbs toward144-155 rather than starting at maximum; a new descending cello line opposes the soaring strings. The last thirty-two seconds are a genuine aftermath, not another full-weight restatement."
+      ],
+      "source_sha256": "5dc4932548f16ff2f025708ab37fed12898f3f86419d9c1a8954c89bd8f17256",
+      "score_sha256": "6128d7b0c46096e81d9b629bb28c1a675710d68a7d8001135aacf678ad27ffef"
+    },
+    {
+      "id": 12,
+      "title": "Don't Look For Me",
+      "bpm": 96,
+      "duration": 162,
+      "act": "Almost Us",
+      "color": "#777b83",
+      "revision": "cinematic-20261013",
+      "meter": "free",
+      "identity": {
+        "style": "Unaccompanied nylon lament",
+        "meter": "free",
+        "key": "F# minor",
+        "tonic": 6,
+        "lead": "guitar",
+        "instruments": [
+          "guitar",
+          "harmonic",
+          "piano"
+        ],
+        "rhythm": "Unequal breath-shaped chord-melody phrases, low thumb answers and gaps; no backing loop.",
+        "harmony": "F#m(add9), Dmaj7, Bm6, C#7, A/E; independent bass voice and unresolved suspensions.",
+        "form": "Solo nylon head, low-register answer, harmonic-color middle, stripped restatement, two piano cues.",
+        "avoid": "No bass/drums/strings bed; piano may enter only for the149/154s two-note coda."
+      },
+      "folder": "12 - Don't Look For Me",
+      "events": 367,
+      "scenes": [
+        {
+          "start": 0,
+          "end": 23,
+          "name": "A boundary spoken quietly",
+          "detail": "One nylon instrument begins with a rising fifth, a falling fourth and two written breaths. Independent thumb notes answer the treble instead of repeating a picking grid."
+        },
+        {
+          "start": 23,
+          "end": 48,
+          "name": "The sentence can be said again",
+          "detail": "The F-sharp-minor head returns, then a wider upper-register answer moves through Dmaj7, A/E, Bm6 and the raised seventh of C#7."
+        },
+        {
+          "start": 48,
+          "end": 72,
+          "name": "A little resonance is enough",
+          "detail": "A different unequal phrase allows a few filtered recorded-guitar colors. No piano, bass patch, drums or bowed bed fills its rests."
+        },
+        {
+          "start": 72,
+          "end": 96,
+          "name": "The voice moves inward",
+          "detail": "A genuinely low chord-melody sentence precedes the complete treble head. The pulse is the changing length of the breath, not six-eight fingerstyle or rumba."
+        },
+        {
+          "start": 96,
+          "end": 118,
+          "name": "No argument follows",
+          "detail": "The minor-subdominant answer stretches, then contracts into a seven-note lower statement. The harmony changes under held notes without an accompanying ensemble."
+        },
+        {
+          "start": 118,
+          "end": 136,
+          "name": "The same boundary, less weight",
+          "detail": "The complete twelve-note theme returns more softly, followed by a short independent response. Its thumb has space to finish between treble gestures."
+        },
+        {
+          "start": 136,
+          "end": 148,
+          "name": "Set down, not taken away",
+          "detail": "One last freely spaced nylon sentence resolves its raised seventh. Every guitar and filtered-guitar direct envelope has ended by 147.6 seconds."
+        },
+        {
+          "start": 148,
+          "end": 162,
+          "name": "Two notes, then no message",
+          "detail": "Only piano C4 at 149 and E4 at 154 remain. These are cues toward the following C-major song, not an inherited A/D quote; source silence is exact from 160 to 162."
+        }
+      ],
+      "notes": [
+        "Distinctness revision: the latest feedback overrides omnipresent shared album motifs. This is a newly authored unaccompanied F#-minor nylon lament. Meter is free; 96 BPM is only the quarter-note conversion reference, not a recurring accompaniment grid.",
+        "First head, including rests: F#4 C#5 B4 rest G#4 A4 E4 rest G#4 F#4 C#4 D4 C#4 F#4. Quarter-reference lengths: .9/.65/1.4/.55/.7/1.65/.8/.45/1.2/1.05/1.55/.55/1.5/2.8. The twelve sounding notes recur from .1, 24.2, 83.8 and 118.15 seconds.",
+        "Every thumb note and chord-melody grip uses the guitar itself. Unequal placement, a rising fifth, fourth-sized answers, changing phrase lengths and literal rests distinguish this body from track 01 compound-time fingerstyle and track 09 rumba.",
+        "The harmony explicitly visits F#m(add9), Dmaj7, Bm6, C#7 and A/E. E-sharp is the raised leading note; no bass patch, piano bed, drums, strings or borrowed A theme is present.",
+        "The four harmonic-voice colors are filtered recorded-guitar derivatives, not recordings of natural harmonics. The nylon and upright are recorded note sources, not a claim of a live solo performance.",
+        "All guitar-derived direct envelopes end by 147.6s. The only piano events are C4 at 149s (tail ends 153s) and E4 at 154s (tail ends 160s). There are exactly two coda notes and no source sound from 160-162s; parent owns the final master silence.",
+        "The story is a private boundary without revenge, a claim about the fictional narrator only. Scheduling checks cannot establish emotional effectiveness, realism or listening approval.",
+        "October13 edit: individually touched solo phrases; the83.8s head begins over a Bm6 color instead of copying the home thumb/grip. The118.15s head removes thumb notes across its written breaths. Final E#-F# melody and C#-F# thumb arrive together; the149/154 piano cues remain isolated and unchanged.",
+        "Cinematic revision: this is an early crest followed by a long emotional retreat. One open guitar grip supports the wide35.7s answer; later chord-melody grips are removed and the118s head is markedly exposed. The two piano boundary notes and written empty breaths remain untouched."
+      ],
+      "source_sha256": "35a4e299c2b58a73575b4577ca1137c121dd063e37bb7fb415f9721aa4bb2413",
+      "score_sha256": "5e408978017f0efd5879738cec0696e149669fb31df0522035e85b77633705bf"
+    },
+    {
+      "id": 13,
+      "title": "Alone, But Not Empty",
+      "bpm": 108,
+      "duration": 198,
+      "act": "After",
+      "color": "#aed0b4",
+      "revision": "cinematic-20261013",
+      "meter": "4/4",
+      "identity": {
+        "style": "Grounded piano soul-gospel",
+        "meter": "4/4",
+        "key": "C major",
+        "tonic": 0,
+        "lead": "piano",
+        "instruments": [
+          "piano",
+          "guitar",
+          "bass",
+          "brush",
+          "strings",
+          "rhodes"
+        ],
+        "rhythm": "Weighted block-chord piano refrain, bass walk-downs and restrained half-time brushes.",
+        "harmony": "C6, Fmaj9, C/E, Dm9, G13, Fm6; plagal movement and final Cmaj7.",
+        "form": "Open piano refrain, varied verse, plagal lift,140-148s solo, grounded return,186s long-release ending.",
+        "avoid": "No inherited01 opening progression or fingerstyle body; not a triumphal anthem."
+      },
+      "folder": "13 - Alone, But Not Empty",
+      "events": 987,
+      "scenes": [
+        {
+          "start": 0,
+          "end": 24,
+          "name": "Weight on the floor",
+          "detail": "A new lyrical upright hook begins above close C6 blocks. Low bass walks and one restrained brush stroke per bar establish half time; nylon contributes only occasional whole strokes."
+        },
+        {
+          "start": 24,
+          "end": 52,
+          "name": "An ordinary day opens",
+          "detail": "The piano head returns, then a lower verse answer moves within the chords. No inherited opening progression, guitar fingerpicking or album A quote is required."
+        },
+        {
+          "start": 52,
+          "end": 80,
+          "name": "Warmth without a promise",
+          "detail": "Fmaj9 and the borrowed Fm6 color a more open piano sentence. A few bowed sustains add warmth without turning the song into an anthem."
+        },
+        {
+          "start": 80,
+          "end": 108,
+          "name": "Enough room for the present",
+          "detail": "The complete head returns with its own G-E-F-B-C opening, then plagal replies turn gently back to C. The melody stays on piano."
+        },
+        {
+          "start": 108,
+          "end": 140,
+          "name": "A little less accompaniment",
+          "detail": "Lower piano sentences and leaner blocks reduce the weight. All pre-solo non-piano direct tails are bounded below 140 seconds."
+        },
+        {
+          "start": 140,
+          "end": 148,
+          "name": "The piano does not need an answer",
+          "detail": "Only upright piano is heard in the authored sources: a newly C-major-themed sentence, low C6 and F/F-minor inner voices. No shared A motif is quoted."
+        },
+        {
+          "start": 148,
+          "end": 170,
+          "name": "The room returns",
+          "detail": "Weighted piano, bass walk-downs, sparse nylon strums and half-time brush return at an ordinary scale. The head comes back without a victory gesture."
+        },
+        {
+          "start": 170,
+          "end": 186,
+          "name": "Fullness can remain quiet",
+          "detail": "A last head gives way to F-Ab-G-E-D-B-C. The borrowed minor subdominant resolves to a new C-major melodic cadence; all moving voices clear the final chord."
+        },
+        {
+          "start": 186,
+          "end": 198,
+          "name": "One C major seventh",
+          "detail": "Exactly simultaneous Rhodes C3/G3/B3/E4 hold 4/3/2/1 seconds with 8-second releases; bass C2 holds 4 plus 8. No event starts after 186 seconds."
+        }
+      ],
+      "notes": [
+        "Distinctness revision: the latest rejection of song sameness overrides shared OPENING voicings, matching track-01 guitar controls and truncated album A quotations. This is grounded C-major piano soul/gospel in straight 4/4 at 108 quarter notes per minute, not compound-time soul, fingerstyle folk or a victory anthem.",
+        "The eleven-note piano hook is G4 E4 F4 B4 C5 G4 E4 D4 F4 E4 C4. Quarter-beat lengths are 1.5/.5/1/.5/2.5/1/1/2/1.5/.5/4. Complete statements begin at .12, 24.12, 80.12, 148.12 and 170.1 seconds; each is a single separately identified melodic phrase.",
+        "Weighted near-simultaneous piano blocks and inner-voice responses carry C6-Fmaj9-C/E-Dm9-G13-Fm6 routes. Bass has written descending approaches; brushes strike only the half-time third beat. Nylon plays sparse full-chord strokes, never a fingerpicked bed. Bowed support is occasional and quiet.",
+        "From 140-148s the only instrument is piano; every earlier non-piano source envelope is bounded below 140s. The parent owns dry room returns. The exposed sentence and final F-Ab-G-E-D-B-C cadence are new C-major writing, not global motif obligations.",
+        "The 186s ending is exact: Rhodes C3/G3/B3/E4 holds 4/3/2/1s, all release 8s, tagged last-major7. Bass C2 holds 4s and releases 8s through 198s, tagged last-root. There are no later onsets; parent supplies the closing low-pass and room-tail behavior.",
+        "Recorded upright/nylon and occasional recorded bowed sections are combined with disclosed generated bass, brush and Rhodes support. This is authored sample-based music, not a live band or solo-section recording claim.",
+        "The narrator finds grounded solitude, not proof of a real relationship or a promised listening response. Source tests establish structure and bounds, not beauty, perceived distinctness or user acceptance.",
+        "October13 edit: normal accompaniment stays on a0-based clock through139.6, then a148-based clock through the last metered passage, including partial bars. C6-to-Fmaj9 retains three inner notes; earlier minor-subdominants are thinner and softer before the exposed179.8s cadence. Individual melody touch replaces uniform statements; final Rhodes/bass envelopes and master bus are unchanged.",
+        "Cinematic revision: the album closes with a modest early daylight crest, not an epic finale. A quiet independent bowed descent colors the first lift; brush and nylon withdraw before the piano solo. The smaller return accepts the room as it is; the exact186s Rhodes/bass chord is unchanged."
+      ],
+      "source_sha256": "27a2aa121f73f8bc886e0f31fd0e943ed85bf469e01f666b4cb9279d62da6063",
+      "score_sha256": "9160e096078e1e583234dc2e57d30fa1b1a8890e4f5b339ad0c4ce5c01450b51"
+    }
+  ],
+  "landmarks": {
+    "1": {
+      "guitarCoda": 156
+    },
+    "4": {
+      "quietStart": 96,
+      "quietEnd": 108
+    },
+    "7": {
+      "breakdownStart": 112,
+      "soloEnd": 118,
+      "returnStart": 136,
+      "returnEnd": 176
+    },
+    "8": {
+      "passes": [
+        15,
+        45,
+        75,
+        105
+      ],
+      "passLength": 30
+    },
+    "10": {
+      "silence": 153
+    },
+    "11": {
+      "peakStart": 132,
+      "peakEnd": 172
+    },
+    "12": {
+      "twoNoteCoda": 148,
+      "silence": 160
+    },
+    "13": {
+      "soloStart": 140,
+      "soloEnd": 148,
+      "finalChord": 186,
+      "finalRelease": 8
+    }
+  },
+  "revision_basis": "The user rejected the expressive release for insufficient cinematic highs and lows and requested research into Your Lie in April. Original, individually differentiated dramatic arcs now change orchestral participation, register, foreground dynamics and aftermath. Research distinguishes Yokoyama interviews from classical-form principles; no anime melodies or recordings are copied. Timings, distinct themes, acoustic palette, protected endings, samples, artwork and master bus remain. Signal contrast is measured, not a claim of listening approval or cinematic perfection.",
+  "reference": "ALMOST_US_SINGLE_AGENT_MASTER_BIBLE_60P.pdf (user-supplied creative brief)",
+  "instrument_source": "Recorded CC0 nylon-string acoustic guitar, Kawai upright piano and quiet bowed cello/viola/violin sections; original Rhodes, bass, percussion and room textures. Individual origins, processing and credits are recorded in samples/manifest.json.",
+  "interpretations": {
+    "independence": "The user rejected cross-song sameness. Universal A/B/counter repetitions and identical opening arrangements are no longer required; each song has its own melodic and harmonic identity.",
+    "transitions": "Only brief connective gestures may overlap. Shared recorded-instrument provenance is not a shared accompaniment or melody.",
+    "self": "Acoustic romance remains the palette, with different lead roles, meters, register, articulation and form instead of one guitar/piano template.",
+    "narrator": "Fictional/artistic narrator; online fragments and imagined possibility, not an established relationship."
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "title": "YeetThatGlowStick",
+  "medium": "pixel",
+  "light": [
+    151,
+    48,
+    180
+  ],
+  "layers": [
+    "texture-dither",
+    "texture-hatching"
+  ],
+  "regions": [
+    {
+      "name": "left curved cistern panels",
+      "layer": "architecture",
+      "shape": {
+        "polygon": [
+          [
+            2,
+            24
+          ],
+          [
+            99,
+            24
+          ],
+          [
+            74,
+            92
+          ],
+          [
+            64,
+            176
+          ],
+          [
+            3,
+            195
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "cylinder",
+        "center": [
+          151,
+          48
+        ],
+        "side": -1
+      },
+      "strength": 1,
+      "spacing": 7,
+      "exclude": {
+        "arches": [
+          [
+            65,
+            131,
+            21,
+            28,
+            21,
+            188
+          ]
+        ]
+      }
+    },
+    {
+      "name": "right curved cistern panels",
+      "layer": "architecture",
+      "shape": {
+        "polygon": [
+          [
+            190,
+            25
+          ],
+          [
+            253,
+            25
+          ],
+          [
+            253,
+            192
+          ],
+          [
+            227,
+            179
+          ],
+          [
+            212,
+            112
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "cylinder",
+        "center": [
+          151,
+          48
+        ],
+        "side": 1
+      },
+      "strength": 0.85,
+      "spacing": 7
+    },
+    {
+      "name": "outer service pipe axial wear",
+      "layer": "materials",
+      "shape": {
+        "rect": [
+          11,
+          24,
+          22,
+          134
+        ]
+      },
+      "mapping": {
+        "kind": "axial",
+        "center": 17,
+        "radius": 7
+      },
+      "strength": 0.55,
+      "spacing": 5
+    },
+    {
+      "name": "stair shaded risers",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            158,
+            69
+          ],
+          [
+            181,
+            82
+          ],
+          [
+            255,
+            185
+          ],
+          [
+            252,
+            202
+          ],
+          [
+            210,
+            158
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.22
+      },
+      "strength": 0.75,
+      "spacing": 5
+    },
+    {
+      "name": "broken foreground stone",
+      "layer": "foreground",
+      "shape": {
+        "polygon": [
+          [
+            2,
+            185
+          ],
+          [
+            26,
+            182
+          ],
+          [
+            61,
+            195
+          ],
+          [
+            21,
+            204
+          ],
+          [
+            2,
+            204
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": 0.23
+      },
+      "strength": 0.85,
+      "spacing": 6
+    }
+  ],
+  "protection": "Original layers, opaque occluders, water, highlight cores, joints and silhouettes.",
+  "hatch_strength": 1.0,
+  "dither_strength": 1.0
+}

@@ -3,7 +3,7 @@
 **Reviewed:** 2026-09-24  
 **Track:** Level 2 / Someone Was Here / formerly *Someone Was Here*  
 **Source file:** `curiosity.strudel`  
-**Source SHA-256:** `8b46ddc5c693a19204852ced14d182cc7f743a2ba0c2451f8d9a2cd4d361bd97`
+**Source SHA-256:** `855291e0e28c6eddbc5010dfd003c8f36a2063d51262a861b22f2ad58d5879ea`
 
 Wrappers, arrows and a recorded voice make Blim wonder who travelled here first.
 

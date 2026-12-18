@@ -1,0 +1,15 @@
+{
+  "file": "09 - What If.mp3",
+  "encoder": "lamejs1.2.1",
+  "kbps": 192,
+  "sampleRate": 48000,
+  "channels": 2,
+  "wav_sha256": "6b29949feba90264d9f9ff5866598d08c8104358281ebc4558ff3f54134a4cbc",
+  "mp3_sha256": "878ea441df3140e787dac8df423a2293edb551414715fe771a7fcacbcc1ba259",
+  "bytes": 4176730,
+  "created": "2026-10-12T21:31:22.555Z",
+  "gapless": false,
+  "encoder_sha256": "891234b06a1e4bb91d73584d0083b42d14eb82057639c460978a4c33ea702979",
+  "album": "Almost Us",
+  "note": "Full-length derivative; MP3 encoder delay/padding applies. WAV is the exact-time master."
+}

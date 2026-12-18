@@ -3,11 +3,48 @@
   "baseline_revision": 3,
   "handoff_sha256": "5cb5aab8cfea938caed4423945c97dbc56aadf4b3797baeac340b4a4f227d3d2",
   "recipe": "../../../tools/pixel_cover_scenes.py",
-  "recipe_sha256": "b0a2ffd324f9899034efd1ccbff9cc1d94cf7f9349618e55ab12ed62c4a192e8",
+  "recipe_sha256": "aaecfc5dbb58611dead252fb2ab4073abe9bd1a77d3b8a86f24fdc1249501794",
   "native_pixels": [
     256,
     256
   ],
-  "editable_cells": 458752,
-  "live_studio_mutated": false
+  "editable_cells": 589824,
+  "live_studio_mutated": false,
+  "revision_note": "Dithered continuous-color illumination; corrected object support, perspective, physical contacts and light/reflection placement. Preserved project/layer/frame identity and separate typography.",
+  "previous_source_sha256": "14c2bfc3049295eca880d9907c231fd4b38208404f3adde08384634f87e430da",
+  "surface_texture": {
+    "recipe": "../../../tools/cover_texture.py",
+    "recipe_sha256": "80d8a3cb9bbaac81c4eb20af15baadd063ffe540d8cb4204475f781b6b7b461d",
+    "configuration": "texture.json",
+    "configuration_sha256": "284ae2b9c6d9f2f78e4d95d9d360a2e7eaf14afcca50a1a362ba27a2d25ccde8",
+    "base_content_sha256": "353d591d882809caaad9cf8c03e2cc450e2cb283ae57f4830d8c59ce27d3ce14",
+    "generated_layers_sha256": {
+      "texture-dither": "49d7ae5160aa8a48610f243185aa411abe5f4a26fcc1dba52595aa6438b6b956",
+      "texture-hatching": "275323d772a5b15587d565f57060b3b37bc9661dd23af09c3ab8408070b1a3ca"
+    },
+    "material_regions": [
+      {
+        "material": "daylit pavement slabs",
+        "eligible": 6611,
+        "hatch_cells": 428,
+        "dither_cells": 1483
+      },
+      {
+        "material": "skyline concrete",
+        "eligible": 3155,
+        "hatch_cells": 381,
+        "dither_cells": 631
+      },
+      {
+        "material": "manhole inner bevel",
+        "eligible": 666,
+        "hatch_cells": 113,
+        "dither_cells": 134
+      }
+    ],
+    "original_art_layers_unchanged": true,
+    "typography_unchanged": true,
+    "live_studio_mutated": false,
+    "note": "Recipe replay is explicit and refuses modified art/effects. Normal export uses saved layers."
+  }
 }

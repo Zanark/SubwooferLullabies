@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "title": "loss",
+  "medium": "pixel",
+  "light": [
+    145,
+    154,
+    130
+  ],
+  "layers": [
+    "texture-dither",
+    "texture-hatching"
+  ],
+  "regions": [
+    {
+      "name": "quiet brick recess",
+      "layer": "architecture",
+      "shape": {
+        "rect": [
+          2,
+          25,
+          254,
+          222
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.55
+      },
+      "strength": 0.7,
+      "spacing": 6
+    },
+    {
+      "name": "locker door painted steel",
+      "layer": "subject",
+      "shape": {
+        "polygon": [
+          [
+            47,
+            72
+          ],
+          [
+            87,
+            51
+          ],
+          [
+            87,
+            201
+          ],
+          [
+            47,
+            207
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.52
+      },
+      "strength": 1,
+      "spacing": 7,
+      "exclude": {
+        "rects": [
+          [
+            50,
+            78,
+            83,
+            112
+          ],
+          [
+            75,
+            134,
+            85,
+            155
+          ]
+        ]
+      }
+    }
+  ],
+  "protection": "Original layers, opaque occluders, water, highlight cores, joints and silhouettes.",
+  "hatch_strength": 1.0,
+  "dither_strength": 1.0
+}

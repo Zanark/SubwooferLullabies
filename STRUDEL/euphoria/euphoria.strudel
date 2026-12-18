@@ -1,42 +1,142 @@
-// EUPHORIA - original Eurodance-style learning loop, recovered from our chat.
-// Not a transcription of "Better Off Alone".
-// 128 BPM. Four-bar phrase: export cycles 0-4 for a 7.5-second preview.
-// This repeats; longer exports repeat the same phrase. Allow for effect tails.
+// euphoria - original neon Eurodance / late-night machine-party arrangement.
+// Develops our original learning sketch, not a transcription of a commercial song.
+// 128 BPM; export cycles 0-72 = 135 seconds (2:15), including the final effect tail.
+// Stop, then Play from cycle zero. This version plays once; no recorded voices.
+// 0-8 ignition / 8-24 first floor / 24-32 robot reply / 32-40 weightless break
+// 40-48 rebuild / 48-64 open ceiling / 64-70 lights down / 70-72 tail.
 
-setcpm(128 / 4)
+setcpm(128 / 4);
 
-$: sound("bd*4, [~ sd]*2, hh*8")
-  .bank("RolandTR909")
-  .gain(0.45)
+const during = (start, end, phrase) => phrase.filterWhen(t => t >= start && t < end);
+const duck = signal(t => {
+  const beat = (Number(t) * 4) % 1;
+  return 0.38 + 0.62 * (1 - Math.exp(-beat * 7));
+});
+const lightsDown = signal(t => Number(t) < 64 ? 1
+  : Math.max(0, Math.min(1, (70 - Number(t)) / 6)));
 
-$: note("<[~ d2]*4 [~ bb1]*4 [~ f2]*4 [~ c2]*4>")
-  .sound("sawtooth")
-  .lpf(650)
-  .attack(0.01)
-  .decay(0.15)
-  .sustain(0)
-  .release(0.08)
-  .gain(0.3)
+const kick = sound("bd*4").bank("RolandTR909").gain(0.48);
+const backbeat = sound("~ sd ~ sd").bank("RolandTR909").gain(0.21);
+const claps = sound("~ cp ~ cp").bank("RolandTR909").hpf(650).gain(0.085);
+const hats = sound("hh*8").bank("RolandTR909")
+  .gain("0.045 0.09 0.055 0.10 0.045 0.085 0.055 0.11");
+const openHats = sound("~ oh ~ oh").bank("RolandTR909")
+  .clip(0.24).hpf(1200).gain(0.055);
+const skitter = sound("~ ~ hh [hh hh] ~ hh ~ [hh hh hh]")
+  .bank("RolandTR909").hpf(4000).gain(0.035).pan("<0.3 0.7>");
+const turn = sound("<[~ ~ ~ [sd sd]] [~ ~ [sd ~] [sd sd sd sd]]>")
+  .bank("RolandTR909").hpf(700).gain(0.075);
 
-$: note("<[d4,f4,a4] [bb3,d4,f4] [f3,a3,c4] [c4,e4,g4]>")
-  .sound("triangle")
-  .attack(0.08)
-  .release(0.3)
-  .room(0.3)
-  .gain(0.15)
+const rootBass = note("<[~ d2]*4 [~ bb1]*4 [~ f2]*4 [~ c2]*4>")
+  .sound("sawtooth").lpf(750)
+  .attack(0.005).decay(0.14).sustain(0).release(0.055).gain(0.17);
+const walkingBass = note(`<
+  [~ d2 ~ d3 ~ a1 ~ c2]
+  [~ bb1 ~ f2 ~ bb1 a1 bb1 ~]
+  [~ f2 ~ c2 ~ f1 ~ a1]
+  [~ c2 ~ g2 ~ bb1 ~ c3]
+>`).sound("sawtooth").lpf("<900 1100 850 1400>")
+  .attack(0.004).decay(0.12).sustain(0).release(0.055).gain(0.16);
 
-$: note(`<
+const chordNotes = note("<[d4,f4,a4] [bb3,d4,f4] [f3,a3,c4] [c4,e4,g4]>");
+const pad = chordNotes.sound("triangle").lpf(1700)
+  .attack(0.18).decay(0.2).sustain(0.35).release(0.4).clip(0.82)
+  .gain(0.055).mul(gain(duck))
+  .orbit(1).room(0.24).roomsize(1.2).roomfade(0.4).delay(0);
+const brokenChords = note(`<
+  [d4 ~ f4 a4 ~ f4 ~ a4]
+  [bb3 ~ d4 f4 ~ a4 ~ f4]
+  [f4 ~ a4 c5 ~ a4 ~ g4]
+  [c4 ~ e4 g4 ~ bb4 a4 g4]
+>`).sound("triangle").lpf(2300).attack(0.008).decay(0.13)
+  .sustain(0).release(0.12).gain(0.055)
+  .orbit(1).room(0.24).roomsize(1.2).roomfade(0.4).delay(0);
+
+const hook = note(`<
   [d5 ~ f5 a5 ~ g5 f5 e5]
   [f5 ~ d5 f5 ~ bb5 a5 f5]
   [a5 ~ g5 f5 ~ c5 f5 a5]
   [g5 ~ e5 g5 ~ c6 g5 e5]
->`)
-  .sound("sawtooth")
-  .attack(0.01)
-  .decay(0.12)
-  .sustain(0)
-  .release(0.08)
-  .lpf(2400)
-  .delay(0.25)
-  .room(0.2)
-  .gain(0.18)
+>`);
+const answer = note(`<
+  [~ a5 g5 f5 e5 ~ d5 f5]
+  [~ f5 a5 bb5 a5 f5 d5 ~]
+  [c6 a5 ~ g5 a5 c6 ~ a5]
+  [g5 ~ e5 d5 e5 g5 c6 ~]
+>`);
+const summit = note(`<
+  [d5 f5 a5 ~ d6 ~ a5 g5]
+  [bb5 ~ a5 f5 d5 f5 a5 ~]
+  [c6 ~ a5 g5 f5 a5 ~ c6]
+  [g5 e5 g5 c6 ~ g5 e5 d5]
+>`);
+const lead = arrange(
+  [8, silence], [8, hook], [8, answer], [8, silence],
+  [8, silence], [8, hook], [8, summit], [8, answer], [8, silence]
+).sound("sawtooth").lpf(sine.range(1800, 3400).slow(16))
+  .attack(0.008).decay(0.14).sustain(0).release(0.09).clip(0.7)
+  .gain(0.11).mul(gain(duck))
+  .orbit(2).delay(0.20).delaytime(45 / 128).delayfeedback(0.28)
+  .room(0.12).roomsize(0.9).roomfade(0.25);
+
+// Metallic FM syllables answer the tune; these are synthesized, not sampled speech.
+const robot = note(`<
+  [~ d4 ~ a4 ~ ~ c5 a4]
+  [bb3 ~ ~ f4 ~ d5 ~ f4]
+  [~ f4 a4 ~ c5 ~ a4 ~]
+  [c4 ~ g4 ~ ~ e5 g4 ~]
+>`).sound("sine").fm("<2 5 3 7>").fmh("<1.5 2.5 1 3.5>")
+  .fmattack(0.003).fmdecay(0.09).fmsustain(0)
+  .attack(0.003).decay(0.09).sustain(0).release(0.06).lpf(3400)
+  .pan("<0.28 0.72 0.36 0.64>").gain(0.07)
+  .orbit(3).delay(0.18).delaytime(30 / 128).delayfeedback(0.23)
+  .room(0.15).roomsize(1).roomfade(0.25);
+
+// A resonant, rubbery offbeat line moves around the bass without duplicating it.
+const rubber = note(`<
+  [d3 ~ a3 d4 ~ f3 a3 ~]
+  [bb2 ~ f3 ~ a3 bb3 ~ f3]
+  [f3 a3 ~ c4 ~ a3 f3 ~]
+  [c3 ~ g3 bb3 ~ g3 e3 ~]
+>`).sound("sawtooth").lpf(sine.range(320, 1800).slow(8)).lpq(5)
+  .attack(0.003).decay(0.1).sustain(0).release(0.05)
+  .gain(0.055).mul(gain(duck)).orbit(4).room(0).delay(0);
+const laser = note("<[~ ~ d6 ~] [~ ~ ~ a6] [~ f6 ~ ~] [~ ~ c6 ~]>")
+  .sound("sine").fm(8).fmh(1.61).fmattack(0).fmdecay(0.12).fmsustain(0)
+  .vib(8).vibmod(0.7).attack(0.002).decay(0.12).sustain(0).release(0.09)
+  .lpf(4200).gain(0.035).pan("<0.72 0.28>")
+  .orbit(3).delay(0.18).delaytime(30 / 128).delayfeedback(0.23)
+  .room(0.15).roomsize(1).roomfade(0.25);
+
+const suspended = note("<[d4,f4,a4,e5] [bb3,d4,f4,a4] [f3,a3,c4,g4] [c4,e4,g4,d5]>")
+  .slow(2).sound("triangle").lpf(1100)
+  .attack(0.5).decay(0.2).sustain(0.3).release(0.7).clip(0.8).gain(0.047)
+  .orbit(5).room(0.36).roomsize(2).roomfade(0.6).delay(0);
+const buildNoise = sound("white*8").hpf(3600).lpf(6000)
+  .attack(0.01).decay(0.06).sustain(0).release(0.04)
+  .gain(signal(t => 0.008 + 0.02 * Math.max(0, Math.min(1, (Number(t) - 40) / 8))));
+
+stack(
+  during(0, 8, stack(pad, brokenChords.mul(gain(0.6)))),
+  during(4, 8, stack(kick.mul(gain(0.75)), hats.mul(gain(0.65)))),
+  during(8, 32, stack(kick, backbeat, claps, hats, openHats)),
+  during(8, 24, rootBass),
+  during(24, 32, stack(walkingBass, robot, rubber, skitter)),
+  during(8, 32, pad),
+  during(22, 24, turn),
+  during(30, 32, laser),
+  during(32, 40, stack(suspended, robot.mul(gain(0.42)))),
+  during(40, 48, stack(pad, brokenChords, hats, buildNoise)),
+  during(44, 48, stack(kick, backbeat.mul(gain(0.65)), rootBass, turn)),
+  during(48, 64, stack(kick, backbeat, claps, hats, openHats, walkingBass, pad, brokenChords)),
+  during(52, 64, stack(rubber, skitter)),
+  during(56, 60, robot.mul(gain(0.6))),
+  during(62, 64, stack(turn, laser)),
+  during(64, 68, stack(kick.mul(gain(0.8)), hats, rootBass, brokenChords)),
+  during(64, 70, robot.mul(gain(0.55))),
+  during(68, 70, note("[d4,f4,a4,e5]").slow(2).sound("triangle")
+    .attack(0.04).decay(0.8).sustain(0.2).release(0.5).clip(0.5).gain(0.06)
+    .orbit(5).room(0.36).roomsize(2).roomfade(0.6).delay(0)),
+  during(8, 64, lead)
+).mul(gain(lightsDown)).mul(gain(0.82))
+  .filterWhen(t => t >= 0 && t < 70);

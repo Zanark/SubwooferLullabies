@@ -1,0 +1,34 @@
+Playable PS1-style cassette archive
+Workstream-ID: sl-03
+GitHub-Issue: https://github.com/Zanark/SubwooferLullabies/issues/3
+
+Status: DONE
+Milestone: Browser-playable Three.js archive on GitHub Pages
+Dependencies: 01_MUSIC_CATALOGUE.todo, 02_COVER_ARTWORK.todo
+Purpose: Turn the music catalogue into an interactive cassette archive with PS1-style pixelated 3D presentation and audio playback.
+
+Tasks:
+- [x] Build the catalogue interface with search, albums, songs, and cassette selection.
+- [x] Model the desk, cassette box, cassettes, Walkman-like player, and headphones in Three.js.
+- [x] Add cassette loading, bounded front/back spin presentation, and browser playback controls.
+- [x] Configure the Vite build for the repository Pages base path.
+- [x] Restrict Pages deployment to the `deployment/pages` branch.
+
+Acceptance criteria:
+- Catalogue entries can load a cassette and play the corresponding audio in the browser.
+- Primary scene objects are 3D and follow the requested low-poly PS1 visual language.
+- The deployment workflow triggers and runs only for `deployment/pages`.
+- Production assets build without requiring a server-side runtime unsupported by GitHub Pages.
+
+Completion evidence:
+- Commit `24dd6d6` introduced the playable cassette archive.
+- Commit `691730d` established the dedicated Pages branch deployment.
+- Commit `b411bee` established the PS1-style 3D cassette desk.
+- `.github/workflows/deploy-pages.yml` contains both branch trigger and job-level ref guards for `deployment/pages`.
+- `docs/website.md` records the architecture and interaction contract.
+- This workstream history was backfilled from commits; deployment dates are not rewritten.
+
+Completion log:
+- 2026-09-27: Initial playable archive completed.
+- 2026-09-28: Dedicated Pages deployment completed.
+- 2026-09-29: PS1-style 3D scene completed.

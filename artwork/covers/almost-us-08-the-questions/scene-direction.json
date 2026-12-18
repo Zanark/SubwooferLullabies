@@ -1,0 +1,26 @@
+{
+  "concept": "A drowned blue-marble labyrinth; every ring asks again, while one unopened golden book waits at its center.",
+  "alt": "Steep aerial view of a monumental weathered blue-stone circular maze in mirror water, with differently broken concentric walls, long diagonal shadows, cold lake fog and one warmly lit closed book.",
+  "title_position": "bottom",
+  "title_color": "#EDF3F7",
+  "exposure": 0.15,
+  "render_concerns": [
+    "Revised after viewing the chalk-white preview: raking key, reduced fill and individually stained blue wall blocks need a fresh image check.",
+    "Check that the gold pool remains small rather than bleaching the central book.",
+    "Eight separately interrupted rings should read at thumbnail size; near-water reflections must not erase the blue stone."
+  ],
+  "id": 8,
+  "title": "The Questions",
+  "color": "#769bbd",
+  "size": 3000,
+  "engine": "BLENDER_EEVEE_NEXT",
+  "samples": 128,
+  "people": false,
+  "blender_version": "4.5.14 LTS",
+  "source_sha256": {
+    "artlib.py": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de",
+    "render_cover.py": "1fd3dcca130af2b286e662df1ffacca2c250105f7ca70bf789664e1f1228f6fe",
+    "scenes_questions.py": "df7921dd07ed4c2062975ad0287ea864a53a3fa5241506c76d6ae2990b8f450c"
+  },
+  "origin": "Original procedural3D artwork; no external photography, stock images or human models."
+}

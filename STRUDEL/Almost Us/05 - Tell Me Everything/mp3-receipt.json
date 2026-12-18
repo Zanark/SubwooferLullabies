@@ -1,0 +1,15 @@
+{
+  "file": "05 - Tell Me Everything.mp3",
+  "encoder": "lamejs1.2.1",
+  "kbps": 192,
+  "sampleRate": 48000,
+  "channels": 2,
+  "wav_sha256": "8df9724a99a2317384070ace4de2a96160e985ed4de1d566af25c014fc5a345d",
+  "mp3_sha256": "b7c666a6f652e526525dd631bb6c632944c23d424a3c29031e743d2146ab8792",
+  "bytes": 4416933,
+  "created": "2026-10-12T21:27:24.064Z",
+  "gapless": false,
+  "encoder_sha256": "891234b06a1e4bb91d73584d0083b42d14eb82057639c460978a4c33ea702979",
+  "album": "Almost Us",
+  "note": "Full-length derivative; MP3 encoder delay/padding applies. WAV is the exact-time master."
+}

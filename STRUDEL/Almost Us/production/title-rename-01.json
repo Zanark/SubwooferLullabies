@@ -1,0 +1,124 @@
+{
+  "status": "complete",
+  "id": 1,
+  "from": "Someone",
+  "to": "Finding a Home in You",
+  "updated_at": "2026-10-01T14:08:50.882Z",
+  "archive": "production/drafts/title-rename-someone-20261001",
+  "score_music_unchanged": true,
+  "wav_sha256": "6bc56e98f5c5b69dce1f1d3e986ffa956ea12488c4382fca9d184541879323d4",
+  "mp3_audio_sha256": "e5764b7e878536f820159291dd023de8105013d6e7fb9675369738ac40032d3a",
+  "original_engine_fingerprint_retained": true,
+  "verified_at": "2026-10-01T14:14:02.539Z",
+  "all_13_wavs_unchanged": true,
+  "all_13_mp3_audio_streams_unchanged": true,
+  "all_13_raw_scenes_and_blends_unchanged": true,
+  "other_12_covers_and_mp3_files_unchanged": true,
+  "cover_update": "Track01 title lettering only; same original raw3D render. Full-set deterministic finisher regenerated gallery/manifest.",
+  "tracks": [
+    {
+      "id": 1,
+      "title": "Finding a Home in You",
+      "wav_sha256": "6bc56e98f5c5b69dce1f1d3e986ffa956ea12488c4382fca9d184541879323d4",
+      "mp3_audio_sha256": "e5764b7e878536f820159291dd023de8105013d6e7fb9675369738ac40032d3a",
+      "scene_sha256": "6fb2a44dca577b606cc16b147bd96902e8bd2689620d227dfa4f192349de9f27",
+      "blend_sha256": "99d87b4b01444c7ba96faeff87f267893008b599314a57c79a0322ae58c38adc"
+    },
+    {
+      "id": 2,
+      "title": "A Little Too Often",
+      "wav_sha256": "dfd2dc940e92689a95042941df18a6abec20bb54ad8d3cfdfb078501740cca69",
+      "mp3_audio_sha256": "3104d1ff63e57cd99f649263c675f98abc3827a763b41c061e098a28f2eb621d",
+      "scene_sha256": "7368b7d29c352c3d125820e2c5c845e314dc1a28e573b69b3278f192b1597921",
+      "blend_sha256": "343fdee72e75cfa202ac630c9e0b07ce95002ae365887fc89cdd9bae4b94bec9"
+    },
+    {
+      "id": 3,
+      "title": "She Likes Me Too",
+      "wav_sha256": "746d2eede5b216c29e83f3970783e77c494994bf6d4391cc0b772fc52160d8e6",
+      "mp3_audio_sha256": "ca072c0fd8a832372805f7f6fdd6ad237bd74540bc23f48e8d239d537c08d9a4",
+      "scene_sha256": "26d1430fd11e5ee77e55c5655876844f8ec387f192ecbbc05468620e4d9dff8f",
+      "blend_sha256": "e70960cb16ec6facee8d7e73b6fadfcc594398a33aba55b940457fd03030a1dd"
+    },
+    {
+      "id": 4,
+      "title": "Until Morning",
+      "wav_sha256": "0d7b3ed98aa08245bbe22393ffd1841a05f90bd8ec5b1fe525812d1d672b8585",
+      "mp3_audio_sha256": "35403d685e6a77c66be10216e1f0abe753a374ac54b902361ea7452004e6e0ad",
+      "scene_sha256": "b246282034fc298722195897389bc8116d6912741f21e637f643d9b4c52e6c9b",
+      "blend_sha256": "aa3aac079ba2bdb9da5719442ec8d241b9a45ef6b0e6b61a8887c4e499492b4e"
+    },
+    {
+      "id": 5,
+      "title": "Tell Me Everything",
+      "wav_sha256": "f53d43000ceecef02a72785b49fd5666e4abc3a12775f4fed45726abd4c39310",
+      "mp3_audio_sha256": "fa44fca0603313e2cfa3c9725db32476cca1e46fce0c71604359177776e6fd50",
+      "scene_sha256": "83095f2d883a538f6881d3d1aec5f67adfeb8e62bd225024eaa3c51804443cf2",
+      "blend_sha256": "a20ba33f363c74a22ffc88b7c78fe50c89083b22007df9984a62e12a66abe701"
+    },
+    {
+      "id": 6,
+      "title": "This Is Getting Serious",
+      "wav_sha256": "7afbcd740df6cfcab4b3788c9a0a4c8bb075ab7a817ee2a948826ee140b563b0",
+      "mp3_audio_sha256": "06b6f04bad321839b2676efdc9ad11ffb64fd8f209b448378ea17de43cddb3e0",
+      "scene_sha256": "2b6ba41c5121c5faeee120c175403161c2977beaa2ad717eace59ab8de4f992c",
+      "blend_sha256": "3431bca4fd757041f87f412b1beb9ef20f38b1e7d3e00048e3ec32ee35de71bf"
+    },
+    {
+      "id": 7,
+      "title": "I Think I'm Falling",
+      "wav_sha256": "5ef8d506d70db8b5b5673079b8de5e0aba4e4a8ec9986d872c22b3f86ab2b40d",
+      "mp3_audio_sha256": "7bf994d6dc2183288caa3652da80289c36edf80234b948db4098e7b9e8813f81",
+      "scene_sha256": "d96f0fb1351ad5b8963896c8803b71bb27dea4354f39e9cc98ddcf5f9b21b5e0",
+      "blend_sha256": "771f666b6e440f2d3d9ba81cfecc06955dff2a94fb480fc70f47bd46752e16d8"
+    },
+    {
+      "id": 8,
+      "title": "The Questions",
+      "wav_sha256": "fd462a92eac712864f23a289c38c329556cf3de29e0a9eae9b8d5ed4d0808b8d",
+      "mp3_audio_sha256": "808eacfca3decfa838d5dbf91901a43722d6be13446214641f4cd856f6fa7400",
+      "scene_sha256": "5c97aac42382ed0e63828ab382ca0a0b1154b0d02192450eb43dc607eeffd5c0",
+      "blend_sha256": "ca48ab42937a05da6157189e90c08959afe5beb6110bb0c8a1fac37f9c9db258"
+    },
+    {
+      "id": 9,
+      "title": "What If",
+      "wav_sha256": "98e12113ec7721c891277c2bf0ee687bd9ac53bd48daf16bfcd7a2afeded365a",
+      "mp3_audio_sha256": "5690a6912952b2aaa99e331da7ab0e166220b07efae1c040f387ecb823df8b2b",
+      "scene_sha256": "2786e1f81f591df8f954c31cd7a987c82a50f2716342f4cf81d718421a014c30",
+      "blend_sha256": "caf207395146df828c7d12c8daf08dc7d98a5f1a8ed3e29bef22d28b9eef55ae"
+    },
+    {
+      "id": 10,
+      "title": "The Answer",
+      "wav_sha256": "6aec1572b0200d59ce2c212373b3ced1f0fef287d6b8105e0b734259d33709ce",
+      "mp3_audio_sha256": "10537870022603aa486ac84979473e2d5757aff8cee6a714751c2c660c47ff58",
+      "scene_sha256": "9a4e4a721f2ec87b1ce98e1bcf7dbe6f26266ab590d28651c6bb11366d4db875",
+      "blend_sha256": "ec33a6778885a13e883466e83200aecd4216595814f20b8e4e9965398756814d"
+    },
+    {
+      "id": 11,
+      "title": "Almost Us",
+      "wav_sha256": "a5e9c0ee6719bcc9dadff8cc297378504f701505a98ac07620fa3b37fd039655",
+      "mp3_audio_sha256": "e6beb98422b8807fadd81c9684a233f3416d67ef98edf6320c86dcc21066979d",
+      "scene_sha256": "f2f5492f313184b00b269657d943a5add45d0e1972f31cfad83323e1a8d7e0de",
+      "blend_sha256": "8a0ff10785f790cf1bedf49563062f1535aaabecf99c02ad6b3b8011db4277f2"
+    },
+    {
+      "id": 12,
+      "title": "Don't Look For Me",
+      "wav_sha256": "fd2aeac718a45340c5d6c5c3bd4670e87fb759f4346787d054adf0c5c229c4ab",
+      "mp3_audio_sha256": "e19196fc8471e1f674c46f2455199484fde36beaa51aa9882719fa8b3fd520c2",
+      "scene_sha256": "185de68be19fb5c5e7a5d3fcf5fd7632bbfedf755b7d5506d16722613c87caa6",
+      "blend_sha256": "91745f3f3bbc9dfd48dade286a1adc90160b1aa76ea3ce9950997fa7c78d977a"
+    },
+    {
+      "id": 13,
+      "title": "Alone, But Not Empty",
+      "wav_sha256": "f5ef5a97069ef36a93f2ec51534ee673388b3c33dd979de4ead048c119bc551f",
+      "mp3_audio_sha256": "653bfd3140b1b81b91a68dec82006c91037092f134226be5bdb6e20a4dbe2ce4",
+      "scene_sha256": "ffbcdb507f5bc4611df60ee4ee888692343003636f700ba738a849d400d1444b",
+      "blend_sha256": "1682bcf4a6c43ab2d75670d5248103a177d1db406bed8be5136adcf4a06d771e"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 **Reviewed:** 2026-09-24  
 **Track:** Level 5 / Near the Surface / formerly *Near the Surface*  
 **Source file:** `hope.strudel`  
-**Source SHA-256:** `70ddfd76a858758e2280e398b252b7bf76f764c324a83d3da4f994c17359b2ea`
+**Source SHA-256:** `f220b6320948b2d78213c48cc91d1e7835e901e21fb7a1ca9a754995fd19f23b`
 
 Roots, fresh air and light turn the possibility of escape into something tangible.
 

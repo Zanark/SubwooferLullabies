@@ -1,0 +1,123 @@
+// relief - YeetThatGlowStick album/release arrangement.
+// Derived from "Sky, At Last"; NOT a film-synced replacement.
+// Export: Start cycle 0, End cycle 40. 80 BPM; 3s/cycle; exactly 120 seconds.
+// Arrival -> familiar tune -> ordinary walking -> open-sky reprise -> homeward coda.
+// D-E-A-F becomes D-E-A-F#: ordinary daylight, not a triumph or new story chapter.
+// Synth-only; no street/voice samples. Stop, then Play from the beginning.
+// Cycle 39-40 lets the final harmony release naturally.
+
+setcpm(80 / 4);
+
+const once = (start, bars, phrase) => phrase
+  .filterWhen(t => t >= 0 && t < bars)
+  .late(start);
+
+const lead = phrase => phrase.sound("square").lpf(3000)
+  .attack(0.015).decay(0.21).sustain(0.18).release(0.18)
+  .clip(0.72).gain(0.073)
+  .orbit(0).room(0.12).roomsize(1).roomfade(0.6).delay(0);
+const warmth = phrase => phrase.sound("triangle").lpf(1600)
+  .attack(0.13).decay(0.4).sustain(0.33).release(0.6)
+  .clip(0.84).gain(0.039)
+  .orbit(1).room(0.2).roomsize(1.4).roomfade(0.85).delay(0);
+const bass = phrase => phrase.sound("triangle").lpf(900)
+  .attack(0.014).decay(0.26).sustain(0.12).release(0.1)
+  .clip(0.64).gain(0.12).orbit(2).room(0).delay(0);
+const glint = phrase => phrase.sound("sine").lpf(3200)
+  .attack(0.008).decay(0.22).sustain(0.02).release(0.2)
+  .clip(0.68).gain(0.047)
+  .orbit(3).room(0.13).roomsize(1).roomfade(0.5).delay(0);
+
+// 0-8: come into daylight slowly; the first major third is quiet and unceremonious.
+const arrival = stack(
+  glint(note(`<
+    [d5 ~ e5 ~ a5 ~ f#5 ~]
+    [e5 ~ d5 ~ a4 ~ ~ ~]
+    [b4 ~ d5 ~ f#5 ~ e5 ~]
+    [g5 ~ f#5 e5 d5 ~ b4 ~]
+    [d5 e5 ~ a5 f#5 ~ e5 d5]
+    [b4 ~ d5 f#5 a5 ~ f#5 ~]
+    [g5 ~ e5 d5 b4 ~ d5 ~]
+    [e5 ~ a4 ~ d5 ~ ~ ~]
+  >`)),
+  warmth(note("<[d3,f#3,a3,e4] [d3,a3,e4] [b2,d3,f#3,a3] [g2,b2,d3,a3] [d3,f#3,a3] [b2,d3,f#3] [g2,b2,d3] [a2,d3,e3]>")),
+  bass(note("<[d2 ~ ~ a2] [d2 ~ ~ ~] [b1 ~ ~ f#2] [g2 ~ ~ d3] [d2 ~ a2 ~] [b1 ~ f#2 ~] [g2 ~ d3 ~] [a2 ~ e3 ~]>")),
+  lead(note("<~ ~ ~ ~ [~ ~ d5 ~] ~ [~ ~ b4 ~] [~ ~ e5 ~]>"))
+);
+
+// 8-16: the familiar eight-bar surface melody, with conversational accompaniment.
+const surfaceTune = stack(
+  lead(note(`<
+    [~ d5 e5 a5 f#5 ~ e5 d5]
+    [b4 ~ d5 f#5 a5 ~ f#5 e5]
+    [g5 ~ f#5 e5 d5 ~ b4 d5]
+    [e5 ~ a5 g5 e5 ~ c#5 ~]
+    [d5 e5 a5 f#5 ~ a5 d6 ~]
+    [b5 ~ a5 f#5 e5 ~ d5 ~]
+    [g5 f#5 e5 d5 e5 ~ c#5 ~]
+    [d5 ~ a4 d5 ~ e5 d5 ~]
+  >`)),
+  warmth(note("<[d3,f#3,a3,e4] [b2,d3,f#3,a3] [g2,b2,d3,a3] [a2,c#3,e3,g3] [d3,f#3,a3] [b2,d3,f#3] [g2,b2,d3] [d3,f#3,a3,d4]>")),
+  bass(note("<[d2 ~ a2 ~ d3 ~ a2 ~] [b1 ~ f#2 ~ b2 ~ f#2 ~] [g2 ~ d3 ~ g2 ~ b2 ~] [a2 ~ e3 ~ a2 ~ c#3 ~] [d2 ~ a2 ~ d3 ~ a2 ~] [b1 ~ f#2 ~ b2 ~ f#2 ~] [g2 ~ d3 ~ a2 ~ e3 ~] [d2 ~ a2 ~ d3 ~ ~ ~]>")),
+  glint(note("<[~ ~ d6 ~] [~ ~ f#5 ~] [~ ~ b5 ~] [~ ~ e6 ~] [~ ~ a5 ~] [~ ~ d6 ~] [~ ~ e5 ~] [a5 ~ ~ ~]>"))
+);
+
+// 16-24: an ordinary walk, not a climax; a lower new tune visits the relative minor.
+const ordinaryDay = stack(
+  glint(note(`<
+    [a4 ~ c#5 e5 ~ f#5 e5 ~]
+    [d5 ~ f#5 a5 ~ f#5 d5 ~]
+    [b4 ~ e5 g5 f#5 ~ e5 d5]
+    [b4 ~ d5 g5 ~ f#5 e5 ~]
+    [a4 c#5 ~ e5 f#5 e5 c#5 ~]
+    [d5 ~ b4 ~ f#5 e5 d5 ~]
+    [g4 b4 d5 e5 ~ g5 f#5 e5]
+    [c#5 ~ e5 a4 ~ d5 ~ ~]
+  >`)),
+  warmth(note("<[f#3,a3,c#4,e4] [b2,d3,f#3,a3] [e3,g3,b3,d4] [g2,b2,d3,a3] [f#3,a3,c#4] [b2,d3,f#3] [e3,g3,b3] [a2,c#3,e3,g3]>")),
+  bass(note("<[f#2 ~ c#3 ~] [b1 ~ f#2 ~] [e2 ~ b2 ~] [g2 ~ d3 ~] [f#2 ~ c#3 ~] [b1 ~ f#2 ~] [e2 ~ b2 g2] [a2 ~ e3 ~]>")),
+  lead(note("<[~ ~ a4 ~] ~ [~ ~ b4 ~] [~ ~ d5 ~] ~ [~ ~ a4 ~] ~ [~ ~ e5 ~]>"))
+);
+
+// 24-32: the reprise opens out, then comes back down to the listener's register.
+const openSky = stack(
+  lead(note(`<
+    [d5 ~ e5 a5 f#5 a5 ~ e5]
+    [b4 d5 f#5 ~ a5 f#5 e5 d5]
+    [g5 a5 b5 ~ a5 g5 f#5 e5]
+    [e5 ~ a5 g5 e5 ~ c#5 ~]
+    [d5 e5 a5 f#5 ~ a5 d6 ~]
+    [b5 a5 f#5 ~ e5 d5 b4 ~]
+    [g5 f#5 e5 d5 ~ b4 d5 e5]
+    [a4 ~ c#5 e5 d5 ~ ~ ~]
+  >`)),
+  warmth(note("<[d3,f#3,a3,e4] [b2,d3,f#3,a3] [g2,b2,d3,a3] [a2,c#3,e3,g3] [d3,f#3,a3] [b2,d3,f#3,a3] [g2,b2,d3] [d3,f#3,a3,e4]>")),
+  bass(note("<[d2 ~ a2 ~ d3 ~ a2 ~] [b1 ~ f#2 ~ b2 ~ d3 ~] [g2 ~ d3 ~ b2 ~ d3 ~] [a2 ~ e3 ~ a2 ~ c#3 ~] [d2 ~ a2 ~ d3 ~ a2 ~] [b1 ~ f#2 ~ b2 ~ f#2 ~] [g2 ~ d3 ~ a2 ~ e3 ~] [d2 ~ a2 ~ d3 ~ ~ ~]>")),
+  glint(note("<[~ ~ d6 ~] [~ ~ a5 ~] [~ ~ g5 ~] [~ ~ e6 ~] [~ ~ f#6 ~] [~ ~ a5 ~] [~ ~ e5 ~] [d5 ~ ~ ~]>"))
+);
+
+// 32-39: a seven-bar homeward coda; the final D major is plain, low and complete.
+const homeward = stack(
+  lead(note(`<
+    [d5 ~ e5 a5 f#5 ~ e5 d5]
+    [b4 ~ d5 f#5 e5 ~ d5 ~]
+    [g5 ~ f#5 e5 d5 ~ b4 ~]
+    [e5 ~ c#5 a4 ~ e5 ~ ~]
+    [d5 ~ e5 f#5 a4 ~ d5 ~]
+    [g4 ~ b4 d5 e5 ~ c#5 ~]
+    [d5@2 a4 d5 ~@4]
+  >`)),
+  warmth(note("<[d3,f#3,a3] [b2,d3,f#3] [g2,b2,d3] [a2,c#3,e3] [d3,f#3,a3,e4] [g2,b2,d3] [[d3,f#3,a3,d4]@3 ~]>")),
+  bass(note("<[d2 ~ a2 ~] [b1 ~ f#2 ~] [g2 ~ d3 ~] [a2 ~ e3 ~] [d2 ~ a2 ~] [g2 ~ a2 ~] [d2 ~ ~ ~]>")),
+  glint(note("<[~ ~ a5 ~] ~ [~ ~ b5 ~] [~ ~ e5 ~] ~ [~ ~ a4 ~] [d5 ~ ~ ~]>"))
+);
+
+stack(
+  once(0, 8, arrival),
+  once(8, 8, surfaceTune),
+  once(16, 8, ordinaryDay),
+  once(24, 8, openSky),
+  once(32, 7, homeward)
+)
+  .pan(0.5)
+  .filterWhen(t => t >= 0 && t < 39);

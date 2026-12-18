@@ -1,3 +1,24 @@
+CURRENT RELEASE UPDATE - 2026-09-27
+
+anticipation and vulnerability now share a 48-cycle form at 92 BPM:
+125.217391 seconds for an export from cycle 0 through 48.
+The first 32 cycles, selected instruments, shared-clock modes and original wet
+settings remain the foundation. The added sixteen cycles develop the same ideas;
+both standalone source copies keep their common engine aligned.
+The existing per-file water levels are deliberately preserved: menu 0.6, Level 1
+0.15. A handoff audition uses ONE file's selected shared-water level throughout.
+Do not overlay or interchange separately exported shared stems of unequal gain.
+
+Use the current source comments and catalogue for section/export settings.
+These 90-180 second listening releases are not automatically mastered seamless
+game loops. The old 32-cycle trimming/frame-count procedure below describes only
+the historical game versions; do not use those numbers for the longer sources.
+Raw stem and handoff controls remain available, with 'menu'/'level1' default modes.
+No external game files, Unity playback or film timing have been modified.
+
+HISTORICAL GAME REFERENCE BELOW - NOT CURRENT RELEASE EXPORT SETTINGS
+==================================================================
+
 MAIN MENU -> LEVEL 1: ONE RUNNING PIECE, TWO ARRANGEMENTS
 2026-09-19 | Blim story revision; not installed Unity playback
 

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "title": "euphoria",
+  "medium": "smooth",
+  "base": "scene-base.png",
+  "layers": [
+    "texture-dither.png",
+    "texture-hatching.png"
+  ],
+  "geometry_source": "tools/image_cover_scenes.py",
+  "geometry_sha256": "aa2b234df4dae0fcc7833d48838c32c6e2e6204e72768f1d5f7d31cecb76b253",
+  "treatment": "Broken curved intaglio strokes on the vinyl; fine plinth engraving and halo stipple. Spiral grooves, label, spindle, light tube and reflection are protected.",
+  "hatch_strength": 0.85,
+  "stipple_strength": 0.65
+}

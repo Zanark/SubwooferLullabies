@@ -1,3 +1,35 @@
+SUBWOOFER LULLABIES - CURRENT RELEASE ARRANGEMENTS
+2026-09-27 | Every released song and WAV is 90-180 seconds.
+
+Canonical scores: tools\sources. Paste-ready release copies: STRUDEL title folders.
+Export Start 0, sample rate 48000, Multi Channel Orbits OFF:
+
+  title            BPM   end cycle   duration (seconds)
+  anticipation      92       48          125.217391
+  dismay            80       32           96.000000
+  vulnerability     92       48          125.217391
+  delight          120       56          112.000000
+  curiosity         88       48          130.909091
+  determination     96       48          120.000000
+  loss              96       40          100.000000
+  courage           96       48          120.000000
+  resilience        80       32           96.000000
+  hope              88       48          130.909091
+  relief            80       40          120.000000
+  perseverance      92       64          166.956522
+  serenity          60       44          176.000000
+  euphoria         128       72          135.000000
+
+The five short discovery/cinematic cues now have developed album arrangements.
+They are NOT drop-in replacements for the original films or their cassette holds.
+Original external game sources and scene timings are unchanged. Release sources
+must not be overwritten from the old game folder during packaging.
+The already-in-range resilience, perseverance and serenity are unchanged.
+Menu/Level01 retain their common transport and stem controls in a 48-cycle form.
+
+HISTORICAL GAME REFERENCE BELOW - NOT CURRENT RELEASE EXPORT SETTINGS
+==================================================================
+
 YEET THAT GLOW STICK - ORIGINAL MUSIC DRAFTS
 Draft 7 | 2026-09-22 | Deep-calm underwater jazz rewrite | Sources, not rendered WAVs
 Current location: YeetThatGlowStick\Assets\Audio\Music\Strudel (from repository root)

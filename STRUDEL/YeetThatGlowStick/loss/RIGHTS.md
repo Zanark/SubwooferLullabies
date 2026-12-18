@@ -1,9 +1,9 @@
 # loss - upload and copyright risk note
 
 **Reviewed:** 2026-09-24  
-**Track:** Late-Level-3 C-19 cinematic / formerly *You Were Coming Back*  
+**Track:** Late-Level-3 C-19 / album arrangement / formerly *You Were Coming Back*  
 **Source file:** `loss.strudel`  
-**Source SHA-256:** `6c0ae7f1bd3764b13fe8ab6658e345ba611da1168849c0a30349b77ebd69b7ba`
+**Source SHA-256:** `a29224729e7b3bf24e06c8b03518899ea440433dd25642a1734264a93d7c43af`
 
 The waiting headlamp makes an unreturned promise real to Blim.
 

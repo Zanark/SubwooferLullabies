@@ -1,0 +1,33 @@
+{
+  "title": "What If",
+  "size": [
+    3020,
+    1780
+  ],
+  "export": [
+    1510,
+    890
+  ],
+  "layout": "Complete native scene in a feathered central vignette; newly composed tonal atmosphere. No stretch or square center-crop.",
+  "scene_bounds_export": [
+    545,
+    177.5,
+    965,
+    597.5
+  ],
+  "reel_centers_export": [
+    [
+      295,
+      555
+    ],
+    [
+      1215,
+      555
+    ]
+  ],
+  "reel_guard_radius": 240,
+  "typography": "Upper band; no title or focal vignette enters the reel guards or lower mechanism.",
+  "source_scene_sha256": "2786e1f81f591df8f954c31cd7a987c82a50f2716342f4cf81d718421a014c30",
+  "holes": false,
+  "people": false
+}

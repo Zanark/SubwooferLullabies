@@ -1,0 +1,18 @@
+{
+  "peak": 0.5263220071792603,
+  "rms": 0.029765373062626204,
+  "frames": 7488000,
+  "sampleRate": 48000,
+  "nonfinite": 0,
+  "events": 330,
+  "title": "The Answer",
+  "seconds": 156,
+  "rendered_at": "2026-10-12T21:17:43.418Z",
+  "file": "10 - The Answer.wav",
+  "score_sha256": "653abe5c61b5cb40f456009bce47f900243adf6444e4caac1a480b82d2e51804",
+  "engine_sha256": "f2cdd64fd9295b482f5ae6f89d6b4f35be9d1aa1ec09e2016726d2d86f3ebb2e",
+  "bank_sha256": "a4ebea273902d44c5dee72f9e77a79e5a0337fe77f5747a500d590d906978c5c",
+  "wav_sha256": "42c1130b21fbecab239230a66795ad75f854d27687b475c42aebadc13681f813",
+  "engine": "@strudel/core1.2.6 + superdough1.3.0",
+  "render": "Finite Strudel Haps through SuperDough, chunked48kHz stereo OfflineAudioContext; deterministic Web Audio room sends; no compressor/limiter."
+}

@@ -1,0 +1,32 @@
+Almost Us album import and cinematic revision
+Workstream-ID: sl-05
+GitHub-Issue: https://github.com/Zanark/SubwooferLullabies/issues/5
+
+Status: DONE
+Milestone: Thirteen-song second album integrated into production
+Dependencies: 03_PLAYABLE_CASSETTE_ARCHIVE.todo, 04_ROOM_PLAYER_AND_CRT.todo
+Purpose: Add the Almost Us album and its new audio/artwork data while preserving catalogue, cassette, and playback behavior.
+
+Tasks:
+- [x] Import thirteen Almost Us tracks and associated metadata.
+- [x] Integrate album and track artwork into the catalogue.
+- [x] Generate website audio assets and cassette-facing metadata.
+- [x] Refine the album's cinematic presentation and production playback behavior.
+- [x] Publish the resulting catalogue update through the existing Pages branch workflow.
+
+Acceptance criteria:
+- All thirteen tracks appear under the Almost Us album with playable assets.
+- Album artwork and track covers resolve through the same catalogue pathways as earlier music.
+- Existing YeetThatGlowStick and standalone tracks continue to work.
+- Production build and deployment retain the branch restriction.
+
+Completion evidence:
+- Commit `b26b060` added the Almost Us album.
+- Commit `0c36f34584596dfbf183b3ba211da44c263c051c` published the cinematic Almost Us revision.
+- The resulting catalogue contains 27 songs across two albums and two standalone tracks.
+- Live Pages deployment was previously verified at `https://zanark.github.io/SubwooferLullabies/`.
+- This workstream history was backfilled; GitHub issue timestamps will reflect tracking adoption.
+
+Completion log:
+- 2026-10-10: Almost Us catalogue import completed.
+- 2026-10-13: Cinematic revision published.

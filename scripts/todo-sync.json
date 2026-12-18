@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "repository": "Zanark/SubwooferLullabies",
+  "repository_id": "R_kgDOUpmPqg",
+  "branch": "deployment/pages",
+  "project": {
+    "id": "PVT_kwHOAe2wCs4BqeZI",
+    "number": 3,
+    "url": "https://github.com/users/Zanark/projects/3",
+    "public": false,
+    "status_field_id": "PVTSSF_lAHOAe2wCs4BqeZIzho1XkQ",
+    "options": {
+      "Backlog": "b0534584",
+      "Ready": "ec811591",
+      "In progress": "47fc9ee4",
+      "In review": "b0cb3c5a",
+      "Done": "98236657"
+    },
+    "option_names": {
+      "Backlog": "Backlog",
+      "Ready": "Ready",
+      "In progress": "In progress",
+      "In review": "In review",
+      "Done": "Done"
+    }
+  },
+  "state_file": "TODO\\github-sync-state.json",
+  "exclude": {
+    "00_INDEX.todo": "Navigation, not an actual workstream",
+    "08_DEVELOPMENT_LEDGER.todo": "Perpetual causal history, not an actual workstream"
+  },
+  "workstreams": {
+    "sl-01": "01_MUSIC_CATALOGUE.todo",
+    "sl-02": "02_COVER_ARTWORK.todo",
+    "sl-03": "03_PLAYABLE_CASSETTE_ARCHIVE.todo",
+    "sl-04": "04_ROOM_PLAYER_AND_CRT.todo",
+    "sl-05": "05_ALMOST_US_IMPORT.todo",
+    "sl-06": "06_CASSETTE_BACKS_AND_LIBRARY.todo",
+    "sl-07": "07_GITHUB_TRACKING.todo"
+  },
+  "reviewed_statuses": {},
+  "status_map": {
+    "NOT_STARTED": ["OPEN", null, "Backlog"],
+    "DEFERRED": ["OPEN", null, "Backlog"],
+    "READY": ["OPEN", null, "Ready"],
+    "IN_PROGRESS": ["OPEN", null, "In progress"],
+    "IN_REVIEW": ["OPEN", null, "In review"],
+    "DONE": ["CLOSED", "COMPLETED", "Done"],
+    "CANCELLED": ["CLOSED", "NOT_PLANNED", "Backlog"],
+    "SUPERSEDED": ["CLOSED", "NOT_PLANNED", "Backlog"]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "file": "04 - Until Morning.mp3",
+  "encoder": "lamejs1.2.1",
+  "kbps": 192,
+  "sampleRate": 48000,
+  "channels": 2,
+  "wav_sha256": "dac931e247b2c88bd9c23d5349abffc58492bd19f0c653a2df978b22a2b8a49a",
+  "mp3_sha256": "9064c1f11824e20da7df82b46868719520da732a3d555f9c02f7b2eccc565c31",
+  "bytes": 4896736,
+  "created": "2026-10-12T21:26:21.322Z",
+  "gapless": false,
+  "encoder_sha256": "891234b06a1e4bb91d73584d0083b42d14eb82057639c460978a4c33ea702979",
+  "album": "Almost Us",
+  "note": "Full-length derivative; MP3 encoder delay/padding applies. WAV is the exact-time master."
+}

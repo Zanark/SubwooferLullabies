@@ -5,6 +5,7 @@ import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { setTimeout as delay } from 'node:timers/promises';
 import { launchBrowser } from './audio_browser.mjs';
+import { validateReleaseDuration } from './audio_policy.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const RATE = 48000;
@@ -38,15 +39,22 @@ export function inspectWav(bytes) {
   if (!format || !data || format.encoding !== 1 || format.channels !== 2
       || format.sample_rate !== RATE || format.bits_per_sample !== 16 || format.block_align !== 4
       || !data.length || data.length % 4) throw new Error('Expected nonempty stereo 48 kHz, 16-bit PCM');
-  let peak = 0, energy = 0, clipped = 0;
+  let peak = 0, energy = 0, clipped = 0, lastActiveFrame = -1, silentFrames = 0;
   for (let offset = 0; offset < data.length; offset += 2) {
     const sample = data.readInt16LE(offset);
     peak = Math.max(peak, Math.abs(sample) / 32768);
     energy += (sample / 32768) ** 2;
     if (sample === -32768 || sample === 32767) clipped++;
+    if (Math.abs(sample) >= 4) {
+      const frame = Math.floor(offset / 4);
+      silentFrames = Math.max(silentFrames, frame - lastActiveFrame - 1);
+      lastActiveFrame = frame;
+    }
   }
   return { ...format, frames: data.length / 4, duration_seconds: data.length / 4 / RATE,
-    peak, rms: Math.sqrt(energy / (data.length / 2)), clipped_samples: clipped };
+    peak, rms: Math.sqrt(energy / (data.length / 2)), clipped_samples: clipped,
+    active_end_seconds: (lastActiveFrame + 1) / RATE,
+    longest_silence_seconds: Math.max(silentFrames, data.length / 4 - lastActiveFrame - 1) / RATE };
 }
 
 async function waitFor(check, label, seconds = 120) {
@@ -68,10 +76,11 @@ function diagnostics(events) {
       && /\.(?:wav|mp3|ogg|js|json|wasm)(?:[?#]|$)/i.test(event.params.response.url)));
 }
 
-async function render(song, source, destination, executable, gainDb) {
+export async function render(song, source, destination, executable, gainDb) {
+  const expectedSeconds = song.end_cycle * 240 / song.bpm;
+  validateReleaseDuration(expectedSeconds, song.title);
   const session = await launchBrowser(executable);
   const { page } = session;
-  const expectedSeconds = song.end_cycle * 240 / song.bpm;
   const expectedFrames = Math.floor(expectedSeconds * RATE);
   await mkdir(destination, { recursive: true });
   try {
@@ -116,12 +125,14 @@ async function render(song, source, destination, executable, gainDb) {
       return state.ready;
     }, 'score evaluation and audio initialization');
     await page.evaluate('strudelMirror.stop()');
-    const evaluation = await page.evaluate(`({
-      cps:strudelMirror.repl.scheduler.cps,
-      onsets:strudelMirror.repl.state.pattern.queryArc(0,${song.end_cycle}).filter(h=>h.hasOnset()).length,
-      sounds:[...new Set(strudelMirror.repl.state.pattern.queryArc(0,${song.end_cycle})
-        .filter(h=>h.hasOnset()).map(h=>h.value.s))].sort()
-    })`);
+    const evaluation = await page.evaluate(`(()=>{
+      const cps=strudelMirror.repl.scheduler.cps;
+      const haps=strudelMirror.repl.state.pattern.queryArc(0,${song.end_cycle}).filter(h=>h.hasOnset());
+      const starts=haps.map(h=>Number(h.whole.begin)/cps).sort((a,b)=>a-b);
+      return {cps,onsets:haps.length,sounds:[...new Set(haps.map(h=>h.value.s))].sort(),
+        first_onset_seconds:starts[0],last_onset_seconds:starts.at(-1),
+        largest_onset_gap_seconds:starts.reduce((gap,t,i)=>i?Math.max(gap,t-starts[i-1]):gap,0)};
+    })()`);
     if (Math.abs(evaluation.cps - song.bpm / 240) > 1e-10 || !evaluation.onsets) {
       throw new Error('Evaluated tempo/pattern does not match the catalog');
     }
@@ -158,8 +169,12 @@ async function render(song, source, destination, executable, gainDb) {
     }
     const bytes = await readFile(join(destination, filename));
     const wav = inspectWav(bytes);
+    validateReleaseDuration(wav.duration_seconds, song.title);
     if (Math.abs(wav.frames - expectedFrames) > 1 || wav.rms < 1e-7 || wav.clipped_samples) {
       throw new Error(`WAV duration/signal check failed: ${JSON.stringify(wav)}`);
+    }
+    if (wav.longest_silence_seconds > 20) {
+      throw new Error(`${song.title}: export contains more than 20 consecutive seconds of near-silence`);
     }
     const responses = page.events.filter(event => event.method === 'Network.responseReceived').map(event => event.params.response);
     const samples = [...new Set(responses.filter(response => /\.(wav|mp3|ogg)([?#]|$)/i.test(response.url))
@@ -172,7 +187,7 @@ async function render(song, source, destination, executable, gainDb) {
   }
 }
 
-function listeningPage(manifest, output) {
+export function listeningPage(manifest, output) {
   const cards = manifest.tracks.map(track => {
     const cover = urlPath(relative(output, join(ROOT, 'STRUDEL', track.bundle_path, 'cover.png')));
     const note = urlPath(relative(output, join(ROOT, 'STRUDEL', track.bundle_path, 'RIGHTS.md')));
@@ -189,6 +204,8 @@ main{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2
 article{background:#10272f;padding:18px;border:1px solid #24434b;border-radius:8px}
 img{width:100%;height:auto}audio{width:100%}a{color:#a8d9cb}nav{display:flex;gap:20px;margin-top:16px}
 </style></head><body><h1>Subwoofer Lullabies</h1>
+<p><a href="${html(urlPath(relative(output, join(ROOT, 'AUDIO', 'Almost Us', 'index.html'))))}">Almost Us - 13 acoustic-romance songs / 39:04</a>.
+These imported masters retain their separate source engine, sample bank and render receipts.</p>
 <p>${manifest.tracks.length} of ${manifest.expected_tracks} local WAV exports. Stereo 48 kHz / 16-bit PCM.
 Loop tracks contain one written form, not a mastered seamless loop. Any explicitly approved export gain reduction is shown on its track.
 Existing sample permissions and attribution requirements still apply; these are not rights-cleared releases.</p>
@@ -217,6 +234,7 @@ async function main() {
     else throw new Error(`Unknown or incomplete argument: ${args[i]}`);
   }
   const catalog = await readJson(join(ROOT, 'STRUDEL', 'catalog.json'));
+  for (const song of catalog.songs) validateReleaseDuration(song.end_cycle * 240 / song.bpm, song.title);
   const known = new Set(catalog.songs.map(song => song.title));
   if (titles && titles.some(title => !known.has(title))) throw new Error('Unknown song selection');
   if ([...gains.keys()].some(title => !known.has(title))) throw new Error('Unknown gain-adjustment song');
@@ -249,8 +267,11 @@ async function main() {
     }
     const bytes = await readFile(join(output, filename));
     const info = inspectWav(bytes);
+    validateReleaseDuration(info.duration_seconds, song.title);
     if (sha(bytes) !== prior.wav_sha256 || Math.abs(info.frames - song.end_cycle * 240 / song.bpm * RATE) > 1
-        || info.clipped_samples || info.rms < 1e-7) throw new Error(`${song.title}: existing WAV failed validation`);
+        || info.clipped_samples || info.rms < 1e-7 || info.longest_silence_seconds > 20) {
+      throw new Error(`${song.title}: existing WAV failed validation`);
+    }
   }
   const save = async () => {
     manifest.tracks.sort((a, b) => catalog.songs.findIndex(s => s.title === a.title) - catalog.songs.findIndex(s => s.title === b.title));

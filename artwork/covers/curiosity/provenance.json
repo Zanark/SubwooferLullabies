@@ -3,13 +3,60 @@
   "baseline_revision": 3,
   "handoff_sha256": "5cb5aab8cfea938caed4423945c97dbc56aadf4b3797baeac340b4a4f227d3d2",
   "recipe": "../../../tools/pixel_cover_scenes.py",
-  "recipe_sha256": "b0a2ffd324f9899034efd1ccbff9cc1d94cf7f9349618e55ab12ed62c4a192e8",
+  "recipe_sha256": "aaecfc5dbb58611dead252fb2ab4073abe9bd1a77d3b8a86f24fdc1249501794",
   "native_pixels": [
     256,
     256
   ],
-  "editable_cells": 458752,
+  "editable_cells": 589824,
   "live_studio_mutated": false,
-  "revision_note": "Removed only decorative droplet pixels from the saved light cel. Original palette, all other pixels and typography preserved; no whole-scene requantization.",
-  "revision_recipe_sha256": "19e8e99a2a3756d963ec0e3b1f6c61382c9113a7c0b63300d97d03d13ca2f5c6"
+  "revision_note": "Dithered continuous-color illumination; corrected object support, perspective, physical contacts and light/reflection placement. Preserved project/layer/frame identity and separate typography.",
+  "previous_source_sha256": "f2b7c5bad339c8e16f50c1cfbffd7182459a7f6c283270916e7bbbfc331788df",
+  "surface_texture": {
+    "recipe": "../../../tools/cover_texture.py",
+    "recipe_sha256": "80d8a3cb9bbaac81c4eb20af15baadd063ffe540d8cb4204475f781b6b7b461d",
+    "configuration": "texture.json",
+    "configuration_sha256": "964053be2ad1ecc59b3fb665f4dc83b3cbbeba4351dffe5ffa63749c76a1e603",
+    "base_content_sha256": "1b4118b3f07a7f5de5e6f88f4bc20250eb30af309852dcb289e1b3b369fd32fb",
+    "generated_layers_sha256": {
+      "texture-dither": "daf9d05766ffe4f3c15de0feccfb77057d662c541434f703ce5b720d3c6829a8",
+      "texture-hatching": "bdb09939b604dff686b7cacbc2318a6687794930f1d755bf9aeedff42714e62c"
+    },
+    "material_regions": [
+      {
+        "material": "warm brick faces",
+        "eligible": 13873,
+        "hatch_cells": 1639,
+        "dither_cells": 2095
+      },
+      {
+        "material": "cassette lower shell",
+        "eligible": 1256,
+        "hatch_cells": 170,
+        "dither_cells": 268
+      },
+      {
+        "material": "cassette left shell",
+        "eligible": 247,
+        "hatch_cells": 44,
+        "dither_cells": 23
+      },
+      {
+        "material": "cassette right shell",
+        "eligible": 263,
+        "hatch_cells": 50,
+        "dither_cells": 42
+      },
+      {
+        "material": "shelf undersurface",
+        "eligible": 41,
+        "hatch_cells": 0,
+        "dither_cells": 5
+      }
+    ],
+    "original_art_layers_unchanged": true,
+    "typography_unchanged": true,
+    "live_studio_mutated": false,
+    "note": "Recipe replay is explicit and refuses modified art/effects. Normal export uses saved layers."
+  }
 }

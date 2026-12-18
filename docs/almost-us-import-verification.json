@@ -1,0 +1,718 @@
+{
+  "completed_at": "2026-10-12T20:45:20.2670438+05:30",
+  "status": "complete-local-not-published",
+  "import_manifest_sha256": "9361a0952337b0421918560320fdb591caf66acc35e69b00d82bba2f1a33b58b",
+  "artifacts": {
+    "old_files_changed": [
+      "README.md",
+      "STRUDEL/README.md",
+      "STRUDEL/index.html",
+      "scripts/encode-site-audio.mjs",
+      "scripts/prepare-site-assets.mjs",
+      "site/src/main.ts",
+      "site/src/styles.css",
+      "site/src/three-scenes.ts",
+      "tools/build_library.py",
+      "tools/export_audio.mjs"
+    ],
+    "old_files_preserved": 350,
+    "legacy_wavs_preserved": 14,
+    "imported_music_and_sources_preserved": 13,
+    "imported_master_covers_and_blends_preserved": 13,
+    "image_contracts_verified": 117,
+    "circular_text_rim_and_cassette_guard_checks": 13
+  },
+  "browser": {
+    "songs": [
+      {
+        "title": "Finding a Home in You",
+        "src": "http://127.0.0.1:4187/SubwooferLullabies/audio/almost-us-01-finding-a-home-in-you.mp3",
+        "duration": 168.024,
+        "advanced": true,
+        "end": 167.624
+      },
+      {
+        "title": "A Little Too Often",
+        "src": "http://127.0.0.1:4187/SubwooferLullabies/audio/almost-us-02-a-little-too-often.mp3",
+        "duration": 174.024,
+        "advanced": true,
+        "end": 173.624
+      },
+      {
+        "title": "She Likes Me Too",
+        "src": "http://127.0.0.1:4187/SubwooferLullabies/audio/almost-us-03-she-likes-me-too.mp3",
+        "duration": 180.024,
+        "advanced": true,
+        "end": 179.624
+      },
+      {
+        "title": "Until Morning",
+        "src": "http://127.0.0.1:4187/SubwooferLullabies/audio/almost-us-04-until-morning.mp3",
+        "duration": 204.024,
+        "advanced": true,
+        "end": 203.624
+      },
+      {
+        "title": "Tell Me Everything",
+        "src": "http://127.0.0.1:4187/SubwooferLullabies/audio/almost-us-05-tell-me-everything.mp3",
+        "duration": 184.032,
+        "advanced": true,
+        "end": 183.632
+      },
+      {
+        "title": "This Is Getting Serious",
+        "src": "http://127.0.0.1:4187/SubwooferLullabies/audio/almost-us-06-this-is-getting-serious.mp3",
+        "duration": 180.024,
+        "advanced": true,
+        "end": 179.624
+      },
+      {
+        "title": "I Think I'm Falling",
+        "src": "http://127.0.0.1:4187/SubwooferLullabies/audio/almost-us-07-i-think-i-m-falling.mp3",
+        "duration": 192.024,
+        "advanced": true,
+        "end": 191.624
+      },
+      {
+        "title": "The Questions",
+        "src": "http://127.0.0.1:4187/SubwooferLullabies/audio/almost-us-08-the-questions.mp3",
+        "duration": 168.024,
+        "advanced": true,
+        "end": 167.624
+      },
+      {
+        "title": "What If",
+        "src": "http://127.0.0.1:4187/SubwooferLullabies/audio/almost-us-09-what-if.mp3",
+        "duration": 174.024,
+        "advanced": true,
+        "end": 173.624
+      },
+      {
+        "title": "The Answer",
+        "src": "http://127.0.0.1:4187/SubwooferLullabies/audio/almost-us-10-the-answer.mp3",
+        "duration": 156.024,
+        "advanced": true,
+        "end": 155.624
+      },
+      {
+        "title": "Almost Us",
+        "src": "http://127.0.0.1:4187/SubwooferLullabies/audio/almost-us-11-almost-us.mp3",
+        "duration": 204.024,
+        "advanced": true,
+        "end": 203.624
+      },
+      {
+        "title": "Don't Look For Me",
+        "src": "http://127.0.0.1:4187/SubwooferLullabies/audio/almost-us-12-don-t-look-for-me.mp3",
+        "duration": 162.024,
+        "advanced": true,
+        "end": 161.624
+      },
+      {
+        "title": "Alone, But Not Empty",
+        "src": "http://127.0.0.1:4187/SubwooferLullabies/audio/almost-us-13-alone-but-not-empty.mp3",
+        "duration": 198.024,
+        "advanced": true,
+        "end": 197.624
+      }
+    ],
+    "images": [
+      {
+        "title": "Finding a Home in You",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "Finding a Home in You",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "Finding a Home in You",
+        "field": "cassette_back",
+        "dimensions": [
+          1510,
+          890
+        ]
+      },
+      {
+        "title": "A Little Too Often",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "A Little Too Often",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "A Little Too Often",
+        "field": "cassette_back",
+        "dimensions": [
+          1510,
+          890
+        ]
+      },
+      {
+        "title": "She Likes Me Too",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "She Likes Me Too",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "She Likes Me Too",
+        "field": "cassette_back",
+        "dimensions": [
+          1510,
+          890
+        ]
+      },
+      {
+        "title": "Until Morning",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "Until Morning",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "Until Morning",
+        "field": "cassette_back",
+        "dimensions": [
+          1510,
+          890
+        ]
+      },
+      {
+        "title": "Tell Me Everything",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "Tell Me Everything",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "Tell Me Everything",
+        "field": "cassette_back",
+        "dimensions": [
+          1510,
+          890
+        ]
+      },
+      {
+        "title": "This Is Getting Serious",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "This Is Getting Serious",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "This Is Getting Serious",
+        "field": "cassette_back",
+        "dimensions": [
+          1510,
+          890
+        ]
+      },
+      {
+        "title": "I Think I'm Falling",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "I Think I'm Falling",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "I Think I'm Falling",
+        "field": "cassette_back",
+        "dimensions": [
+          1510,
+          890
+        ]
+      },
+      {
+        "title": "The Questions",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "The Questions",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "The Questions",
+        "field": "cassette_back",
+        "dimensions": [
+          1510,
+          890
+        ]
+      },
+      {
+        "title": "What If",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "What If",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "What If",
+        "field": "cassette_back",
+        "dimensions": [
+          1510,
+          890
+        ]
+      },
+      {
+        "title": "The Answer",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "The Answer",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "The Answer",
+        "field": "cassette_back",
+        "dimensions": [
+          1510,
+          890
+        ]
+      },
+      {
+        "title": "Almost Us",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "Almost Us",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "Almost Us",
+        "field": "cassette_back",
+        "dimensions": [
+          1510,
+          890
+        ]
+      },
+      {
+        "title": "Don't Look For Me",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "Don't Look For Me",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "Don't Look For Me",
+        "field": "cassette_back",
+        "dimensions": [
+          1510,
+          890
+        ]
+      },
+      {
+        "title": "Alone, But Not Empty",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "Alone, But Not Empty",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "Alone, But Not Empty",
+        "field": "cassette_back",
+        "dimensions": [
+          1510,
+          890
+        ]
+      },
+      {
+        "title": "Almost Us",
+        "field": "cover",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "title": "Almost Us",
+        "field": "cover_circle",
+        "dimensions": [
+          2048,
+          2048
+        ]
+      }
+    ],
+    "layouts": [
+      {
+        "width": 1440,
+        "document": 1425,
+        "cards": 13,
+        "columns": "265.438px 265.438px 265.453px",
+        "lastTitle": "Alone, But Not Empty",
+        "titles": [
+          {
+            "text": "Finding a Home in You",
+            "whiteSpace": "normal",
+            "width": 151,
+            "contentWidth": 151
+          },
+          {
+            "text": "A Little Too Often",
+            "whiteSpace": "normal",
+            "width": 151,
+            "contentWidth": 151
+          },
+          {
+            "text": "She Likes Me Too",
+            "whiteSpace": "normal",
+            "width": 151,
+            "contentWidth": 151
+          },
+          {
+            "text": "Until Morning",
+            "whiteSpace": "normal",
+            "width": 151,
+            "contentWidth": 151
+          },
+          {
+            "text": "Tell Me Everything",
+            "whiteSpace": "normal",
+            "width": 151,
+            "contentWidth": 151
+          },
+          {
+            "text": "This Is Getting Serious",
+            "whiteSpace": "normal",
+            "width": 151,
+            "contentWidth": 151
+          },
+          {
+            "text": "I Think I'm Falling",
+            "whiteSpace": "normal",
+            "width": 151,
+            "contentWidth": 151
+          },
+          {
+            "text": "The Questions",
+            "whiteSpace": "normal",
+            "width": 151,
+            "contentWidth": 151
+          },
+          {
+            "text": "What If",
+            "whiteSpace": "normal",
+            "width": 151,
+            "contentWidth": 151
+          },
+          {
+            "text": "The Answer",
+            "whiteSpace": "normal",
+            "width": 151,
+            "contentWidth": 151
+          },
+          {
+            "text": "Almost Us",
+            "whiteSpace": "normal",
+            "width": 151,
+            "contentWidth": 151
+          },
+          {
+            "text": "Don't Look For Me",
+            "whiteSpace": "normal",
+            "width": 151,
+            "contentWidth": 151
+          },
+          {
+            "text": "Alone, But Not Empty",
+            "whiteSpace": "normal",
+            "width": 151,
+            "contentWidth": 151
+          }
+        ]
+      },
+      {
+        "width": 390,
+        "document": 390,
+        "cards": 13,
+        "columns": "95.3281px 95.3281px 95.3438px",
+        "lastTitle": "Alone, But Not Empty",
+        "titles": [
+          {
+            "text": "Finding a Home in You",
+            "whiteSpace": "normal",
+            "width": 95,
+            "contentWidth": 95
+          },
+          {
+            "text": "A Little Too Often",
+            "whiteSpace": "normal",
+            "width": 95,
+            "contentWidth": 95
+          },
+          {
+            "text": "She Likes Me Too",
+            "whiteSpace": "normal",
+            "width": 95,
+            "contentWidth": 95
+          },
+          {
+            "text": "Until Morning",
+            "whiteSpace": "normal",
+            "width": 95,
+            "contentWidth": 95
+          },
+          {
+            "text": "Tell Me Everything",
+            "whiteSpace": "normal",
+            "width": 95,
+            "contentWidth": 95
+          },
+          {
+            "text": "This Is Getting Serious",
+            "whiteSpace": "normal",
+            "width": 95,
+            "contentWidth": 95
+          },
+          {
+            "text": "I Think I'm Falling",
+            "whiteSpace": "normal",
+            "width": 95,
+            "contentWidth": 95
+          },
+          {
+            "text": "The Questions",
+            "whiteSpace": "normal",
+            "width": 95,
+            "contentWidth": 95
+          },
+          {
+            "text": "What If",
+            "whiteSpace": "normal",
+            "width": 95,
+            "contentWidth": 95
+          },
+          {
+            "text": "The Answer",
+            "whiteSpace": "normal",
+            "width": 95,
+            "contentWidth": 95
+          },
+          {
+            "text": "Almost Us",
+            "whiteSpace": "normal",
+            "width": 95,
+            "contentWidth": 95
+          },
+          {
+            "text": "Don't Look For Me",
+            "whiteSpace": "normal",
+            "width": 95,
+            "contentWidth": 95
+          },
+          {
+            "text": "Alone, But Not Empty",
+            "whiteSpace": "normal",
+            "width": 95,
+            "contentWidth": 95
+          }
+        ]
+      }
+    ],
+    "actual_listening": false,
+    "root_cards": [
+      "YeetThatGlowStick",
+      "Almost Us",
+      "serenity",
+      "euphoria"
+    ],
+    "legacy_playback": {
+      "status": "playing / anticipation",
+      "duration": 125.256
+    },
+    "wavs": [
+      {
+        "title": "Finding a Home in You",
+        "duration": 168,
+        "advanced": true
+      },
+      {
+        "title": "A Little Too Often",
+        "duration": 174,
+        "advanced": true
+      },
+      {
+        "title": "She Likes Me Too",
+        "duration": 180,
+        "advanced": true
+      },
+      {
+        "title": "Until Morning",
+        "duration": 204,
+        "advanced": true
+      },
+      {
+        "title": "Tell Me Everything",
+        "duration": 184,
+        "advanced": true
+      },
+      {
+        "title": "This Is Getting Serious",
+        "duration": 180,
+        "advanced": true
+      },
+      {
+        "title": "I Think I'm Falling",
+        "duration": 192,
+        "advanced": true
+      },
+      {
+        "title": "The Questions",
+        "duration": 168,
+        "advanced": true
+      },
+      {
+        "title": "What If",
+        "duration": 174,
+        "advanced": true
+      },
+      {
+        "title": "The Answer",
+        "duration": 156,
+        "advanced": true
+      },
+      {
+        "title": "Almost Us",
+        "duration": 204,
+        "advanced": true
+      },
+      {
+        "title": "Don't Look For Me",
+        "duration": 162,
+        "advanced": true
+      },
+      {
+        "title": "Alone, But Not Empty",
+        "duration": 198,
+        "advanced": true
+      }
+    ],
+    "offline_player": {
+      "wav": "file:///C:/devdesk/homedesk/SubwooferLullabies/AUDIO/Almost%20Us/07%20-%20I%20Think%20I%27m%20Falling.wav",
+      "cover": "file:///C:/devdesk/homedesk/SubwooferLullabies/STRUDEL/Almost%20Us/07%20-%20I%20Think%20I'm%20Falling/cover.jpg"
+    },
+    "unrelated_http_errors": [
+      {
+        "url": "http://127.0.0.1:4187/favicon.ico",
+        "status": 404
+      }
+    ],
+    "completed_at": "2026-10-12T15:13:28.043Z"
+  },
+  "source_retained": "C:\\devdesk\\homedesk\\SongsWorkspace\\Almost Us",
+  "temporary_preview_stopped": true,
+  "evidence": "docs/assets/almost-us"
+}

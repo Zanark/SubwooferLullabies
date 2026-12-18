@@ -13,25 +13,26 @@
   "font_policy": "https://github.com/microsoft/cascadia-code/blob/main/LICENSE",
   "title_size": 152,
   "title_xy": [
-    124,
-    1690
+    128,
+    1688
   ],
   "title_color": "#f3efe2",
   "wordmark": "subwoofer lullabies",
   "wordmark_xy": [
-    130,
-    119
+    128,
+    120
   ],
-  "wordmark_size": 32,
-  "tracking": 5,
+  "wordmark_size": 48,
+  "tracking": 0,
   "caption": "original game soundtrack",
   "caption_xy": [
-    131,
-    1890
+    128,
+    1888
   ],
-  "caption_size": 25,
+  "caption_size": 40,
   "accent": "#87e9cf",
   "image_source": "YeetThatGlowStick.spritecanvas.json",
   "album_title": "YeetThatGlowStick",
-  "number_meaning": "track count"
+  "number_meaning": "track count",
+  "caption_tracking": 0
 }

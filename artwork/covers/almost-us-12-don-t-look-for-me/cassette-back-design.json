@@ -1,0 +1,33 @@
+{
+  "title": "Don't Look For Me",
+  "size": [
+    3020,
+    1780
+  ],
+  "export": [
+    1510,
+    890
+  ],
+  "layout": "Complete native scene in a feathered central vignette; newly composed tonal atmosphere. No stretch or square center-crop.",
+  "scene_bounds_export": [
+    545,
+    177.5,
+    965,
+    597.5
+  ],
+  "reel_centers_export": [
+    [
+      295,
+      555
+    ],
+    [
+      1215,
+      555
+    ]
+  ],
+  "reel_guard_radius": 240,
+  "typography": "Upper band; no title or focal vignette enters the reel guards or lower mechanism.",
+  "source_scene_sha256": "185de68be19fb5c5e7a5d3fcf5fd7632bbfedf755b7d5506d16722613c87caa6",
+  "holes": false,
+  "people": false
+}

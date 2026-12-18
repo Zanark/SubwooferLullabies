@@ -1,9 +1,9 @@
 # dismay - upload and copyright risk note
 
 **Reviewed:** 2026-09-24  
-**Track:** Opening cinematic / formerly *A Very Bad Shortcut*  
+**Track:** Opening cinematic / album arrangement / formerly *A Very Bad Shortcut*  
 **Source file:** `dismay.strudel`  
-**Source SHA-256:** `154a0b76522a6ca06052f676dedabdba2c930bc4f6fd600585ea1b446af5e147`
+**Source SHA-256:** `173e9869038880d6a6724ea3ba22def66d3dca5634e6651f82add5cb48107d80`
 
 An ordinary walk breaks into shock, disorientation and fragile survival.
 

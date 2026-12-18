@@ -3,7 +3,7 @@
 **Reviewed:** 2026-09-24  
 **Track:** Main menu / formerly *Under the Grates: Waiting at the Door*  
 **Source file:** `anticipation.strudel`  
-**Source SHA-256:** `77f84bc58ad727322e67823fa7e7437397676ec805f27992e58b7011726d82cf`
+**Source SHA-256:** `a4ef7da215c7b720a49d5822e9fef8d27ed4230d3631664d15d6ff6ea1764446`
 
 Blim's suspended curiosity before entering the unknown.
 

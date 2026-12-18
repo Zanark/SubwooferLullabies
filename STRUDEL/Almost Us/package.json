@@ -1,0 +1,25 @@
+{
+  "name": "almost-us",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "samples": "python tools/make_samples.py",
+    "compose": "node tools/compile.mjs",
+    "dev": "vite --host 127.0.0.1 --port 4179 --strictPort",
+    "build": "node tools/package.mjs",
+    "render": "node tools/render.mjs",
+    "encode": "node tools/encode.mjs",
+    "test": "node --test tools/score.test.mjs tools/audio_browser.test.mjs && python tools/acoustic_bank_test.py",
+    "audit": "python tools/audit_audio.py"
+  },
+  "dependencies": {
+    "@strudel/core": "1.2.6",
+    "@strudel/webaudio": "1.3.0",
+    "superdough": "1.3.0"
+  },
+  "devDependencies": {
+    "lamejs": "1.2.1",
+    "vite": "8.3.0"
+  }
+}

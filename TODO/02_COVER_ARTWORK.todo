@@ -1,0 +1,29 @@
+Cover artwork system and YeetThatGlowStick album
+Workstream-ID: sl-02
+GitHub-Issue: https://github.com/Zanark/SubwooferLullabies/issues/2
+
+Status: DONE
+Milestone: Cohesive track and album artwork
+Dependencies: 01_MUSIC_CATALOGUE.todo
+Purpose: Give the original catalogue a consistent visual identity and package selected tracks as YeetThatGlowStick.
+
+Tasks:
+- [x] Redesign track covers into a coherent visual system.
+- [x] Create and document the YeetThatGlowStick album grouping.
+- [x] Keep artwork addressable by track and album metadata.
+- [x] Preserve source artwork separately from website-specific cassette formats.
+
+Acceptance criteria:
+- Tracks expose consistent cover art through catalogue metadata.
+- YeetThatGlowStick has a defined album identity and ordered membership.
+- Later website views can render album and song covers without hard-coded duplication.
+
+Completion evidence:
+- Commit `9cf3980` contains the redesigned cover system and collection documentation.
+- Commit `3746a85` adds the YeetThatGlowStick album.
+- Artwork directories and current catalogue metadata preserve the album/track association.
+- This workstream history was backfilled from commits; no historical GitHub metadata is claimed.
+
+Completion log:
+- 2026-09-25: Redesigned track covers completed.
+- 2026-09-26: YeetThatGlowStick album grouping completed.

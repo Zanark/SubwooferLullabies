@@ -3,11 +3,60 @@
   "baseline_revision": 3,
   "handoff_sha256": "5cb5aab8cfea938caed4423945c97dbc56aadf4b3797baeac340b4a4f227d3d2",
   "recipe": "../../../tools/pixel_cover_scenes.py",
-  "recipe_sha256": "b0a2ffd324f9899034efd1ccbff9cc1d94cf7f9349618e55ab12ed62c4a192e8",
+  "recipe_sha256": "aaecfc5dbb58611dead252fb2ab4073abe9bd1a77d3b8a86f24fdc1249501794",
   "native_pixels": [
     256,
     256
   ],
-  "editable_cells": 458752,
-  "live_studio_mutated": false
+  "editable_cells": 589824,
+  "live_studio_mutated": false,
+  "revision_note": "Dithered continuous-color illumination; corrected object support, perspective, physical contacts and light/reflection placement. Preserved project/layer/frame identity and separate typography.",
+  "previous_source_sha256": "6a01cfa32207c393c557e91b1832e1af7fc63234b7de575f0b316fee611be91a",
+  "surface_texture": {
+    "recipe": "../../../tools/cover_texture.py",
+    "recipe_sha256": "80d8a3cb9bbaac81c4eb20af15baadd063ffe540d8cb4204475f781b6b7b461d",
+    "configuration": "texture.json",
+    "configuration_sha256": "3ebf27fbc2b6999c991d5d290b75c7f660a498dfc3e67f5db69d2c70c073d09d",
+    "base_content_sha256": "33589bda634b85b13a727a9e1521b92212c2462f21f9b1e0921ec3f6fb22c0f3",
+    "generated_layers_sha256": {
+      "texture-dither": "7937c8238f87962be868d9365b4e55c6266d6820f93f29169a9a3ed274b71080",
+      "texture-hatching": "ef249f030560722beb3e4c2bd55f86d3ef8371db774cd2b0493af10ede7ba2af"
+    },
+    "material_regions": [
+      {
+        "material": "recessed wall bricks",
+        "eligible": 12810,
+        "hatch_cells": 1612,
+        "dither_cells": 1662
+      },
+      {
+        "material": "left stone plinth",
+        "eligible": 960,
+        "hatch_cells": 114,
+        "dither_cells": 210
+      },
+      {
+        "material": "right stone plinth",
+        "eligible": 1134,
+        "hatch_cells": 155,
+        "dither_cells": 244
+      },
+      {
+        "material": "left case side",
+        "eligible": 815,
+        "hatch_cells": 116,
+        "dither_cells": 155
+      },
+      {
+        "material": "right case side",
+        "eligible": 633,
+        "hatch_cells": 60,
+        "dither_cells": 146
+      }
+    ],
+    "original_art_layers_unchanged": true,
+    "typography_unchanged": true,
+    "live_studio_mutated": false,
+    "note": "Recipe replay is explicit and refuses modified art/effects. Normal export uses saved layers."
+  }
 }

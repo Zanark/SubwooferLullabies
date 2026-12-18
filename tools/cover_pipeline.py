@@ -15,6 +15,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 from pixel_cover_scenes import render_pixel_scene
 from library_layout import bundle_path, location, validate_albums
+from cover_texture import render_smooth_source, texture_source_hashes
 
 ROOT = Path(__file__).resolve().parent.parent
 ART = ROOT / "artwork" / "covers"
@@ -67,19 +68,30 @@ def typography_design(song, number):
         "version": 1, "title": song["title"], "number": number,
         "medium": song["cover_medium"], "width": 2048, "height": 2048,
         **typography_fonts(song["cover_medium"]),
-        "title_size": 152, "title_xy": [124, 1690], "title_color": "#f3efe2",
-        "wordmark": "subwoofer lullabies", "wordmark_xy": [130, 119], "wordmark_size": 32,
-        "tracking": 5, "caption": song["caption"].lower(), "caption_xy": [131, 1890],
-        "caption_size": 25, "accent": f"#{song['palette'][2]}",
+        "title_size": 152, "title_xy": [128, 1688], "title_color": "#f3efe2",
+        "wordmark": "subwoofer lullabies", "wordmark_xy": [128, 120], "wordmark_size": 48,
+        "tracking": 0, "caption": song["caption"].lower(), "caption_xy": [128, 1888],
+        "caption_size": 40, "caption_tracking": 0, "accent": f"#{song['palette'][2]}",
         "image_source": f"{song['title']}.spritecanvas.json" if song["cover_medium"] == "pixel" else "scene.png",
     }
 
 
+def text_baseline(font, text, top):
+    return top - font.getbbox(text, anchor="ls")[1]
+
+
 def tracked(draw, xy, text, font, color, spacing):
     x, y = xy
-    for char in text:
-        draw.text((x, y), char, font=font, fill=color, anchor="lt")
-        x += draw.textlength(char, font=font) + spacing
+    # One line shares one baseline; per-glyph ink-top anchoring raises short letters.
+    baseline = text_baseline(font, text, y)
+    if spacing == 0:
+        draw.text((x, baseline), text, font=font, fill=color, anchor="ls")
+        return x + draw.textlength(text, font=font)
+    for index, char in enumerate(text):
+        if index:
+            x += spacing
+        draw.text((x, baseline), char, font=font, fill=color, anchor="ls")
+        x += draw.textlength(char, font=font)
     return x
 
 
@@ -119,9 +131,15 @@ def compose(scene, design):
     right = tracked(d, design["wordmark_xy"], design["wordmark"], small, "#e2e9df", design["tracking"])
     if right > 1700:
         raise ValueError("Wordmark overlaps the collection index.")
-    d.text((1915, 119), f"{design['number']:02d}", font=small, fill=design["title_color"], anchor="rt")
-    d.line((130, 1644, 218, 1644), fill=design["accent"], width=3)
-    tracked(d, design["caption_xy"], design["caption"], caption, "#b9c9c3", 4)
+    baseline = text_baseline(small, design["wordmark"], design["wordmark_xy"][1])
+    d.text((1920, baseline), f"{design['number']:02d}", font=small,
+           fill=design["title_color"], anchor="rs")
+    d.line((128, 1644, 216, 1644), fill=design["accent"], width=4)
+    right = tracked(d, design["caption_xy"], design["caption"], caption,
+                    "#b9c9c3", design.get("caption_tracking", 4))
+    height = caption.getbbox(design["caption"], anchor="lt")[3]
+    if right > 1920 or design["caption_xy"][1] + height > 1960:
+        raise ValueError(f"{title}: caption exceeds its safe area.")
     return image
 
 
@@ -133,6 +151,8 @@ def draw_sources(songs, selected, handoff_path, redraw):
         folder = ART / song["title"]
         if folder.exists() and not redraw:
             raise FileExistsError(f"{folder}: --redraw explicitly replaces authored sources.")
+        if (folder / "texture.json").exists():
+            raise FileExistsError(f"{folder}: archive the textured source folder before a deliberate scene redraw.")
         if song["cover_medium"] == "pixel" and baseline is None:
             raise ValueError("--handoff is required to draw new SpriteCanvas sources.")
     if baseline:
@@ -215,6 +235,8 @@ def export(songs, selected, studio, check):
         design = read_json(folder / "design.json")
         if design["title"] != title or design["medium"] != song["cover_medium"]:
             raise ValueError(f"{title}: design does not match the catalog.")
+        if song["cover_medium"] != "pixel" and (folder / "texture.json").exists():
+            render_smooth_source(folder, check)
         with Image.open(folder / "scene.png") as scene:
             cover = compose(scene, design)
         products = {
@@ -229,6 +251,9 @@ def export(songs, selected, studio, check):
             "provenance_sha256": digest(folder / "provenance.json"),
             "export_sha256": hashlib.sha256(products["cover.png"]).hexdigest(),
         }
+        texture_sources = texture_source_hashes(folder)
+        if texture_sources:
+            record["texture_sources_sha256"] = texture_sources
         if check and record != records.get(title):
             raise ValueError(f"{title}: stale manifest, re-export the edited sources.")
         for name, data in products.items():
@@ -239,6 +264,8 @@ def export(songs, selected, studio, check):
             else:
                 destination.write_bytes(data)
         records[title] = record
+        from circular_covers import export_circle
+        export_circle(folder, check=check)
     ordered = [records[s["title"]] for s in songs if s["title"] in records]
     manifest = {"producer": "subwooferlullabies-genre-covers-v2", "description": DESCRIPTION, "songs": ordered}
     if not check:
@@ -249,7 +276,7 @@ def export(songs, selected, studio, check):
 
 
 def install(songs, manifest):
-    from build_library import album_sources, rights_note, verify, write_collection_pages
+    from build_library import album_sources, duration, rights_note, verify, write_collection_pages
     if len(manifest["songs"]) != len(songs):
         raise ValueError("All fourteen covers must be exported before installation.")
     output = ROOT / "STRUDEL"
@@ -282,6 +309,9 @@ def install(songs, manifest):
                 raise NotADirectoryError(target.parent)
         if digest(folder / f"{old['title']}.strudel") != old["source_sha256"]:
             raise ValueError(f"{title}: score changed independently.")
+        canonical_score = ROOT / "tools" / "sources" / song["source"]
+        if canonical_score.exists() and digest(canonical_score) != old["source_sha256"]:
+            raise ValueError(f"{title}: install the revised music before updating artwork metadata.")
         if digest(folder / "cover.png") != old["cover_sha256"]:
             raise ValueError(f"{title}: installed artwork changed independently.")
         if digest(ART / title / "cover.png") != records[title]["export_sha256"]:
@@ -306,7 +336,8 @@ def install(songs, manifest):
         shutil.copyfile(ART / title / "cover.png", folder / "cover.png")
         (folder / "RIGHTS.md").write_text(
             rights_note(song, old["source_sha256"], research), encoding="utf-8", newline="\n")
-        updated.append({**old, **song, **location(song), "cover_sha256": records[title]["export_sha256"],
+        updated.append({**old, **song, **location(song), "duration_seconds": round(duration(song), 6),
+                        "cover_sha256": records[title]["export_sha256"],
                         "cover_source": f"..\\artwork\\covers\\{title}\\{records[title]['source']}",
                         "cover_design": f"..\\artwork\\covers\\{title}\\design.json"})
     current["songs"] = updated

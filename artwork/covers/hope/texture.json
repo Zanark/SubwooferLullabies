@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "title": "hope",
+  "medium": "pixel",
+  "light": [
+    129,
+    49,
+    193
+  ],
+  "layers": [
+    "texture-dither",
+    "texture-hatching"
+  ],
+  "regions": [
+    {
+      "name": "root chamber stone",
+      "layer": "architecture",
+      "shape": {
+        "arches": [
+          [
+            130,
+            101,
+            112,
+            88,
+            12,
+            224
+          ],
+          [
+            130,
+            104,
+            88,
+            77,
+            9,
+            224
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "curve",
+        "center": [
+          130,
+          104
+        ],
+        "radii": [
+          110,
+          87
+        ]
+      },
+      "strength": 0.9,
+      "spacing": 5
+    },
+    {
+      "name": "shaded soil shoulder",
+      "layer": "foreground",
+      "shape": {
+        "polygon": [
+          [
+            6,
+            229
+          ],
+          [
+            73,
+            206
+          ],
+          [
+            108,
+            220
+          ],
+          [
+            177,
+            209
+          ],
+          [
+            249,
+            199
+          ],
+          [
+            252,
+            231
+          ],
+          [
+            6,
+            248
+          ]
+        ]
+      },
+      "mapping": {
+        "kind": "plane",
+        "slope": -0.2
+      },
+      "strength": 0.65,
+      "spacing": 8
+    }
+  ],
+  "protection": "Original layers, opaque occluders, water, highlight cores, joints and silhouettes.",
+  "hatch_strength": 1.0,
+  "dither_strength": 1.0
+}

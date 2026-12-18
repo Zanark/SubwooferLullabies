@@ -4,19 +4,68 @@
   "handoff_sha256": "5cb5aab8cfea938caed4423945c97dbc56aadf4b3797baeac340b4a4f227d3d2",
   "baseline": "Protected blank saved handoff; original handoff kept unchanged.",
   "recipe": "../../../tools/album_cover.py",
-  "recipe_sha256": "41062356bcdf182f8bb81b9e05ee1f919d22fbd6fd1ff2afeb4a16256ed2c1bc",
+  "recipe_sha256": "79e65a3837d44a1f25d6bdde3c91407800ce78e2de5506ea6c26dee748a790d0",
   "drawing_helpers": "../../../tools/pixel_cover_scenes.py",
-  "drawing_helpers_sha256": "f7e3a5785ab4bba07c6c6ecf85e80c837bd562b1ca171112a1a2c21aac75b1ea",
+  "drawing_helpers_sha256": "aaecfc5dbb58611dead252fb2ab4073abe9bd1a77d3b8a86f24fdc1249501794",
   "native_pixels": [
     256,
     256
   ],
-  "editable_cells": 458752,
+  "editable_cells": 589824,
   "frames": 1,
-  "working_palette_swatches": 53,
+  "working_palette_swatches": 48,
   "original_composition": true,
   "external_images": [],
   "live_studio_mutated": false,
   "proposal_submitted": false,
-  "font_binaries_distributed": false
+  "font_binaries_distributed": false,
+  "revision_note": "Dithered continuous-color illumination; corrected object support, perspective, physical contacts and light/reflection placement. Preserved project/layer/frame identity and separate typography.",
+  "previous_source_sha256": "ecc83d43e94bcc6a1658cf3e4935f3e80de89c8c26fddce238cdc0d5631d52c1",
+  "surface_texture": {
+    "recipe": "../../../tools/cover_texture.py",
+    "recipe_sha256": "80d8a3cb9bbaac81c4eb20af15baadd063ffe540d8cb4204475f781b6b7b461d",
+    "configuration": "texture.json",
+    "configuration_sha256": "894e156a3b8cd15f1da3db1cec435621d038e056a7da69ed3a123b8940515fd1",
+    "base_content_sha256": "02b0f7bcfb0109f9bdb4b11631d2d44d52095b86e953c8ef2ec60de84ff1c973",
+    "generated_layers_sha256": {
+      "texture-dither": "ee432aef82fc23ff4ecd78f7f400f9ed27c42b491eabab7bbfd5bc896a51baa4",
+      "texture-hatching": "16586665c251beff074a7b75768113a42062c71a71b50ad978b147f657c40950"
+    },
+    "material_regions": [
+      {
+        "material": "left curved cistern panels",
+        "eligible": 4609,
+        "hatch_cells": 476,
+        "dither_cells": 882
+      },
+      {
+        "material": "right curved cistern panels",
+        "eligible": 4206,
+        "hatch_cells": 421,
+        "dither_cells": 879
+      },
+      {
+        "material": "outer service pipe axial wear",
+        "eligible": 330,
+        "hatch_cells": 29,
+        "dither_cells": 40
+      },
+      {
+        "material": "stair shaded risers",
+        "eligible": 713,
+        "hatch_cells": 118,
+        "dither_cells": 127
+      },
+      {
+        "material": "broken foreground stone",
+        "eligible": 702,
+        "hatch_cells": 103,
+        "dither_cells": 69
+      }
+    ],
+    "original_art_layers_unchanged": true,
+    "typography_unchanged": true,
+    "live_studio_mutated": false,
+    "note": "Recipe replay is explicit and refuses modified art/effects. Normal export uses saved layers."
+  }
 }

@@ -1,0 +1,967 @@
+{
+  "revision": "distinct-identities-20261001",
+  "source": "C:\\devdesk\\homedesk\\SongsWorkspace\\Almost Us\\production\\work\\distinct-identities-20261001",
+  "destination": "C:\\devdesk\\homedesk\\SongsWorkspace\\Almost Us",
+  "baseline": "C:\\devdesk\\homedesk\\SongsWorkspace\\Almost Us\\production\\drafts\\listener-cut-v2-before-distinctness-20261001",
+  "created": "2026-10-01T13:31:39.922Z",
+  "candidate_browser_sha256": "01dd691a914c9288ecfca875c3c936db535c120efd955599ddb9b59854dcb8ae",
+  "files": [
+    {
+      "file": "album.json",
+      "previous_sha256": "06ce1c25ab1c4b91c7213bc8273c64a55457d552f3be2085ccd6937f58dfc11a",
+      "new_sha256": "b87739da74dbe69fdc092485b44ad9093648e6a29bf69416e3b4d0cfa5757281"
+    },
+    {
+      "file": "index.html",
+      "previous_sha256": "4012337806931879eb005813bfc92d0679f3dfa2eeb3a3684f7864601f967385",
+      "new_sha256": "74ed21abcbe49226d44ba03a693d1be2741ab266f696c6029cdfc5daae302c20"
+    },
+    {
+      "file": "delivery-manifest.json",
+      "previous_sha256": "c62f6f15099049ee937e918789868f66407bee1a2522f22a8d6e10303dc98758",
+      "new_sha256": "1c0190f2fe6736b3b3fb56e8c402ad2793f880a4d6d226b8691987782a61f57f"
+    },
+    {
+      "file": "package.json",
+      "previous_sha256": "39513751f8ebb871f7d6809e8361598134d196bd1ff5d7e483d3b0edbec4ac03",
+      "new_sha256": "d769d74eb60f5c245bd88bfbd9663524628d58e38385b64e78624a55103ce8bb"
+    },
+    {
+      "file": "01 - Someone\\composition.mjs",
+      "previous_sha256": "3a47b6865bce530e6e3bf7bb2a7ed1f64a96cab81846a46b264d3978cfb6988a",
+      "new_sha256": "573904d09be6b75efa29dbb9a7ae9cd4af5a6bcb37fed23d6875a94bdf4729e6"
+    },
+    {
+      "file": "01 - Someone\\score.json",
+      "previous_sha256": "a269db3cd5ce2ae43ef0080d34e9cfba28ddcd610a9e5a459c42e38d0e032edb",
+      "new_sha256": "a947d4dd566e959abe3de60d047a2f6ea2b8a381ef6af99ffaf517e618bbfea7"
+    },
+    {
+      "file": "01 - Someone\\song.strudel",
+      "previous_sha256": "31920b4323e013d11b168b863d5b7f15a3aaa0616ff0a537e71bbf82812db301",
+      "new_sha256": "8e70556dab175408b457b2bb6cf8b14cc25d91a5c41f19be103f294cd77dbe8c"
+    },
+    {
+      "file": "01 - Someone\\production.html",
+      "previous_sha256": "ea45a390b7ff01aed43b9a4fd65d87b8cbd27d0b97fbc895297aedfb9bd3ef46",
+      "new_sha256": "aec1f98e3568cef2198770dc5bc5d9dcfda7c82285957d513bef9f8c7dd09302"
+    },
+    {
+      "file": "01 - Someone\\render-receipt.json",
+      "previous_sha256": "220c0d0e80616cdca8b46df36279f19651828c179e5c28fb8a8d862e6737dfb3",
+      "new_sha256": "d2af18855c9d99c06efe5c40c90a8c4dfedcec06e2604529bd04fef96838c96c"
+    },
+    {
+      "file": "01 - Someone\\mp3-receipt.json",
+      "previous_sha256": "a512728ca7ad1183a58c08c5a85f54226cceac0f2e647027bf39f1c565cbf54f",
+      "new_sha256": "f4160a30f1449014ef24ffbd835fa5200a8e06f73fd8381f4184cd2763c0d043"
+    },
+    {
+      "file": "01 - Someone\\01 - Someone.wav",
+      "previous_sha256": "d31fd49eab959b60d8c45e95cca6bfa7efd1ee276d3fb569b055099401cff23e",
+      "new_sha256": "6bc56e98f5c5b69dce1f1d3e986ffa956ea12488c4382fca9d184541879323d4"
+    },
+    {
+      "file": "01 - Someone\\01 - Someone.mp3",
+      "previous_sha256": "692547ca1ff0b76e763cafcb9de665effc0ceacbdceac99095a5ccb6cc8c0e20",
+      "new_sha256": "857690249b590e02669f202e38677b93e7041e0f38fe9c4bac0150785330c11d"
+    },
+    {
+      "file": "02 - A Little Too Often\\composition.mjs",
+      "previous_sha256": "2105694492344c410327050d8a6003164333c18b015bd0b38689bb4db2985f9d",
+      "new_sha256": "4c629bbb5d999257472d64837c14c8eafe19c05604a630bd5b41e01a9a6b0873"
+    },
+    {
+      "file": "02 - A Little Too Often\\score.json",
+      "previous_sha256": "b9d8aa9819acc8f52a423fe98a702a46c902329427987ddf984612b210e2d7f8",
+      "new_sha256": "1fbc047c850563ba39b43bc1c0a75935c179baf606534c5e7b56655b1c488cf9"
+    },
+    {
+      "file": "02 - A Little Too Often\\song.strudel",
+      "previous_sha256": "942717597295ecf6280a05692e6281174080c204942d05ce72d438e4aa96e934",
+      "new_sha256": "0afe5955287ee5ba6138897a236d0d658d7f4c52441aa05e310db928d5e4adf9"
+    },
+    {
+      "file": "02 - A Little Too Often\\production.html",
+      "previous_sha256": "45ac45db184e85040a51c5f6a854d3a523e93e179d2840c22a35855029c8291a",
+      "new_sha256": "c1a97b229df56a93e0b8fcc9d770243afb78167198272a86a0490b9b129bb46c"
+    },
+    {
+      "file": "02 - A Little Too Often\\render-receipt.json",
+      "previous_sha256": "a6f5ba9dc985800c3706a6dd8528094a2d0ea525dedeb4941b659c60ab085ad1",
+      "new_sha256": "fb88a32dfc4f53f617c8fcc2f0113055f247fc6d25441b568ec603a75104030e"
+    },
+    {
+      "file": "02 - A Little Too Often\\mp3-receipt.json",
+      "previous_sha256": "24e6506f8fd5849cf6edec273e65785ff3adecd3f44f59c213ec4e2dcec1988c",
+      "new_sha256": "da7490fd447a71f179bf295b401b5b203e834fcf7610314145faa4b1b9d7faf9"
+    },
+    {
+      "file": "02 - A Little Too Often\\02 - A Little Too Often.wav",
+      "previous_sha256": "7786bd05d8ca726241ca467713fdefecd028d9d90e153749cd39ec02f91dd6a8",
+      "new_sha256": "dfd2dc940e92689a95042941df18a6abec20bb54ad8d3cfdfb078501740cca69"
+    },
+    {
+      "file": "02 - A Little Too Often\\02 - A Little Too Often.mp3",
+      "previous_sha256": "8ed44c36ac9d9f60113fddc193bbad2b1720633f45d025aa15936434858038bf",
+      "new_sha256": "6833e948ad8869120b6ac9229f7c9d0014c08cab5ddf0cdf6bb07d709b7c78e1"
+    },
+    {
+      "file": "03 - She Likes Me Too\\composition.mjs",
+      "previous_sha256": "4547d40e505fe81592e27e86ce5b5633014a5632b81883d49a634ff39ee8c5cc",
+      "new_sha256": "b68c740f302c3ce99cb13ca9897cb4afdb7f5e5d2adbfcda108ead715688c49f"
+    },
+    {
+      "file": "03 - She Likes Me Too\\score.json",
+      "previous_sha256": "70c0526147804edde88f50710e29eaad49d7ae3a1eee6e3699c11fbe5ed69d7c",
+      "new_sha256": "50cea87b69f3fad035264a0036e9fc9414127a1c2fbd7bdb52f7b28900c3cc5e"
+    },
+    {
+      "file": "03 - She Likes Me Too\\song.strudel",
+      "previous_sha256": "c17ebf1d7e426a4acf99577c3f31a5516b82a74db6bfff53c0cb6515f7a97604",
+      "new_sha256": "8a38d5ee0f55d7927b983823c5aa13e73ea4060a6a29c3c1d0ec82785da1e16b"
+    },
+    {
+      "file": "03 - She Likes Me Too\\production.html",
+      "previous_sha256": "1044b8d01f8d45167944f537e46cb3e29c74e7763d18b57971f6ebc8c2a7e976",
+      "new_sha256": "97a7d821fb3264548f4c74620376cbe66f143edf14c23baa0ba52e40ebee4047"
+    },
+    {
+      "file": "03 - She Likes Me Too\\render-receipt.json",
+      "previous_sha256": "4f82263353c311f40e4f7c3426492027f3dd9d1a0c627c513625d0e6eaa7637c",
+      "new_sha256": "6472c51d1d7fcce2732d9f8f0beaa4d9725a49be5a6b4f66110221a8a7e49a7a"
+    },
+    {
+      "file": "03 - She Likes Me Too\\mp3-receipt.json",
+      "previous_sha256": "6c340d7e7242ebb6ca97ed303c918164a33e25ade941ebaa76fc172a06cc82b9",
+      "new_sha256": "6d8c511ca24264e6a87aa79ad9d40fafa115c9b2e1dd231ac2216ac534b87ed2"
+    },
+    {
+      "file": "03 - She Likes Me Too\\03 - She Likes Me Too.wav",
+      "previous_sha256": "34bfe4c39439dc86801c0f57fb55371bd7adecbadd0323343a36bc30bb5629ba",
+      "new_sha256": "746d2eede5b216c29e83f3970783e77c494994bf6d4391cc0b772fc52160d8e6"
+    },
+    {
+      "file": "03 - She Likes Me Too\\03 - She Likes Me Too.mp3",
+      "previous_sha256": "1c40d9414a2e0c59a2bf7ac29f273499f84040151e378eb201929e87352fac6d",
+      "new_sha256": "96f85d674a83c8f19db11b7db505e13ae29e1aca4beae3a82c08c4863c8b8af1"
+    },
+    {
+      "file": "04 - Until Morning\\composition.mjs",
+      "previous_sha256": "0a6414e758076d911f26379b1acf10d08e39aae9d68a2c02f9864153d3556a17",
+      "new_sha256": "3dc161ac448ab1f25cbbd28079fd818247d34565ecc68c25820e706c241a90f2"
+    },
+    {
+      "file": "04 - Until Morning\\score.json",
+      "previous_sha256": "d6a105cbcb009ccbb777a4c7644b149f9b7f0cdf3e80c33b007655c5c0de378d",
+      "new_sha256": "43df39aea9f7c290e0c514352dfdc387ecf4beafce3cff1e947d0e484a040921"
+    },
+    {
+      "file": "04 - Until Morning\\song.strudel",
+      "previous_sha256": "e9dec751460f512dab9d21621dc3551d3b7ffdecf2b6b2d9a296ba8c461fcc66",
+      "new_sha256": "ede99c6b5182c39182ee8330176c58d718e880b4dabfb931ed5d619cf6e1676e"
+    },
+    {
+      "file": "04 - Until Morning\\production.html",
+      "previous_sha256": "ef2c7e1883f00a74a0cb7dc6b1d0114286629454b2f43ba223a197d49aa43c32",
+      "new_sha256": "eb6dae50f183c4291aa4e92a572a0308ec960f07cb112620021d4106e8a170d6"
+    },
+    {
+      "file": "04 - Until Morning\\render-receipt.json",
+      "previous_sha256": "2d03ea49804d4afa77af1fde0858229975ce8488abf1b09e312fa96dfe41f0d9",
+      "new_sha256": "aa0afed783d123d6182d94a8b66f47ae3de6220f1a19034b36d7aa53418e5ab2"
+    },
+    {
+      "file": "04 - Until Morning\\mp3-receipt.json",
+      "previous_sha256": "b429b2d31ef1aac7929df0d93bdf940bcbebc7717824c4eb318169b34a56f88c",
+      "new_sha256": "677904d4bf5c806be0932f67ed053736a49e5abf98a2c92e8a1c0fc3e21b3ca6"
+    },
+    {
+      "file": "04 - Until Morning\\04 - Until Morning.wav",
+      "previous_sha256": "fa29414869101fd3e70bb0efe861dabc3ff72592654ccfd88d9eceb4c75f22ee",
+      "new_sha256": "0d7b3ed98aa08245bbe22393ffd1841a05f90bd8ec5b1fe525812d1d672b8585"
+    },
+    {
+      "file": "04 - Until Morning\\04 - Until Morning.mp3",
+      "previous_sha256": "6da3d6a8a980af1cd861b9f350490b6ede14e30f2b5d535fa8dfbef45f63e958",
+      "new_sha256": "fb72f18cd594286004a55946d60595d927b772ca7439580d824543bd71e8928d"
+    },
+    {
+      "file": "05 - Tell Me Everything\\composition.mjs",
+      "previous_sha256": "dae9ad0d46de5bee2d33a6a8deadce663a45b26f91ed41d677b28293ffc23975",
+      "new_sha256": "721c0be5a03eb2a0cfded7b16452a7c20cc6649fdb0f4d059d17531de52165d6"
+    },
+    {
+      "file": "05 - Tell Me Everything\\score.json",
+      "previous_sha256": "1d9f03e865684905be83e5d60c2cf3b9b6ec94f1e4823c1fa806f3f89005f054",
+      "new_sha256": "a0d8dac8e5f823c1fac44201e04c7bf90cfdd827df0e40824bc39895d036cb78"
+    },
+    {
+      "file": "05 - Tell Me Everything\\song.strudel",
+      "previous_sha256": "9489aea0448c2c7011e20fd2ac47f55e8b551fb8141e2d5c955a3f85de26003b",
+      "new_sha256": "b0cf3dd879f5e76ce13a55426a9e7aedf06e3a786ad70e64df5eb47cd8113640"
+    },
+    {
+      "file": "05 - Tell Me Everything\\production.html",
+      "previous_sha256": "5f7a24c556b8f44a4c760c10b0e9673e99c63ccf596aa1b0af0959d13ec329c2",
+      "new_sha256": "e1ab7efc0170257828b48a1c9e193494e2fbfa3a7e5ef41764f859bc3481c5d9"
+    },
+    {
+      "file": "05 - Tell Me Everything\\render-receipt.json",
+      "previous_sha256": "61dac7e02235ca7d5dd2fd6da480d5436e431e060cb38ffc3016e95159c41537",
+      "new_sha256": "178c65f2ca125dd1e78c317333d07e951194f1bc1efdff849601ab7ac4727878"
+    },
+    {
+      "file": "05 - Tell Me Everything\\mp3-receipt.json",
+      "previous_sha256": "babbd259cb5f8ed3718bd4a1308694d901485fc0a625c8295dd677ac4137017f",
+      "new_sha256": "d3c91b226a7a252c9379216ee28e1426c666d27aeeeeb23b54a92342a0d2ca50"
+    },
+    {
+      "file": "05 - Tell Me Everything\\05 - Tell Me Everything.wav",
+      "previous_sha256": "9a659601183ebb56564adff19c9171afebdaf241f46855bdc97d84899ec55d18",
+      "new_sha256": "f53d43000ceecef02a72785b49fd5666e4abc3a12775f4fed45726abd4c39310"
+    },
+    {
+      "file": "05 - Tell Me Everything\\05 - Tell Me Everything.mp3",
+      "previous_sha256": "c9d36fcbe5b693c7e0c47989ede931ff1d963e7a984af391e050ff28745748b5",
+      "new_sha256": "1c19e222355f501a480ce00f97caf1cb3628e53e884a370f9676293da7ef1101"
+    },
+    {
+      "file": "06 - This Is Getting Serious\\composition.mjs",
+      "previous_sha256": "c14bb59a6edf9bceec05d41a91fbed94034e3b408836dff9ec226b3e2fc315ea",
+      "new_sha256": "8f8254c49f975dcbe6ad3ee5d9902438cffc1ced6f25ff60f48eddc8bfaceeec"
+    },
+    {
+      "file": "06 - This Is Getting Serious\\score.json",
+      "previous_sha256": "b940eaf4ec4d4535dffbb931b27f5c0afdcb19efa9087add1ac391401bcdf101",
+      "new_sha256": "a5a31718a05e8e13730da7d78cc7c1a04ad7c1fba699ac18d00c2f5780ca3e13"
+    },
+    {
+      "file": "06 - This Is Getting Serious\\song.strudel",
+      "previous_sha256": "fdf57d432c437a71ca0ab8c8cc62b6f367fa80a13486c43ca44a2b85c8d271d2",
+      "new_sha256": "4041241802086945df042e4a6e8a16b97d8ad2da5ea7f086a4d101d4139987bd"
+    },
+    {
+      "file": "06 - This Is Getting Serious\\production.html",
+      "previous_sha256": "7af8c4b0743b529a01a2dfa99ff5b0f81a2e1fb97aad0d12daf3aede9e1ecf5a",
+      "new_sha256": "ec8ef61768580fefab80a9a119a4345709b0a010f8ecbc9f5947061fcc3341c1"
+    },
+    {
+      "file": "06 - This Is Getting Serious\\render-receipt.json",
+      "previous_sha256": "d698ecb2def3106750ba21ff4c38da3dbc4eceec04367f4568ec1a62d35b3bb4",
+      "new_sha256": "253544cb2d64cdd761c4e2c275e340af41e676724616e2651ff4ee313d863895"
+    },
+    {
+      "file": "06 - This Is Getting Serious\\mp3-receipt.json",
+      "previous_sha256": "48279d08a463846e32f1ccd81c8bd4063ae8efe8561305d2de176dd166294f4f",
+      "new_sha256": "3ace2969466c5fb7d62ed1b97dc2a24940692f04ed05565947350bd10ac65e93"
+    },
+    {
+      "file": "06 - This Is Getting Serious\\06 - This Is Getting Serious.wav",
+      "previous_sha256": "62786162b2fb12881233ffe2dfbd0ba24108a7a877b8baa4ef50c6011ef2995b",
+      "new_sha256": "7afbcd740df6cfcab4b3788c9a0a4c8bb075ab7a817ee2a948826ee140b563b0"
+    },
+    {
+      "file": "06 - This Is Getting Serious\\06 - This Is Getting Serious.mp3",
+      "previous_sha256": "f5f00147484062aabddc617d3e840630f3e8539606b515492bbf7902787bf33c",
+      "new_sha256": "d0a81f37cb6b39982823da181184506e413e7cbe69af5d6fc0e4e709c0ffe366"
+    },
+    {
+      "file": "07 - I Think I'm Falling\\composition.mjs",
+      "previous_sha256": "ba60899cf24e8834cf5c23d32a4ff1f27c106e87c67be18e39fac5df05d12ea4",
+      "new_sha256": "8006c1586960d1029f5aff624611a82f8fc5908711fd7bb53f3b223818b65a83"
+    },
+    {
+      "file": "07 - I Think I'm Falling\\score.json",
+      "previous_sha256": "2788467b18dd308cac0662d615194ddff94b56c93c3a60f1a8f9279af3c2123c",
+      "new_sha256": "3180da73c7852edb19182c4211603aae9586fe6c1822fc0455fbc3d57bd35687"
+    },
+    {
+      "file": "07 - I Think I'm Falling\\song.strudel",
+      "previous_sha256": "cc1b683336e9491f001ce171499e980ecaacb3579abc83bdcef2cf06b391178e",
+      "new_sha256": "83bda76678aacdefef535ac1c71e202f612b03559e6bdf0c480a0cea5cb8bb69"
+    },
+    {
+      "file": "07 - I Think I'm Falling\\production.html",
+      "previous_sha256": "8ccbb2898f94244b0bd8c5190374b91a6ad5e2e164b9e3f04bdba020d5e5aae1",
+      "new_sha256": "5b3a9afdb185b126c588d6654db6adfe6d2e9859150b4879d28859fde94f8825"
+    },
+    {
+      "file": "07 - I Think I'm Falling\\render-receipt.json",
+      "previous_sha256": "f6363c0d30ab83f6f7d3c3149a28d91e9c6152c1f872fad015aa0c18f8c9a81f",
+      "new_sha256": "7757b1815b7ff617362a59e548be1b80b5b7cf21c8122c38a765ad668fcfd18d"
+    },
+    {
+      "file": "07 - I Think I'm Falling\\mp3-receipt.json",
+      "previous_sha256": "fe6f7604a78c5ac94d19b40cf8c5a7dc583a314354796f80161268bd702bf040",
+      "new_sha256": "82f0e445668d32649127a494518af245d3ee199a79061aa3ed784bff5a34a55b"
+    },
+    {
+      "file": "07 - I Think I'm Falling\\07 - I Think I'm Falling.wav",
+      "previous_sha256": "8980f35ca67255af787ecaa777beb716d8d6fe2e988d052cb08fac7810558f5f",
+      "new_sha256": "5ef8d506d70db8b5b5673079b8de5e0aba4e4a8ec9986d872c22b3f86ab2b40d"
+    },
+    {
+      "file": "07 - I Think I'm Falling\\07 - I Think I'm Falling.mp3",
+      "previous_sha256": "41d9ad5e8cee6a5ee266c68a7804aa559db6f972a41b28ebd62646cde68a99c8",
+      "new_sha256": "d4306212e833978dba45d0a224c269fd42947d0a0251d278765c3d31cee6e33e"
+    },
+    {
+      "file": "08 - The Questions\\composition.mjs",
+      "previous_sha256": "fdfa1d142ba603f2112de553816a18b2d76ea47185a027ce1b1d393e0e9f5e9f",
+      "new_sha256": "82f7149fb350602430435b95ad8a7fc8bad8509475472b21fcddfb00334a8423"
+    },
+    {
+      "file": "08 - The Questions\\score.json",
+      "previous_sha256": "89df16acc57e1ee3d3d9df6b6db25766100eceb118e76d314d7538cd119d8ce9",
+      "new_sha256": "655c99689b8fec54a69eb618b2f2df9cae3ba8e659b05aab4d3137466d03510c"
+    },
+    {
+      "file": "08 - The Questions\\song.strudel",
+      "previous_sha256": "e27524db21dadd53c3ee688167324380469ba2bd45a8d4cd2d0021d38d945613",
+      "new_sha256": "2e76d8914e0a5ae3cddcf2d6a4532a246181c238be5bec706d366b5c7d042591"
+    },
+    {
+      "file": "08 - The Questions\\production.html",
+      "previous_sha256": "648bdc49db4c5f2dfa9e92b288cb019ba614ab54535514ab889c704386b163a8",
+      "new_sha256": "6521fc51c4f9d9a99873ae4bce264e6e7c376220a1171b446559457e6e297335"
+    },
+    {
+      "file": "08 - The Questions\\render-receipt.json",
+      "previous_sha256": "037a44a4e2cc8828a30e73b9ab0d037a0b24774cf431d68257a7a5f724fba19e",
+      "new_sha256": "7ad8687b206c0394c9e90cfdd8b61b7a96aedbbb002384406436ef2a0985709b"
+    },
+    {
+      "file": "08 - The Questions\\mp3-receipt.json",
+      "previous_sha256": "53ac8699226544cd2e51563c27d845f7d7c84461b1608d65bd1e8177804b6f97",
+      "new_sha256": "0b4837e8bb6b1121ae45e0e02f321ade9ebfbb5812ae2f323ddc564f92cc3753"
+    },
+    {
+      "file": "08 - The Questions\\08 - The Questions.wav",
+      "previous_sha256": "15282af3df3f956041eed5caaab1cfe912ba4265718a1f84a1c70efadfae6025",
+      "new_sha256": "fd462a92eac712864f23a289c38c329556cf3de29e0a9eae9b8d5ed4d0808b8d"
+    },
+    {
+      "file": "08 - The Questions\\08 - The Questions.mp3",
+      "previous_sha256": "4a2b53595f45a0e460fdd711c8eab538d0da659546cef2b61a2768a584dcc0c4",
+      "new_sha256": "64443432d05d0ed1a28d27f13bae084967fccc523593188075d0fff04880f7ae"
+    },
+    {
+      "file": "09 - What If\\composition.mjs",
+      "previous_sha256": "825046f6d3ab434f6ebeb73e38efed993a3c1caa7cdba240a57f15e11c50d01f",
+      "new_sha256": "ab7c6771a773540696e7282ac580e62bd6832ab73c8819c7ec4fe4e6271c2fa9"
+    },
+    {
+      "file": "09 - What If\\score.json",
+      "previous_sha256": "4de2cdf1cee053c78e4f297f80ace77ec9ba5dbf95abc356ea32169860dec640",
+      "new_sha256": "b4965951a120e972ca4c66d6ece63746932eccc8ba53d7667bad37ef7ab89b87"
+    },
+    {
+      "file": "09 - What If\\song.strudel",
+      "previous_sha256": "6ea6e8a0f02f3333028afcbf5c277020de7f6f2417cbcf1f2b9c2caf395ec004",
+      "new_sha256": "e3a5e9c79592160fa64f60da52b013fc0589b6f77ab2aa9c89a95e5434f04033"
+    },
+    {
+      "file": "09 - What If\\production.html",
+      "previous_sha256": "84a8cad2945a5a9db24644ded30dabc7c2344f843b8b973cf98d5da8e22dc9ac",
+      "new_sha256": "5d6a52ec191a188f2487a0dd97cc18cb95115b5bc5c49107eaa71f808d62dc8d"
+    },
+    {
+      "file": "09 - What If\\render-receipt.json",
+      "previous_sha256": "dd6a26f3619c1fc345445cac6f683e123a72c62240c26e8f88bcf4ebcbd65312",
+      "new_sha256": "9c933cd20227a87cbe0aaa38a1cc384fb797e247b83b356ef594d5424faf6b57"
+    },
+    {
+      "file": "09 - What If\\mp3-receipt.json",
+      "previous_sha256": "cb1d4b0c191ee806ba0873833a6fb21ce538c1c169534589b705c66cf526064e",
+      "new_sha256": "2f33408463930066a006594768d4be4e3fbf774fff7e4e572c63f14591f97ed0"
+    },
+    {
+      "file": "09 - What If\\09 - What If.wav",
+      "previous_sha256": "edfda44cf2827421aad8334a88400d00af58ff58010610eb74fea26e1ecd42e1",
+      "new_sha256": "98e12113ec7721c891277c2bf0ee687bd9ac53bd48daf16bfcd7a2afeded365a"
+    },
+    {
+      "file": "09 - What If\\09 - What If.mp3",
+      "previous_sha256": "b20d7e8a9a4ec9d7097123d4608485b2a932f015d5f10b771f9ca240f4397df6",
+      "new_sha256": "218edd85f2d237488c2c5d52412a78e2d7655c69164ea4c29130ccdb3f304f5a"
+    },
+    {
+      "file": "10 - The Answer\\composition.mjs",
+      "previous_sha256": "df419ebff1d82de705ce0f029458f78f5f7509307e966665c819323fdb4751c9",
+      "new_sha256": "cdbab3e211ab73d311b80f9eb515a0e1e88c1297f13b5ddb8d2a25a2d8a14ce3"
+    },
+    {
+      "file": "10 - The Answer\\score.json",
+      "previous_sha256": "8171d02f3ef8a12df679c276cccdf3f024b2ced7628ea74de96f7829f674d0cd",
+      "new_sha256": "b23e36860595604b703a8b5084f51deff23e7df0e75f209972377bdef56f52d4"
+    },
+    {
+      "file": "10 - The Answer\\song.strudel",
+      "previous_sha256": "9a6d0e38f8846c50d221fa358f67a036e16aa97a8d56eb9addc038b50721f371",
+      "new_sha256": "9dae166d62894901c63448868b6f9eaa23ce75d70f68113c2bf994464afd62b9"
+    },
+    {
+      "file": "10 - The Answer\\production.html",
+      "previous_sha256": "0737f938ee9816d0b393c2caa2cfbb6b37fbc8fe3e49068a97fdb0d195bd8f28",
+      "new_sha256": "5c31c2ddc7adbc7556831255f433503df7584186fa06571566387f81291c3d2f"
+    },
+    {
+      "file": "10 - The Answer\\render-receipt.json",
+      "previous_sha256": "d832f6e6b9cf4e8d7135865d9daaa858edabfd10beec782d61f5c8422306e867",
+      "new_sha256": "5695a8bdfd08d4485713d55f69686c65eea49b271769169a0bcc8f19813c9def"
+    },
+    {
+      "file": "10 - The Answer\\mp3-receipt.json",
+      "previous_sha256": "aa51b6d1dfb5b4a941cf614e5d8cf20033870e57de57bd9be933ee8d78839584",
+      "new_sha256": "acf64e6cb7fc55da49ccb241202efce1f4d5235171c67303ac6ddbb834590838"
+    },
+    {
+      "file": "10 - The Answer\\10 - The Answer.wav",
+      "previous_sha256": "986cca97504c1e901ad8e5be3f9a525136f2374d137f7d7525a0c69f68edf76c",
+      "new_sha256": "6aec1572b0200d59ce2c212373b3ced1f0fef287d6b8105e0b734259d33709ce"
+    },
+    {
+      "file": "10 - The Answer\\10 - The Answer.mp3",
+      "previous_sha256": "314737359751c8243f5bb655ef7802dfabe8964e9f2852d2f21bbe57d7cdd557",
+      "new_sha256": "d44795a6b8c1258e265e828802d5220b00099abdfa61048c18ced95d2f16de2a"
+    },
+    {
+      "file": "11 - Almost Us\\composition.mjs",
+      "previous_sha256": "c345a228d3f41518ae2eb9843ed03bb7014d5c5ed623f0ee5d1f9cb7475e597f",
+      "new_sha256": "609dfa6f69967c47dfd252ea90f646f070714bade7d3a84c449c8f02c2830fdf"
+    },
+    {
+      "file": "11 - Almost Us\\score.json",
+      "previous_sha256": "b9f87d5fa69ba2e161082fbfcb1bffa894d79f87aabbbd655b95f8d1b3a8f3b5",
+      "new_sha256": "39be9857e665bdd7ffdd87ca6887e08d24d1ce889389272fa302824974d0f896"
+    },
+    {
+      "file": "11 - Almost Us\\song.strudel",
+      "previous_sha256": "8123f4a028f5c8590aac624c13a210bb0d772388e2deef602e320e46c20f4269",
+      "new_sha256": "68bc4b4c321be5d23e733fbc40cbc9284ccdd88769fed2e48ffc9948fd883fef"
+    },
+    {
+      "file": "11 - Almost Us\\production.html",
+      "previous_sha256": "723bf2741f27f7ecc6f483323c7b10b625225f81492c3e9ad374e4af9c566e05",
+      "new_sha256": "53b4f935a653936cb6651edc82133387df23a00f616d825361c0c8820f1f6f49"
+    },
+    {
+      "file": "11 - Almost Us\\render-receipt.json",
+      "previous_sha256": "b411d7985f43181e33c272a425dbce2299e3f1ebaecc00c03e41ad3e95275430",
+      "new_sha256": "f6614a932f05cdedf7ba9f34601228bf9b226152745be0c3ed2a859dd908c25a"
+    },
+    {
+      "file": "11 - Almost Us\\mp3-receipt.json",
+      "previous_sha256": "a58a57f9ead6fda5485704e5ffd82379192974a7829ddb2c4b51fa734d3c66e2",
+      "new_sha256": "93a6271f0435c063efdbd585e2dd01d3326f229ec554b156d86c781e6914496e"
+    },
+    {
+      "file": "11 - Almost Us\\11 - Almost Us.wav",
+      "previous_sha256": "4d3ccf64877de5948de5865e6a70dd949335f8ccaf4ae2e0a4b50c7432584235",
+      "new_sha256": "a5e9c0ee6719bcc9dadff8cc297378504f701505a98ac07620fa3b37fd039655"
+    },
+    {
+      "file": "11 - Almost Us\\11 - Almost Us.mp3",
+      "previous_sha256": "395cefd362a59b8047e61afc7a497cd901da3646772f4db416a312319a2f0934",
+      "new_sha256": "d5409da4a19b958f0e82cc8ad9295b9db135d12ee56f99d6441cd1734cce8ee0"
+    },
+    {
+      "file": "12 - Don't Look For Me\\composition.mjs",
+      "previous_sha256": "cde71f2397cc191eaa3ba81b757c1b97bd38229e6151a391ae150bb357360b91",
+      "new_sha256": "3643f3ab476a9aff5e57d4b0e122f644b07c0f3537ab028ca0247bf2b28999f3"
+    },
+    {
+      "file": "12 - Don't Look For Me\\score.json",
+      "previous_sha256": "bb591a9d1a59fb39fa97dbbf5f44551cedf4a2722a2699faecf590fd8e7ed774",
+      "new_sha256": "36b2239c310eb2302c747b6a7d43f35745f57d47bac03d1fe04de5c56d639a7e"
+    },
+    {
+      "file": "12 - Don't Look For Me\\song.strudel",
+      "previous_sha256": "fb81f23401f247cbacbb5d4c48521be15b66701b8d61d3d83d8c95cf21319174",
+      "new_sha256": "e8e672e00673e347215db02c681f9d7ece6765b855603cfa6ca54e76c95b2deb"
+    },
+    {
+      "file": "12 - Don't Look For Me\\production.html",
+      "previous_sha256": "d6fb6cbf9c4868e0e951d55d167edebd86b780ceb7bf1d3eaa2f6a572861fea5",
+      "new_sha256": "a7b1bb78b4d1b2f510c4c44d014a2653103535cad04158fff1a4f37c73a3dba8"
+    },
+    {
+      "file": "12 - Don't Look For Me\\render-receipt.json",
+      "previous_sha256": "da5e53fecf364920ceb0bff17022305ccec60e6f55ba43c5e17002b6666193c2",
+      "new_sha256": "66db3fdafd268c28678f1769e7f834656a9d57041eaa61eb99373a2c84d4ec3f"
+    },
+    {
+      "file": "12 - Don't Look For Me\\mp3-receipt.json",
+      "previous_sha256": "d6ba7e7273daba3046d1f07cdb8ef4586b205f59e00dc20c1e7fa07d8617c978",
+      "new_sha256": "bcdea5e195b8b2ac971c4f054ceb8e8116b6207a20d011fe5373813cf1e386a4"
+    },
+    {
+      "file": "12 - Don't Look For Me\\12 - Don't Look For Me.wav",
+      "previous_sha256": "8b7dde5995aab5a6c29f1f6eb837389862035daed7409644abd4a9157a6c7253",
+      "new_sha256": "fd2aeac718a45340c5d6c5c3bd4670e87fb759f4346787d054adf0c5c229c4ab"
+    },
+    {
+      "file": "12 - Don't Look For Me\\12 - Don't Look For Me.mp3",
+      "previous_sha256": "99910ae3ed1b0ea4224c910647ba17144826b36d04485623bc36a472349f42d8",
+      "new_sha256": "17f088d2bf762565185d5810cc295e2e03ba854330a26ba9b11a4ecd1c997d8c"
+    },
+    {
+      "file": "13 - Alone, But Not Empty\\composition.mjs",
+      "previous_sha256": "61314895d11961a0a08ab2408fa1291a12f2c10901a0d2b4131dfaec65eceb87",
+      "new_sha256": "2450abfddf6040c53357d26975bc83ab4fc58874f86641c5a82486daa5b8c1bb"
+    },
+    {
+      "file": "13 - Alone, But Not Empty\\score.json",
+      "previous_sha256": "0ed8a35be397b5d1282c8f116ae580c5f6f9745a1be1d9ac79decd0039ccd31a",
+      "new_sha256": "73943220a6c5b5c4c97f85ee5415fbb2cb8f237a5b0f72bb2f82646de37c370e"
+    },
+    {
+      "file": "13 - Alone, But Not Empty\\song.strudel",
+      "previous_sha256": "63abfba35bbd58f92061b95a3352338ad877c69b788ade0251a5eda8c4f775e3",
+      "new_sha256": "88b89af3d1dfb7e17fc0649c3f44576b6acc53127626d79917e43718b45eb444"
+    },
+    {
+      "file": "13 - Alone, But Not Empty\\production.html",
+      "previous_sha256": "b9eb4a2bc34cf25caaeadbc0bdabd34f9403734cf6e9325c6f5bbbc85f4d4578",
+      "new_sha256": "b0347b075b1ee3c1d668e7ac9fa1f7969ba34ab150f47e0c713298a41bdba5a7"
+    },
+    {
+      "file": "13 - Alone, But Not Empty\\render-receipt.json",
+      "previous_sha256": "e9650272f6d6a46c0e11511258512d860a999bc4839a5810196a41ead2bf267a",
+      "new_sha256": "7dd11d976d74ead36959770c3b1d3edd8351fedb2ecf36510a228664fb7b827d"
+    },
+    {
+      "file": "13 - Alone, But Not Empty\\mp3-receipt.json",
+      "previous_sha256": "03aaa23cfc1588bbeea607221de4544c1a9ae6a089cd615ebf7a397c0b670c49",
+      "new_sha256": "b0a2bb95b260b5fcd59f714ee3ec6c934c516cac66530bd3791df7646e643d0c"
+    },
+    {
+      "file": "13 - Alone, But Not Empty\\13 - Alone, But Not Empty.wav",
+      "previous_sha256": "cd55413835a4a6d1edf448d67135713bcbc2ddf2a1315d8d811f08adc5942174",
+      "new_sha256": "f5ef5a97069ef36a93f2ec51534ee673388b3c33dd979de4ead048c119bc551f"
+    },
+    {
+      "file": "13 - Alone, But Not Empty\\13 - Alone, But Not Empty.mp3",
+      "previous_sha256": "473ddff3cef1f049427345364924caecc0f035f56043aa281e22328496936245",
+      "new_sha256": "da1ce12f054660566461696d278f8ddb35ed89b314fef948f3f9d32c3eb2f08f"
+    },
+    {
+      "file": "shared\\catalog.mjs",
+      "previous_sha256": "10d9435a0a1d437243b23f88d91d250b7a4d3f012c56b4a00ddf707eafffa169",
+      "new_sha256": "bba4b7c6ad37910b65fc433379c1f10780e05d2efa7477561c25c806fb9e8882"
+    },
+    {
+      "file": "shared\\identities.mjs",
+      "previous_sha256": null,
+      "new_sha256": "bfa5d22c0579a79e9fed6b7ee057979b8f6d83d4eea2b3ef9ec1a1ccab0bc1b2"
+    },
+    {
+      "file": "shared\\mix.mjs",
+      "previous_sha256": "40ea4269e08aaae5c4a00b8c8f712b26cf9a900c0cfc64644332a5894c9eac9d",
+      "new_sha256": "b06e7628ed5e4262929aec56f408b892378174ccbb1fd3880e0ec97b1c46f5a2"
+    },
+    {
+      "file": "shared\\phrasing.mjs",
+      "previous_sha256": null,
+      "new_sha256": "e785996f4f5798155c850818b6edd4b32ec195ac76842dda5e5a70b5add7b338"
+    },
+    {
+      "file": "shared\\score.mjs",
+      "previous_sha256": "bfb3410b3c9c73a8b3e5c3cca83de1d5051b3109cfc8d10b615bac417349c1b1",
+      "new_sha256": "30d515626631e9993aab6b27634f13f7d50623ad5a51b3f27e57c81ce9ef1dff"
+    },
+    {
+      "file": "samples\\bass-31.wav",
+      "previous_sha256": null,
+      "new_sha256": "a8f228bcd2a454623ec08f7607681daf8424ece351b774ee846f4c98bbe7fd34"
+    },
+    {
+      "file": "samples\\bass-32.wav",
+      "previous_sha256": null,
+      "new_sha256": "204563b929268ef9ec449bd825eb73bcc71a153a6532d327095db693c4c07568"
+    },
+    {
+      "file": "samples\\bass-33.wav",
+      "previous_sha256": null,
+      "new_sha256": "7ad34e60f15923c99f46bc4247056fbaa326014083bb5bd1d33c037c19ca45b5"
+    },
+    {
+      "file": "samples\\bass-35.wav",
+      "previous_sha256": null,
+      "new_sha256": "b41ac18a860e54ea6e54df15f4767c31e856639de4830480f470d221505c7d9d"
+    },
+    {
+      "file": "samples\\bass-37.wav",
+      "previous_sha256": null,
+      "new_sha256": "1bd30e3cb479fb7e1514ed56b58ca89e589fcef9b8b81206173b42eb7bc31280"
+    },
+    {
+      "file": "samples\\bass-39.wav",
+      "previous_sha256": null,
+      "new_sha256": "85a904fd9f13b11fc967cffe623640e004427905a307edbe19010d23123b30fa"
+    },
+    {
+      "file": "samples\\bass-44.wav",
+      "previous_sha256": null,
+      "new_sha256": "c7c3bb813a070ded83816e1eca8b7e3e90e60f9ad335ebea2653ff04556d1b62"
+    },
+    {
+      "file": "samples\\bass-51.wav",
+      "previous_sha256": null,
+      "new_sha256": "5bf6a3412754686c5506a729ba9cbf1f38a4307a43aa0cbefe8e223d4f1233fb"
+    },
+    {
+      "file": "samples\\bell-89.wav",
+      "previous_sha256": null,
+      "new_sha256": "4cbd056411292b1cad106d37e466f909d87bcfaf65918f5e186ea20645780b89"
+    },
+    {
+      "file": "samples\\cello-43.wav",
+      "previous_sha256": null,
+      "new_sha256": "73051432204c14e076935820afbcaa300106ffed30764b790de0170edab5ba47"
+    },
+    {
+      "file": "samples\\cello-46.wav",
+      "previous_sha256": null,
+      "new_sha256": "326cea18308e9c051bfcfdcb432a7124b49d29787844d23414be6478c0bd4d46"
+    },
+    {
+      "file": "samples\\cello-49.wav",
+      "previous_sha256": null,
+      "new_sha256": "745cda4cbce4859bbc5a886123f516179e64cfdda910348045f7c450ece1d078"
+    },
+    {
+      "file": "samples\\cello-51.wav",
+      "previous_sha256": null,
+      "new_sha256": "ec7eaca8d1e0e14a4445ea186917ab60acac52131ac5820d66f1476f89023267"
+    },
+    {
+      "file": "samples\\cello-61.wav",
+      "previous_sha256": null,
+      "new_sha256": "364a73d112edfbe1642f6202a7076b9caabaa9a5d67c2f3fb210a5abf1dbf139"
+    },
+    {
+      "file": "samples\\cello-63.wav",
+      "previous_sha256": null,
+      "new_sha256": "460fbccdfc71186ee373c47de916fdaffe8d4785456bdc473cd27d8691f128c0"
+    },
+    {
+      "file": "samples\\cello-65.wav",
+      "previous_sha256": null,
+      "new_sha256": "7d85da277f092cb1f47abc90720699f9376ed49ec7465e1a62fcb2cef18a3c54"
+    },
+    {
+      "file": "samples\\guitar-40.wav",
+      "previous_sha256": null,
+      "new_sha256": "56d9b8eb738aa0fae3013978228131c345783286f2431683c077533b28306be5"
+    },
+    {
+      "file": "samples\\guitar-42.wav",
+      "previous_sha256": null,
+      "new_sha256": "1dc4eb3d4ff91cc2962207f292c851054af2ccc3fdebc0b58477efbb79f8817d"
+    },
+    {
+      "file": "samples\\guitar-44.wav",
+      "previous_sha256": null,
+      "new_sha256": "3729b98da08a1ecd86a65dcafa580b78789add79200598e69e4d51b0772560b5"
+    },
+    {
+      "file": "samples\\guitar-49.wav",
+      "previous_sha256": null,
+      "new_sha256": "2daff9eb8f805876f558a289c9835dd33f977ce6ea1ac452c25930b8f0401efb"
+    },
+    {
+      "file": "samples\\guitar-54.wav",
+      "previous_sha256": null,
+      "new_sha256": "1a85421a981abe98df41b69f3a4260e4fef18be75c953e6d94a340d5ab8483c6"
+    },
+    {
+      "file": "samples\\guitar-56.wav",
+      "previous_sha256": null,
+      "new_sha256": "fb2c97e045dff002d0d2a9474032416e7c32af2f862ac75869bd1252c0d1b9ef"
+    },
+    {
+      "file": "samples\\guitar-63.wav",
+      "previous_sha256": null,
+      "new_sha256": "9da9450d7040bfb83694bed8302fcd587f0a052e3625d70ef040621269237343"
+    },
+    {
+      "file": "samples\\guitar-68.wav",
+      "previous_sha256": null,
+      "new_sha256": "660fbee992498da96d020ae79be1f6089189b4bc6a93d4053eb373a362c3d341"
+    },
+    {
+      "file": "samples\\guitar-73.wav",
+      "previous_sha256": null,
+      "new_sha256": "2abc97ee6e3a3e18a056a53fa467b8719233f7488e21a1ba8ddb6a00985839b5"
+    },
+    {
+      "file": "samples\\harmonic-68.wav",
+      "previous_sha256": null,
+      "new_sha256": "0fd61688579498d5fad966b6f6e50c409eb7b4f82acb4db62a633395d7d87f95"
+    },
+    {
+      "file": "samples\\harmonic-71.wav",
+      "previous_sha256": null,
+      "new_sha256": "f4d63f7a328015b8ea8d0714fa22d03352915cf727bdbfd3947783bfcf7f1d4b"
+    },
+    {
+      "file": "samples\\harmonic-73.wav",
+      "previous_sha256": null,
+      "new_sha256": "9c29e553b4317d0fad54d89d6b5b48499f67d937cef2d21ff2eede98c702744d"
+    },
+    {
+      "file": "samples\\harmonic-78.wav",
+      "previous_sha256": null,
+      "new_sha256": "de429fdabc8eb51d5e9eed4540d79d635e9e22b4c497c75402863d4fd97f2a2f"
+    },
+    {
+      "file": "samples\\manifest.json",
+      "previous_sha256": "7054202cff4025097972aaac07d90d8dfb75b145e588231f0b4594c2dac7736d",
+      "new_sha256": "a4ebea273902d44c5dee72f9e77a79e5a0337fe77f5747a500d590d906978c5c"
+    },
+    {
+      "file": "samples\\piano-38.wav",
+      "previous_sha256": null,
+      "new_sha256": "cbb3741250d1ce9e094c28dedbf5c02bbf53388f30f70396d0eb585acbc8499f"
+    },
+    {
+      "file": "samples\\piano-39.wav",
+      "previous_sha256": null,
+      "new_sha256": "b001666ae4d3d8f9c6b6732b9d713b011cdf6b7674ca7d8a4efe603ff4b418cc"
+    },
+    {
+      "file": "samples\\piano-42.wav",
+      "previous_sha256": null,
+      "new_sha256": "9c167e8e565543fa56844c93fd902bf598e20f12ad1b44f4cb42858c80eb322a"
+    },
+    {
+      "file": "samples\\piano-44.wav",
+      "previous_sha256": null,
+      "new_sha256": "60f579072a864f301d59bcbabb56833517fa334034115472f421642eece22577"
+    },
+    {
+      "file": "samples\\piano-49.wav",
+      "previous_sha256": null,
+      "new_sha256": "34172bbdbed7c5cc353e021eba5dfada5d9bbd76d470dc5556f8b920a15db6b2"
+    },
+    {
+      "file": "samples\\piano-51.wav",
+      "previous_sha256": null,
+      "new_sha256": "b2dd3800b8301fccbf03f47b7f9c38a3f803d22fd64a3d3e0ca8f4f6e3ca1309"
+    },
+    {
+      "file": "samples\\piano-54.wav",
+      "previous_sha256": null,
+      "new_sha256": "c42473152145262d42808033775fd7a99c2cc6f35614e30d0b00a2537064f13d"
+    },
+    {
+      "file": "samples\\piano-56.wav",
+      "previous_sha256": null,
+      "new_sha256": "3d837795f19db94c583f63f145c37b2dd1dde3c1cb3730986c0bae6b71b30c79"
+    },
+    {
+      "file": "samples\\piano-63.wav",
+      "previous_sha256": null,
+      "new_sha256": "4874deaa7226a925be396c2eb2ad311756571d66a7e8a423708dc8b5716efa20"
+    },
+    {
+      "file": "samples\\piano-68.wav",
+      "previous_sha256": null,
+      "new_sha256": "5b84187dbb92eb7c2f19523da57497841dbed3099d00bc1e77fbf88224357090"
+    },
+    {
+      "file": "samples\\piano-73.wav",
+      "previous_sha256": null,
+      "new_sha256": "9911ef55b53b9f01f7cca4749f033b8d8f421bf30ab12f8d77cb5779d6be9f39"
+    },
+    {
+      "file": "samples\\piano-75.wav",
+      "previous_sha256": null,
+      "new_sha256": "9ef42fe509ad6db03ab8c6b83bcdbcdfbae25de73d677a783ca8f9104283fa18"
+    },
+    {
+      "file": "samples\\piano-78.wav",
+      "previous_sha256": null,
+      "new_sha256": "f34d299a733d67989c17b3a325775c32913d0b2b4d328d02cadea18d4ed7c8c8"
+    },
+    {
+      "file": "samples\\piano-80.wav",
+      "previous_sha256": null,
+      "new_sha256": "25fa315687ab84e77131074b0e7165209d4eba15c465e6b02c992835ed96c95c"
+    },
+    {
+      "file": "samples\\rhodes-63.wav",
+      "previous_sha256": null,
+      "new_sha256": "ede6083dd56e758b693602f76845942ff9ba66e8eca69fbe6b8a0c1ccf944ea6"
+    },
+    {
+      "file": "samples\\rhodes-70.wav",
+      "previous_sha256": null,
+      "new_sha256": "7171eb1d46d6eed5230c7885e34d75bcd122ad18df7ba96dd5457ed098a9f49f"
+    },
+    {
+      "file": "samples\\strings-51.wav",
+      "previous_sha256": null,
+      "new_sha256": "888f2d2c7d6e7a39f83e9115e49fd952ebb63cb63047b0bf1da8bbc07cc64f36"
+    },
+    {
+      "file": "samples\\strings-63.wav",
+      "previous_sha256": null,
+      "new_sha256": "0f5c495effddd7f20413da38f492c46d298800667959348597c9303a96b8691b"
+    },
+    {
+      "file": "samples\\strings-70.wav",
+      "previous_sha256": null,
+      "new_sha256": "7c884500802842130532a5464c2031fd859145bd3762d356e79bba7b2ea0762e"
+    },
+    {
+      "file": "samples\\strings-75.wav",
+      "previous_sha256": null,
+      "new_sha256": "19ce781d65d61cf2fcdc757e600c826afcda71ac69c9a258c320aa4985ea70dd"
+    },
+    {
+      "file": "samples\\strings-77.wav",
+      "previous_sha256": null,
+      "new_sha256": "548b1b8eea8bff53d19dce18890d2a4d6e6756c45b4acceeea72c8d27f0d51a6"
+    },
+    {
+      "file": "samples\\strudel.json",
+      "previous_sha256": "30cf881f7bedcffbb00af63367656d76544354ad3ccdf79db231fc350f058c65",
+      "new_sha256": "eb866d07d3eedaecc0aa59b7ab4d1116076c67af80f6757530ce17feabc0076c"
+    },
+    {
+      "file": "tools\\acoustic_bank.py",
+      "previous_sha256": "964136901617090aa6f0c32b486675572b9638dbe26f9ec16345402de691706d",
+      "new_sha256": "bf5497059645be7b9e1d4313ab25a694010fdb6235066caf1ae4764b6cce659b"
+    },
+    {
+      "file": "tools\\acoustic_bank_test.py",
+      "previous_sha256": "978e3e0eb7998d0ec6e20050ae7b673a369e7d45cf3ba7bd0ed2a847a777b999",
+      "new_sha256": "62d226d44e5aac1fe5a39799c01c5d13af26cd4b826065ed06e4482ece189d1b"
+    },
+    {
+      "file": "tools\\audio_browser.mjs",
+      "previous_sha256": "b02eae7a201cc33e7cb38f239c3beef080fdea0a90f9f049f3d7cf2c09c169b0",
+      "new_sha256": "9b558d30c6a4159e97e74d98ef36fe0d8183e57e19ecaa30e2ff86867140c2cc"
+    },
+    {
+      "file": "tools\\audio_browser.test.mjs",
+      "previous_sha256": null,
+      "new_sha256": "018a07a637fd8bf5bfc1799016ed13d1747409dd9fbe1b2868f6c831f81aa8e5"
+    },
+    {
+      "file": "tools\\audit_audio.py",
+      "previous_sha256": "89578823deec427febe0798a9959a8b1cd756036cb20f71c3e8fae84682471d1",
+      "new_sha256": "9a7fab51a090088a22fc9c02f917932af9f3eea8259329f2b8a7de228573864e"
+    },
+    {
+      "file": "tools\\compile.mjs",
+      "previous_sha256": "f07c07cc7d0d32badbc5b7671935ec735fbc03b87b1ce633b18d33a5e7aa9116",
+      "new_sha256": "6bb1bae82da552b95e99ca036ff030a2ead0b31a8f5df22aa66467f096310bdd"
+    },
+    {
+      "file": "tools\\encode.mjs",
+      "previous_sha256": "8d56b08366d7b2304e47b630067c335320d9bdd4e9d620812af5e46ee7a6d3ed",
+      "new_sha256": "523d20fb18b4c80008409a36ac5b462b8bc25a65a1587d23a58d8d042bfba9c2"
+    },
+    {
+      "file": "tools\\identity_audit.mjs",
+      "previous_sha256": null,
+      "new_sha256": "a5848100057c45f51842d1ef4fd9b3a9435a693290b6eec045dca47bd6dfd911"
+    },
+    {
+      "file": "tools\\package.mjs",
+      "previous_sha256": "2afe8da6f021ef64adb5d1c917d5916754a4d8c470524d12fd324b5527f75b38",
+      "new_sha256": "3e8f1bb6cea6bb16f44d765b3a3b70a5ac915011220535caa6a8732af7130723"
+    },
+    {
+      "file": "tools\\render.mjs",
+      "previous_sha256": "1f6638d8aa8eb465d947394cd57754ea70199a2e454e85070e967b0cf4c80830",
+      "new_sha256": "c537ee1531e3c1bb34d50852e201dd69e6b3e637e0a2779922b4425ff8fda55c"
+    },
+    {
+      "file": "tools\\score.test.mjs",
+      "previous_sha256": "85b041c1239ec75b831a94c2d507507c9d2f749beb449ed5b66afc11c8e5012e",
+      "new_sha256": "df5e431a3e9d392b3b1a3e7c27c9173e8ed982a0c40575f04d0045abded542b7"
+    },
+    {
+      "file": "production\\guide.html",
+      "previous_sha256": "fd1e1ed632c26876d1d653305aa384a7d08063bdf07783541df9b1153ea449fb",
+      "new_sha256": "bec59ef9ece43275281bf4cfe2753072e14b699f2f203ca030f7d2e07a55bb67"
+    },
+    {
+      "file": "production\\audio-audit.json",
+      "previous_sha256": "c9e7fa2c86a891afdb051eea2c36436a7f9b2d1c0f99b2a5196d59b368af4c10",
+      "new_sha256": "1e2d7cb8097719a32661dbd264b1ed4356326982d5e55f0c0c2e2dc1fb55c81e"
+    },
+    {
+      "file": "production\\source-audit.json",
+      "previous_sha256": "e9c8983803e7396f9f2256cc54fad5f94663bfb6bb3a2e1ad94256656c1faafa",
+      "new_sha256": "62acb042437f2c92714c5ade43ec51c090162f054b82146adb519f17e3fbe26f"
+    },
+    {
+      "file": "production\\song-identity-audit.json",
+      "previous_sha256": null,
+      "new_sha256": "ae3217526b4122f95c00c1ee1f92f300f9cabd42cc040a0e2c539e6b3237f508"
+    },
+    {
+      "file": "production\\song-identity-comparison.json",
+      "previous_sha256": null,
+      "new_sha256": "c942c834386b06f1dd48cd478c44cf9d45204a7fdf81c1f79f01097fe4360fa9"
+    },
+    {
+      "file": "production\\artwork-preservation-distinct-identities-20261001.json",
+      "previous_sha256": null,
+      "new_sha256": "3ffdd4d84cf16953e7b3da28a834534befb334e70fe1d862ac7f87c7d85b37f0"
+    },
+    {
+      "file": "production\\browser-receipt.json",
+      "previous_sha256": "c63c9663834b63f769791f0ab73fc326a24fbd6a6d72c0ff460b0104d75cc0ea",
+      "new_sha256": "01dd691a914c9288ecfca875c3c936db535c120efd955599ddb9b59854dcb8ae"
+    },
+    {
+      "file": "production\\player-1440.png",
+      "previous_sha256": "dff12ba0eee269baf0e663d9ee00f6875f3016beb5e48826e27ab41e6fbae97a",
+      "new_sha256": "c5aa4e8545ab92d870a6e2b7cfb5659296d928099d27a7720d25774e71991ad0"
+    },
+    {
+      "file": "production\\player-390.png",
+      "previous_sha256": "2659b2661bcf3d7fad6f51ad8445b4f9e700833751d6a3f0388910112ef61bc9",
+      "new_sha256": "928e3ea075e6c57dddda2a84a087c74e83f3bf22ee9bf2edc718dbb42f2e451f"
+    }
+  ],
+  "promoted_at": "2026-10-01T13:33:15.013Z",
+  "status": "promoted",
+  "protected_artwork_files": 106,
+  "post_promotion": {
+    "verified_at": "2026-10-01T13:35:08.185Z",
+    "refreshed_reports": [
+      {
+        "file": "delivery-manifest.json",
+        "sha256": "ed7fdedb6a98a00f2153082681def2a06b64821c4a6459dc55ead3aedd1f91a1"
+      },
+      {
+        "file": "production\\audio-audit.json",
+        "sha256": "fd03ea460dbc526628473157b85a0507f5bfeb930b86fd3aea25056869122727"
+      },
+      {
+        "file": "production\\source-audit.json",
+        "sha256": "90cd08ddb1f88b4f214c6dbb7e87e442df67961d1661c0a4c74bd71f3ece8d9f"
+      },
+      {
+        "file": "production\\song-identity-audit.json",
+        "sha256": "c24830ebd048fad7bbf43f580b973244ba3915660abbe433dab6561775972033"
+      },
+      {
+        "file": "production\\player-1440.png",
+        "sha256": "2177d1e0243e3ee6960b59fbc6c06d92c747583d87eed2181e10d6c816152942"
+      }
+    ],
+    "delivery_manifest_sha256": "ed7fdedb6a98a00f2153082681def2a06b64821c4a6459dc55ead3aedd1f91a1",
+    "all_26_audio_match_candidate": true,
+    "all_106_artwork_unchanged": true,
+    "canonical_browser_sha256": "01dd691a914c9288ecfca875c3c936db535c120efd955599ddb9b59854dcb8ae"
+  }
+}

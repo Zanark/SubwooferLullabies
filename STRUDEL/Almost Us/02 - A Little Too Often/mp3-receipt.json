@@ -1,0 +1,15 @@
+{
+  "file": "02 - A Little Too Often.mp3",
+  "encoder": "lamejs1.2.1",
+  "kbps": 192,
+  "sampleRate": 48000,
+  "channels": 2,
+  "wav_sha256": "11db1c00ca35b17b8b6a780796e287bf57590487a7a7dff6eb317b458f03b5bf",
+  "mp3_sha256": "eacddbe66577cc0358a27b04cb79246f82f341a120b868b0da24a45527828c8e",
+  "bytes": 4176741,
+  "created": "2026-10-12T21:23:56.455Z",
+  "gapless": false,
+  "encoder_sha256": "891234b06a1e4bb91d73584d0083b42d14eb82057639c460978a4c33ea702979",
+  "album": "Almost Us",
+  "note": "Full-length derivative; MP3 encoder delay/padding applies. WAV is the exact-time master."
+}

@@ -1,0 +1,15 @@
+{
+  "file": "03 - She Likes Me Too.mp3",
+  "encoder": "lamejs1.2.1",
+  "kbps": 192,
+  "sampleRate": 48000,
+  "channels": 2,
+  "wav_sha256": "8a01451d6d2c124a0d3f36bdf3ec18d70938efc73551d3734bc2674e239cdc43",
+  "mp3_sha256": "f1b046e2d7410dbf2bda1de1575e025fdf0b86f75b6a89cfdba95833a36c80c6",
+  "bytes": 4320739,
+  "created": "2026-10-12T21:24:58.986Z",
+  "gapless": false,
+  "encoder_sha256": "891234b06a1e4bb91d73584d0083b42d14eb82057639c460978a4c33ea702979",
+  "album": "Almost Us",
+  "note": "Full-length derivative; MP3 encoder delay/padding applies. WAV is the exact-time master."
+}

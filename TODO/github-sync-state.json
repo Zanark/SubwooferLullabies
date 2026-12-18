@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "repository_id": "R_kgDOUpmPqg",
+  "project_id": "PVT_kwHOAe2wCs4BqeZI",
+  "workstreams": {
+    "sl-01": {
+      "baseline": {
+        "title": "[01] Original music catalogue and rights record",
+        "managed": "5307e3f205f4b91933d9d2f1db6b3befac895e35a9a41e2b2bd1f6136945004a",
+        "lifecycle": [
+          "CLOSED",
+          "COMPLETED"
+        ],
+        "status": "98236657"
+      },
+      "issue_id": "I_kwDOUpmPqs8AAAABdBrVqQ",
+      "number": 1,
+      "url": "https://github.com/Zanark/SubwooferLullabies/issues/1",
+      "item_id": "PVTI_lAHOAe2wCs4BqeZIzhGkBN0"
+    },
+    "sl-02": {
+      "baseline": {
+        "title": "[02] Cover artwork system and YeetThatGlowStick album",
+        "managed": "a2fad3cda0797553265295610caa780622cdfeed5e14b6cf2d4f0bb9c0f9b90e",
+        "lifecycle": [
+          "CLOSED",
+          "COMPLETED"
+        ],
+        "status": "98236657"
+      },
+      "issue_id": "I_kwDOUpmPqs8AAAABdBsAwg",
+      "number": 2,
+      "url": "https://github.com/Zanark/SubwooferLullabies/issues/2",
+      "item_id": "PVTI_lAHOAe2wCs4BqeZIzhGkB3Y"
+    },
+    "sl-03": {
+      "baseline": {
+        "title": "[03] Playable PS1-style cassette archive",
+        "managed": "1dba44f136a00dc0f97abae6a4ef28b044d8e462d282d587e98edfd9af2192fe",
+        "lifecycle": [
+          "CLOSED",
+          "COMPLETED"
+        ],
+        "status": "98236657"
+      },
+      "issue_id": "I_kwDOUpmPqs8AAAABdBsHXQ",
+      "number": 3,
+      "url": "https://github.com/Zanark/SubwooferLullabies/issues/3",
+      "item_id": "PVTI_lAHOAe2wCs4BqeZIzhGkB_c"
+    },
+    "sl-04": {
+      "baseline": {
+        "title": "[04] Bedroom, player, queue, and CRT interaction system",
+        "managed": "e67c78ddeede47970c4111bf0cfa26decdda25e066e3e617978f658835a08cb6",
+        "lifecycle": [
+          "CLOSED",
+          "COMPLETED"
+        ],
+        "status": "98236657"
+      },
+      "issue_id": "I_kwDOUpmPqs8AAAABdBsOkQ",
+      "number": 4,
+      "url": "https://github.com/Zanark/SubwooferLullabies/issues/4",
+      "item_id": "PVTI_lAHOAe2wCs4BqeZIzhGkCGE"
+    },
+    "sl-05": {
+      "baseline": {
+        "title": "[05] Almost Us album import and cinematic revision",
+        "managed": "72cb7dd545017f9a26eb3704b1e5f6f3854e194d0031447e5fdc8f1d5777c963",
+        "lifecycle": [
+          "CLOSED",
+          "COMPLETED"
+        ],
+        "status": "98236657"
+      },
+      "issue_id": "I_kwDOUpmPqs8AAAABdBsVXQ",
+      "number": 5,
+      "url": "https://github.com/Zanark/SubwooferLullabies/issues/5",
+      "item_id": "PVTI_lAHOAe2wCs4BqeZIzhGkCOU"
+    },
+    "sl-06": {
+      "baseline": {
+        "title": "[06] Authored cassette backs and bounded library layout",
+        "managed": "7085c0025e8b9bde0737e780ba690894ac33b2b020ca4dbde2449023072e92f0",
+        "lifecycle": [
+          "CLOSED",
+          "COMPLETED"
+        ],
+        "status": "98236657"
+      },
+      "issue_id": "I_kwDOUpmPqs8AAAABdBscLw",
+      "number": 6,
+      "url": "https://github.com/Zanark/SubwooferLullabies/issues/6",
+      "item_id": "PVTI_lAHOAe2wCs4BqeZIzhGkCUo"
+    },
+    "sl-07": {
+      "baseline": {
+        "title": "[07] SubwooferLullabies GitHub tracking adoption",
+        "managed": "572a4e097a81b671aa9821934aec6ba2d95e1268d9aa6063aa59c2cd440f08b2",
+        "lifecycle": [
+          "CLOSED",
+          "COMPLETED"
+        ],
+        "status": "98236657"
+      },
+      "issue_id": "I_kwDOUpmPqs8AAAABdBsjBA",
+      "number": 7,
+      "url": "https://github.com/Zanark/SubwooferLullabies/issues/7",
+      "item_id": "PVTI_lAHOAe2wCs4BqeZIzhGkCZI"
+    }
+  }
+}

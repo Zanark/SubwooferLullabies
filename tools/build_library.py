@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import html
 import json
+import math
 import re
 import shutil
 import tempfile
@@ -17,6 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
 ARTWORK = ROOT / "artwork" / "covers"
 ALBUM_ARTWORK = ROOT / "artwork" / "albums"
+DURATION_POLICY = json.loads((TOOLS / "audio_policy.json").read_text(encoding="utf-8"))
 
 
 def sha256(path):
@@ -24,7 +26,15 @@ def sha256(path):
 
 
 def duration(song):
-    return song["end_cycle"] * 240 / song["bpm"]
+    if not (isinstance(song["bpm"], (int, float)) and math.isfinite(song["bpm"]) and song["bpm"] > 0
+            and isinstance(song["end_cycle"], (int, float))
+            and math.isfinite(song["end_cycle"]) and song["end_cycle"] > 0):
+        raise ValueError(f"Invalid release tempo/cycle range: {song['title']}")
+    seconds = song["end_cycle"] * 240 / song["bpm"]
+    minimum, maximum = DURATION_POLICY["min_duration_seconds"], DURATION_POLICY["max_duration_seconds"]
+    if not minimum <= seconds <= maximum:
+        raise ValueError(f"{song['title']}: release songs must be {minimum}-{maximum} seconds, got {seconds:.3f}.")
+    return seconds
 
 
 def display_duration(song):
@@ -33,8 +43,6 @@ def display_duration(song):
 
 
 def source_for(song, source_directory):
-    if song["title"] == "euphoria":
-        return TOOLS / "sources" / "Euphoria.strudel"
     return source_directory / song["source"]
 
 
@@ -91,9 +99,10 @@ def rights_note(song, digest, research):
     title = song["title"]
     if title == "euphoria":
         relationship = (
-            "Recovered from the original Eurodance learning example in the conversation. "
-            "It was supplied as an original example, not a transcription of the requested "
-            "commercial song. That stated intent is not an independent similarity clearance. "
+            "Expanded from the original Eurodance learning example into an original full-length "
+            "arrangement with additional drums, synth parts and contrasting sections. "
+            "Neither version is a transcription of the requested commercial song. "
+            "That stated intent is not an independent similarity clearance. "
             "Do not describe this as a licensed cover/remix of that commercial recording."
         )
     else:
@@ -219,9 +228,25 @@ def readme(songs):
         )
     return """# STRUDEL - Subwoofer Lullabies
 
-Fourteen latest-version compositions and cues, including the original Eurodance learning
-loop. Earlier revisions and cassette dialogue recordings are deliberately not duplicated.
-The original game sources remain untouched.
+## Almost Us - imported acoustic-romance album
+
+**[Play Almost Us](Almost%20Us/index.html)** / **[source and transfer notes](Almost%20Us/README.md)**.
+Thirteen independent songs, **39:04**, with original cinematic covers and recorded
+acoustic instruments. The current first song is **Finding a Home in You**.
+This is not game/chiptune music. Its complete finite scores, sample bank and original
+render receipts use a separate production pipeline; do not apply the legacy duration
+policy or rerender it through the game-score exporter.
+
+The import registry is `tools/imported_albums.json`; `scripts/catalog.mjs` combines it
+with the legacy catalogue for the website. Imported titles retain their original case.
+`python tools\\import_almost_us.py --check` verifies all imported media and artwork.
+
+## Legacy fourteen-track collection
+
+Fourteen original release arrangements, each **90-180 seconds**, including an expanded
+Eurodance track. Short discovery and cinematic cues have been developed into full album
+arrangements, not padded with silence. The original external game/film sources remain
+untouched; these release versions are not synchronized replacements for those cues.
 
 ## Albums and standalone tracks
 
@@ -230,7 +255,7 @@ game tracks, from anticipation through perseverance, with its own
 [album cover](YeetThatGlowStick/cover.png) and [track gallery](YeetThatGlowStick/index.html).
 The non-chiptune **serenity** and independent **euphoria** remain separate title folders.
 
-**[Browse the cover gallery](index.html)**. Every title folder contains exactly:
+**[Browse the cover gallery](index.html)**. Every title folder retains:
 `title.strudel`, an original **2048 x 2048 PNG** `cover.png`, and a tailored `RIGHTS.md`.
 Song titles and title paths are always lowercase. The one-word titles name the intended emotion; previous working titles remain in source
 comments for provenance. All game music follows **Blim**, not the Guide's off-screen life.
@@ -251,18 +276,19 @@ preview. Loop durations describe one full written form, not a mastered seamless 
 Do not cut off echoes or assume a cold export makes a click-free repeating asset.
 serenity is the latest sparse 60-BPM version, with water gain 0.1 and export end 44.
 
-courage is a retained legacy headlamp proposal; **loss** is the current C-19 cinematic.
-loss defaults to the 20-second preview with `cassetteHoldSeconds = 0`; the complete
-recorded cassette requires a separately coordinated longer film/score hold.
+courage develops the legacy discovery sketch; **loss** develops the C-19 musical ideas
+as a 100-second release arrangement. Neither replaces the separately timed film cue.
+euphoria is a 135-second original with a developed drum groove, contrasting breakdown,
+resonant bass replies, metallic FM syllables and laser-like synth textures.
 
 anticipation and vulnerability retain their selectable stem/handoff modes. determination
 retains its story presets; hope retains the post-final-journal preset. The collection does
-not change those defaults or fix historical source quirks.
+not change those defaults. The menu/Level-1 forms now span 48 cycles.
 
-The original `CUE_SHEET.txt` and `MENU_LEVEL01_TRANSITION.txt` are archived here as reference
-snapshots; their old filenames and paths refer to the game project. Source comments naming
-these documents refer to these root-level copies. `catalog.json` maps every new title to
-its original file and records byte-level source/cover hashes.
+`CUE_SHEET.txt` and `MENU_LEVEL01_TRANSITION.txt` begin with current release instructions;
+their clearly marked historical sections describe the original game versions.
+`catalog.json` records current durations and source/cover hashes. The shared duration
+policy is `tools/audio_policy.json`; packaging and WAV/MP3 export reject out-of-range tracks.
 
 ## Rights are assessed, not guaranteed
 
@@ -286,7 +312,7 @@ No characters are depicted: empty spaces, worn infrastructure, objects and light
 the story and its emotion.
 
 [Artwork sources and export instructions](../artwork/covers/README.md) live separately
-from the three-file song bundles. Each pixel scene is a standalone seven-layer SpriteCanvas
+from the song bundles. Each pixel scene is a standalone layered SpriteCanvas
 project, below the editor's cell limit. Image scenes retain their original drawing recipes;
 every cover has an editable typography design. No stock imagery, copied game sprites or
 font files are distributed. SpriteCanvas's shared model and renderer run locally without
@@ -302,12 +328,13 @@ the collection before publishing the completed folder. It copies current checked
 exports rather than regenerating earlier cover designs.
 
 ```powershell
-python .\\tools\\build_library.py --source-dir "C:\\path\\to\\game\\Assets\\Audio\\Music\\Strudel" --output "C:\\path\\to\\new-library"
+python .\\tools\\build_library.py --output "C:\\path\\to\\new-library"
 python .\\tools\\build_library.py --verify-only --output ".\\STRUDEL"
 ```
 
-euphoria's recovered chat source is kept in `..\\tools\\sources`. Rebuild instructions
-run from the repository root, not from inside STRUDEL.
+All fourteen canonical release scores are kept in `..\\tools\\sources`. Rebuild from
+these, not from the shorter external game drafts. `--source-dir` is an explicit import
+override. Commands run from the repository root, not from inside STRUDEL.
 """
 
 
@@ -332,6 +359,10 @@ def gallery(songs, album=None):
     else:
         title = "STRUDEL | Subwoofer Lullabies"
         heading = """<h1>Small lights.<br>Long echoes.</h1>
+<div class="album"><a href="Almost%20Us/index.html">
+<img src="Almost%20Us/cover.png" alt="Almost Us album cover" width="2048" height="2048"></a>
+<div><h2>Almost Us</h2><p>Thirteen acoustic-romance songs / 39:04. Original cinematic artwork.</p>
+<nav><a href="Almost%20Us/index.html">Play album</a><a href="Almost%20Us/README.md">Sources and provenance</a></nav></div></div>
 <p>Fourteen original AI-assisted compositions and cues. Twelve retro tracks in
 YeetThatGlowStick; serenity and euphoria remain standalone. Editable source music,
 not audio playback or a rights-cleared release.</p>
@@ -359,8 +390,9 @@ footer{font-size:.8rem;line-height:1.7;color:#afbfbc;border-top:1px solid #24434
 @media(max-width:680px){.album{display:block}.album img{max-width:100%}}
 @media(max-width:520px){header,main,footer{padding:24px 18px}}
 </style></head><body><header><div class="eyebrow">SUBWOOFER LULLABIES / THE STRUDEL COLLECTION</div>
-""" + heading + "</header><main>\n" + "\n".join(cards) + """
-</main><footer>Original environmental artwork; lowercase song titles. Existing game scores are preserved;
+""" + heading + "</header><main>\n" + "\n".join(cards) + "\n</main><footer>Original environmental artwork; " + (
+    "lowercase song titles." if album else "legacy titles stay lowercase and imported titles retain their case."
+) + """ Existing game scores are preserved;
 the learning loop was recovered from the conversation. Read each rights note before publishing.
 No probability of automated claims or universal copyright clearance is promised.</footer></body></html>
 """
@@ -429,9 +461,11 @@ def write_collection_pages(output, manifest):
                         "source_sha256": s["source_sha256"], "cover_sha256": s["cover_sha256"]}
                        for i, s in enumerate(tracks, 1)],
         }, indent=2) + "\n", encoding="utf-8", newline="\n")
-    (output / "catalog.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n")
     (output / "README.md").write_text(readme(songs), encoding="utf-8", newline="\n")
     (output / "index.html").write_text(gallery(songs), encoding="utf-8", newline="\n")
+    from circular_covers import install_circles
+    install_circles(output, manifest)
+    (output / "catalog.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def verify_cover(path, expected_hash):
@@ -456,14 +490,28 @@ def verify(output):
     if any(not re.fullmatch(r"[a-z]+", song["title"]) for song in songs):
         raise ValueError("Every song title must be one lowercase ASCII word.")
     folders = {path.name for path in output.iterdir() if path.is_dir()}
-    if folders != {bundle_path(song).parts[0] for song in songs}:
+    if folders != {bundle_path(song).parts[0] for song in songs} | {"Almost Us"}:
         raise ValueError("Unexpected or missing album/standalone folders.")
+    imported = json.loads((output / "Almost Us" / "import-manifest.json").read_text(encoding="utf-8"))
+    for record in imported["files"]:
+        if record["path"].startswith("STRUDEL/Almost Us/"):
+            path = output / Path(record["path"]).relative_to("STRUDEL")
+            if sha256(path) != record["sha256"]:
+                raise ValueError(f"Imported source bundle changed: {path}")
     expected_albums = album_sources()
+    from circular_covers import circle_sources, validate_circle_file
+    circular = manifest.get("circular_covers", {})
+    if circular and circular != {title: record for title, (_, record) in circle_sources().items()}:
+        raise ValueError("Stale circular-cover metadata.")
+    for record in circular.values():
+        validate_circle_file(output / record["file"], record["sha256"])
     if manifest.get("albums") != expected_albums:
         raise ValueError("Stale or missing album metadata.")
     for album in expected_albums:
         folder = output / album["directory"]
         expected = set(album["tracks"]) | {"cover.png", "README.md", "index.html", "album.json"}
+        if album["title"] in circular:
+            expected.add("cover-circle.png")
         if {p.name for p in folder.iterdir()} != expected:
             raise ValueError(f"Incomplete album: {folder}")
         verify_cover(folder / "cover.png", album["cover_sha256"])
@@ -483,10 +531,17 @@ def verify(output):
             raise ValueError(f"Stale album documentation: {folder}")
     covers = set()
     for song in songs:
+        reference = next(s for s in canonical if s["title"] == song["title"])
+        if any(song.get(key) != value for key, value in reference.items()):
+            raise ValueError(f"Stale song metadata: {song['title']}")
+        if song.get("duration_seconds") != round(duration(song), 6):
+            raise ValueError(f"Incorrect release duration: {song['title']}")
         if any(song.get(key) != value for key, value in location(song).items()):
             raise ValueError(f"Incorrect album membership/path: {song['title']}")
         folder = output / bundle_path(song)
         expected = {f"{song['title']}.strudel", "cover.png", "RIGHTS.md"}
+        if song["title"] in circular:
+            expected.add("cover-circle.png")
         if {path.name for path in folder.iterdir()} != expected:
             raise ValueError(f"Incomplete bundle: {folder}")
         if sha256(folder / f"{song['title']}.strudel") != song["source_sha256"]:
@@ -519,7 +574,8 @@ def verify(output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source-dir", type=Path)
+    parser.add_argument("--source-dir", type=Path, default=TOOLS / "sources",
+                        help="Canonical repository release sources; override only for an explicit import.")
     parser.add_argument("--output", type=Path, default=ROOT / "STRUDEL")
     parser.add_argument("--verify-only", action="store_true")
     args = parser.parse_args()
@@ -527,8 +583,6 @@ def main():
     if args.verify_only:
         verify(output)
         return
-    if args.source_dir is None:
-        parser.error("--source-dir is required when building")
     source_directory = args.source_dir.resolve(strict=True)
     if output.exists():
         raise FileExistsError(f"Refusing to overwrite an existing collection: {output}")
@@ -560,16 +614,18 @@ def main():
             records.append({
                 **song, **location(song), "duration_seconds": round(duration(song), 6),
                 "source_sha256": hashes[title], "cover_sha256": sha256(folder / "cover.png"),
-                "source_origin": "recovered-chat-example" if title == "euphoria" else "game-project-current-source",
+                "source_origin": "repository-release-score" if source_directory == (TOOLS / "sources").resolve()
+                                 else "explicit-source-import",
                 "cover_source": f"..\\artwork\\covers\\{title}\\{art_records[title]['source']}",
                 "cover_design": f"..\\artwork\\covers\\{title}\\design.json",
             })
             print(f"{number:02d}/14 {title}", flush=True)
         for name in ["CUE_SHEET.txt", "MENU_LEVEL01_TRANSITION.txt"]:
             shutil.copyfile(source_directory / name, stage / name)
+        shutil.copytree(ROOT / "STRUDEL" / "Almost Us", stage / "Almost Us")
         write_collection_pages(stage, {
             "created": research["review_date"],
-            "scope": "Latest version of 13 game scores/cues plus the original Eurodance learning loop.",
+            "scope": "Fourteen original 90-180 second release arrangements, including the extended Eurodance track.",
             "audio_rendered": False,
             "cover_art": artwork["description"],
             "albums": albums,

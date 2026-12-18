@@ -1,0 +1,15 @@
+{
+  "file": "01 - Finding a Home in You.mp3",
+  "encoder": "lamejs1.2.1",
+  "kbps": 192,
+  "sampleRate": 48000,
+  "channels": 2,
+  "wav_sha256": "1caa7bc13e2fac910961c154f9be0e9fc63941a7196ed16ddf686f97ea9544d4",
+  "mp3_sha256": "e6635ea9990b96aa620c6499b0a83195a7ffaf72290780dd8590d0028a7dfc82",
+  "bytes": 4032744,
+  "created": "2026-10-12T21:22:28.994Z",
+  "gapless": false,
+  "encoder_sha256": "891234b06a1e4bb91d73584d0083b42d14eb82057639c460978a4c33ea702979",
+  "album": "Almost Us",
+  "note": "Full-length derivative; MP3 encoder delay/padding applies. WAV is the exact-time master."
+}

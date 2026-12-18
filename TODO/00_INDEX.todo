@@ -1,0 +1,33 @@
+SubwooferLullabies workstream index
+
+Status: IN_PROGRESS
+Milestone: Playable PS1-style cassette archive and verified GitHub tracking
+Dependencies: None
+Purpose: Keep implementation, historical evidence, tracking, and user acceptance distinct.
+
+Tasks:
+- 01_MUSIC_CATALOGUE.todo - DONE: original fourteen-song catalogue and rights record.
+- 02_COVER_ARTWORK.todo - DONE: cover system and YeetThatGlowStick album packaging.
+- 03_PLAYABLE_CASSETTE_ARCHIVE.todo - DONE: Three.js cassette archive and Pages deployment.
+- 04_ROOM_PLAYER_AND_CRT.todo - DONE: room, Walkman, queue, CRT signals, and interactions.
+- 05_ALMOST_US_IMPORT.todo - DONE: thirteen-song Almost Us import and cinematic revision.
+- 06_CASSETTE_BACKS_AND_LIBRARY.todo - DONE: cassette backs, messy desk, and fixed library shelf.
+- 07_GITHUB_TRACKING.todo - DONE: verified issue/Project tracking adoption.
+- 08_DEVELOPMENT_LEDGER.todo - IN_PROGRESS: perpetual causal development history.
+
+Acceptance criteria:
+- Each actual workstream retains all eight required fields and explicit dependencies.
+- DONE describes verified implementation scope, not user approval or universal compatibility.
+- Index and perpetual ledger remain local navigation/history rather than ordinary issues.
+
+Completion evidence:
+- Repository history and current documentation were reviewed before reconstructing these workstreams.
+- Seven finite workstreams and one perpetual ledger are represented.
+- Historical entries explicitly identify backfilled evidence and do not backdate GitHub metadata.
+- Seven finite workstreams have permanent `sl-NN` identities, issue backlinks, and unique issue-containing Project items.
+- The tracking pilot, explicit idempotent rerun, historical backfill and independent GraphQL reconciliation completed without product publication.
+
+Completion log:
+- 2026-10-13: Product history through the Almost Us cinematic revision completed.
+- 2026-11-06: Numbered workstreams reconstructed from repository evidence.
+- 2026-11-06: GitHub issue/Project tracking adoption completed for all seven finite workstreams.

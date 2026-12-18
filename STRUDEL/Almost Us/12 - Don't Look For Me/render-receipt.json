@@ -1,0 +1,18 @@
+{
+  "peak": 0.48479434847831726,
+  "rms": 0.03402351322386724,
+  "frames": 7776000,
+  "sampleRate": 48000,
+  "nonfinite": 0,
+  "events": 367,
+  "title": "Don't Look For Me",
+  "seconds": 162,
+  "rendered_at": "2026-10-12T21:19:42.777Z",
+  "file": "12 - Don't Look For Me.wav",
+  "score_sha256": "5e408978017f0efd5879738cec0696e149669fb31df0522035e85b77633705bf",
+  "engine_sha256": "f2cdd64fd9295b482f5ae6f89d6b4f35be9d1aa1ec09e2016726d2d86f3ebb2e",
+  "bank_sha256": "a4ebea273902d44c5dee72f9e77a79e5a0337fe77f5747a500d590d906978c5c",
+  "wav_sha256": "be7c9912a4b09432ab8721602b98bc12f7130b5e8d093422f7fb9b9b0a821550",
+  "engine": "@strudel/core1.2.6 + superdough1.3.0",
+  "render": "Finite Strudel Haps through SuperDough, chunked48kHz stereo OfflineAudioContext; deterministic Web Audio room sends; no compressor/limiter."
+}

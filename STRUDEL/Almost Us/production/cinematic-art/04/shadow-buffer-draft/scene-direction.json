@@ -1,0 +1,21 @@
+{
+  "concept": "A conversation outlasting the night: an empty wraparound teal Art Deco diner booth, mismatched warm coffee cups and a rain-glazed coral dawn.",
+  "alt": "An empty teal leather corner booth embraces a chrome-rimmed cafe table with two different ceramic coffee cups, faint steam and a coffee ring. A brass opal lamp glows beside soaring windows overlooking a lavender-coral dawn.",
+  "title_position": "bottom",
+  "title_color": "#F7E8D2",
+  "exposure": 0.55,
+  "id": 4,
+  "title": "Until Morning",
+  "color": "#427778",
+  "size": 3000,
+  "engine": "BLENDER_EEVEE_NEXT",
+  "samples": 128,
+  "people": false,
+  "blender_version": "4.5.14 LTS",
+  "source_sha256": {
+    "artlib.py": "93cda79cd9297765ce2ec74d66bf7f1a5ce3c3405227daa97b23e30833f139de",
+    "render_cover.py": "1fd3dcca130af2b286e662df1ffacca2c250105f7ca70bf789664e1f1228f6fe",
+    "scenes_signal.py": "3e7a1d46e1ef4e35bc1eb621733c8ee26af72c084525ed2b9aac42723bf0fef7"
+  },
+  "origin": "Original procedural3D artwork; no external photography, stock images or human models."
+}

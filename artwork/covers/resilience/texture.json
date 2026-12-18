@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "title": "resilience",
+  "medium": "pixel",
+  "light": [
+    172,
+    167,
+    167
+  ],
+  "layers": [
+    "texture-dither",
+    "texture-hatching"
+  ],
+  "regions": [
+    {
+      "name": "curved outfall inner wall",
+      "layer": "architecture",
+      "shape": {
+        "annulus": [
+          136,
+          117,
+          88,
+          88,
+          0.57,
+          0.98
+        ],
+        "clip": [
+          0,
+          20,
+          255,
+          164
+        ]
+      },
+      "mapping": {
+        "kind": "curve",
+        "center": [
+          136,
+          117
+        ],
+        "radii": [
+          88,
+          88
+        ]
+      },
+      "strength": 0.9,
+      "spacing": 5
+    },
+    {
+      "name": "outfall metal collar",
+      "layer": "architecture",
+      "shape": {
+        "annulus": [
+          136,
+          117,
+          102,
+          102,
+          0.925,
+          0.97
+        ],
+        "clip": [
+          0,
+          20,
+          255,
+          164
+        ]
+      },
+      "mapping": {
+        "kind": "curve",
+        "center": [
+          136,
+          117
+        ],
+        "radii": [
+          102,
+          102
+        ]
+      },
+      "strength": 0.45,
+      "spacing": 5
+    }
+  ],
+  "protection": "Original layers, opaque occluders, water, highlight cores, joints and silhouettes.",
+  "hatch_strength": 1.0,
+  "dither_strength": 1.0
+}

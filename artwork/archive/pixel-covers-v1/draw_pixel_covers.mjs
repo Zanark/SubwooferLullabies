@@ -1,45 +1,35 @@
-// Historical recipe, retained for provenance. Use tools/cover_pipeline.py for current artwork.
+// Maintained archival recipe; never installs or changes the current artwork.
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 
 const { values } = parseArgs({
   options: {
-    handoff: { type: 'string' },
-    output: { type: 'string' },
     'studio-root': { type: 'string' },
-    refresh: { type: 'boolean', default: false },
+    check: { type: 'boolean', default: false },
+    snapshot: { type: 'string' },
+    merge: { type: 'string' },
   },
 });
-for (const key of ['handoff', 'output', 'studio-root']) {
-  assert.ok(values[key], `Required: --${key}`);
-}
-const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
-const output = resolve(values.output);
+assert.ok(values['studio-root'], 'Required: --studio-root');
+assert.equal([values.check, values.snapshot, values.merge].filter(Boolean).length, 1,
+  'Choose --check, --snapshot <file>, or --merge <pre-edit-recipe-snapshot>.');
+const directory = dirname(fileURLToPath(import.meta.url));
+const root = resolve(directory, '..', '..', '..');
 const model = await import(pathToFileURL(join(values['studio-root'], 'web', 'lib', 'model.js')));
-const { encodePng } = await import(pathToFileURL(join(values['studio-root'], 'scripts', 'png.mjs')));
 const hash = (bytes) => createHash('sha256').update(bytes).digest('hex');
-const handoffBytes = readFileSync(values.handoff);
-const handoff = JSON.parse(handoffBytes);
-const baseline = model.validateProject(handoff.project);
-assert.equal(handoff.proposal, null, 'Do not overwrite another pending proposal.');
-assert.ok(Number.isInteger(handoff.revision), 'A saved baseline revision is required.');
-assert.ok(baseline.layers.every((l) => !l.locked), 'Locked artwork requires a separate preservation plan.');
-assert.ok(baseline.frames.every((f) => Object.values(f.cels).every((cel) => cel.every((p) => p === null))),
-  'This composition-replacement drawing task was prepared against a blank baseline.');
-const songs = JSON.parse(readFileSync(join(root, 'tools', 'song_catalog.json'), 'utf8'));
 const producer = 'subwooferlullabies-spritecanvas-pixel-covers-v1';
-const revisionNote = '2026-09-27: character depictions remain removed; decorative droplet symbols removed from Anticipation, Vulnerability, Curiosity, Resilience and Serenity, including native/preview/full exports and matching collection frames. Environmental water, reflections and ripples retained; nine other covers preserved byte-for-byte.';
-if (existsSync(output)) {
-  assert.ok(values.refresh, 'Existing output: use --refresh only for this local draft.');
-  const previous = JSON.parse(readFileSync(join(output, 'manifest.json')));
-  assert.equal(previous.producer, producer);
-  assert.equal(previous.baseline_sha256, hash(handoffBytes), 'Rebase changed baselines; do not swap revisions.');
-}
-mkdirSync(output, { recursive: true });
+const manifest = JSON.parse(readFileSync(join(directory, 'manifest.json')));
+assert.equal(manifest.producer, producer);
+const catalog = JSON.parse(readFileSync(join(root, 'tools', 'song_catalog.json')));
+const songs = manifest.songs.map((record) => {
+  const song = catalog.find((entry) => entry.title.toLowerCase() === record.title.toLowerCase());
+  assert.ok(song, `Missing archived recipe input: ${record.title}`);
+  return { ...song, title: record.title };
+});
 
 const SIZE = 128;
 const layerNames = [
@@ -156,9 +146,70 @@ class Drawing {
     for (const [px, py] of model.shapePoints('rect', Math.round(x), Math.round(y),
       Math.round(x + w - 1), Math.round(y + h - 1), filled)) this.pixel(px, py, tint);
   }
-  ellipse(x, y, rx, ry, tint, filled = true) {
+  coverage(x, y, amount, tint) {
+    if (amount > (bayer[(y & 3) * 4 + (x & 3)] + 0.5) / 16) this.pixel(x, y, tint);
+  }
+  ellipse(x, y, rx, ry, tint, filled = true, feather = 0) {
+    if (filled && feather) {
+      for (let py = Math.floor(y - ry - feather); py <= y + ry + feather; py++) {
+        for (let px = Math.floor(x - rx - feather); px <= x + rx + feather; px++) {
+          const distance = (1 - Math.hypot((px - x) / rx, (py - y) / ry)) * Math.min(rx, ry);
+          this.coverage(px, py, 0.5 + distance / feather, tint);
+        }
+      }
+      return;
+    }
     for (const [px, py] of model.shapePoints('ellipse', Math.round(x - rx), Math.round(y - ry),
       Math.round(x + rx), Math.round(y + ry), filled)) this.pixel(px, py, tint);
+  }
+  lightField(field, tints) {
+    for (let y = 18; y <= 101; y++) for (let x = 5; x <= 122; x++) {
+      const level = Math.max(0, Math.min(1, field(x, y))) * (tints.length - 1);
+      const low = Math.floor(level);
+      const index = low + (level - low > (bayer[(y & 3) * 4 + (x & 3)] + 0.5) / 16 ? 1 : 0);
+      if (tints[index] !== null) this.pixel(x, y, tints[index]);
+    }
+  }
+  rgbLightField(field, tint) {
+    const colors = this.colors.map((color) => model.rgba(color).slice(0, 3));
+    const target = colors[tint];
+    const layers = layerNames.slice(0, layerNames.findIndex(([id]) => id === this.layer) + 1).map(([id]) => this.cels[id]);
+    for (let y = 18; y <= 101; y++) for (let x = 5; x <= 122; x++) {
+      const amount = Math.max(0, Math.min(1, field(x, y)));
+      if (!amount) continue;
+      const pixel = y * SIZE + x;
+      let under = this.colors[0];
+      for (const cel of layers) if (cel[pixel]) under = cel[pixel];
+      const base = model.rgba(under);
+      const wanted = target.map((channel, i) => base[i] + (channel - base[i]) * amount);
+      let score = Infinity, chosen = 0, other = 0, weight = 0;
+      for (let a = 0; a < colors.length; a++) for (let b = a; b < colors.length; b++) {
+        const vector = colors[b].map((channel, i) => channel - colors[a][i]);
+        const length = vector.reduce((sum, channel) => sum + channel * channel, 0);
+        const blend = length ? Math.max(0, Math.min(1,
+          vector.reduce((sum, channel, i) => sum + channel * (wanted[i] - colors[a][i]), 0) / length)) : 0;
+        const error = wanted.reduce((sum, channel, i) => sum + (channel - colors[a][i] - vector[i] * blend) ** 2, 0);
+        // Prefer neighboring RGB shades over noisy mixtures of distant palette colors.
+        const cost = error + 0.04 * blend * (1 - blend) * length;
+        if (cost < score) { score = cost; chosen = a; other = b; weight = blend; }
+      }
+      this.pixel(x, y, weight > (bayer[(y & 3) * 4 + (x & 3)] + 0.5) / 16 ? other : chosen);
+    }
+  }
+  glow(cx, cy, rx, ry, tints, strength = 1) {
+    this.lightField((x, y) => strength * Math.max(0, 1 - Math.hypot((x - cx) / rx, (y - cy) / ry)), tints);
+  }
+  beam(ax, ay, bx, by, startWidth, endWidth, tints, strength = 1, translucent = false) {
+    const dx = bx - ax, dy = by - ay, length = Math.hypot(dx, dy);
+    const field = (x, y) => {
+      const along = ((x - ax) * dx + (y - ay) * dy) / (length * length);
+      if (along < 0 || along > 1) return 0;
+      const across = Math.abs((x - ax) * dy - (y - ay) * dx) / length;
+      const width = startWidth + (endWidth - startWidth) * along;
+      return strength * Math.max(0, 1 - across / width) * (1 - along * 0.38);
+    };
+    if (translucent) this.rgbLightField(field, tints.at(-1));
+    else this.lightField(field, tints);
   }
   polygon(points, tint) {
     const minY = Math.ceil(Math.min(...points.map((p) => p[1])));
@@ -205,7 +256,14 @@ class Drawing {
   ripples(x, y, radius = 20, count = 4, tint = 6) {
     for (let i = 0; i < count; i++) this.ellipse(x, y + i * 2, radius + i * 6, 2 + i * 2, i % 2 ? 4 : tint, false);
   }
-  arch(cx, cy, radius, bottom, tint) {
+  arch(cx, cy, radius, bottom, tint, feather = 0) {
+    if (feather) {
+      for (let y = 18; y < bottom; y++) for (let x = 5; x <= 122; x++) {
+        const distance = radius - (y < cy ? Math.hypot(x - cx, y - cy) : Math.abs(x - cx));
+        this.coverage(x, y, 0.5 + distance / feather, tint);
+      }
+      return;
+    }
     const points = [[cx - radius, bottom], [cx - radius, cy]];
     for (let i = 0; i <= 32; i++) {
       const a = Math.PI + Math.PI * i / 32;
@@ -251,8 +309,8 @@ function draw(song, index) {
     case 'threshold': {
       d.use('architecture');
       d.bricks([5, 18, 118, 72], 2, 1);
-      for (const [r, cy, tint] of [[51, 63, 5], [47, 63, 3], [43, 63, 0], [35, 62, 4], [31, 62, 2], [27, 62, 0], [18, 62, 3], [15, 62, 0]]) {
-        d.arch(64, cy, r, 91, tint);
+      for (const [r, cy, tint, feather] of [[51, 63, 5, 0], [47, 63, 3, 4], [43, 63, 0, 5], [35, 62, 4, 3], [31, 62, 2, 4], [27, 62, 0, 5], [18, 62, 3, 3], [15, 62, 0, 4]]) {
+        d.arch(64, cy, r, 91, tint, feather);
       }
       for (let a = Math.PI + 0.14; a < Math.PI * 2; a += 0.22) {
         d.line(64 + Math.cos(a) * 44, 63 + Math.sin(a) * 44, 64 + Math.cos(a) * 50, 63 + Math.sin(a) * 50, 1);
@@ -263,8 +321,10 @@ function draw(song, index) {
       d.use('foreground').polygon([[5, 88], [56, 74], [73, 74], [122, 88], [122, 102], [5, 102]], 1);
       d.path([[8, 98], [53, 78], [75, 78], [119, 98]], 4);
       d.ripples(66, 88, 10, 3);
-      d.use('lighting').rod(66, 68, -3, 12);
-      d.specks(20, [23, 25, 84, 50], 4);
+      d.use('foreground').glow(65, 91, 13, 5, [null, 2, 3, 4], 0.8);
+      d.line(62, 91, 67, 91, 6); d.line(64, 94, 68, 94, 4);
+      d.rod(62, 87, 7, 0);
+      d.use('lighting').specks(20, [23, 25, 84, 50], 4);
       break;
     }
     case 'fracture': {
@@ -285,19 +345,22 @@ function draw(song, index) {
       d.path([[63, 48], [57, 55], [60, 62]], 4);
       d.use('lighting').rod(63, 63, 8, 11, 11);
       d.pixel(83, 42, 11); d.pixel(43, 57, 12);
-      d.use('foreground').ellipse(66, 101, 55, 15, 0);
+      d.use('details').line(63, 21, 61, 27, 15);
+      d.line(94, 43, 92, 47, 15);
+      d.use('foreground').ellipse(66, 101, 55, 15, 0, true, 7);
       d.ripples(66, 92, 8, 3, 5);
       break;
     }
     case 'ledge': {
       d.use('architecture').arch(73, 61, 46, 105, 3);
-      d.arch(73, 61, 43, 105, 1);
-      d.arch(73, 61, 34, 105, 2);
-      d.arch(73, 61, 32, 105, 0);
+      d.arch(73, 61, 43, 105, 1, 4);
+      d.arch(73, 61, 34, 105, 2, 3);
+      d.arch(73, 61, 32, 105, 0, 4);
       d.rect(8, 19, 6, 61, 2); d.line(10, 20, 10, 75, 4);
       d.polygon([[98, 54], [122, 49], [122, 58], [97, 62]], 3);
       d.line(99, 54, 120, 50, 5);
-      d.polygon([[89, 37], [110, 34], [110, 38], [92, 42]], 2);
+      d.polygon([[89, 37], [122, 32], [122, 37], [92, 42]], 2);
+      d.path([[92, 42], [121, 53], [121, 37]], 1, 2);
       d.use('subject').polygon([[5, 80], [34, 71], [45, 74], [49, 80], [44, 102], [5, 102]], 0);
       d.path([[5, 80], [34, 71], [45, 74]], 5);
       d.use('details').line(14, 82, 21, 80, 2);
@@ -309,17 +372,17 @@ function draw(song, index) {
     }
     case 'discovery': {
       d.use('architecture');
-      d.arch(64, 58, 44, 103, 3); d.arch(64, 58, 40, 103, 1);
+      d.arch(64, 58, 44, 103, 3); d.arch(64, 58, 40, 103, 1, 5);
       d.bricks([5, 88, 118, 14], 2, 0);
+      d.rect(42, 77, 5, 14, 1); d.rect(83, 76, 5, 15, 1);
+      d.line(42, 80, 42, 89, 4); d.line(83, 78, 83, 89, 3);
       d.use('subject').polygon([[35, 67], [63, 55], [94, 65], [66, 82]], 5);
       d.polygon([[35, 67], [65, 80], [65, 88], [36, 77]], 10);
       d.polygon([[65, 80], [94, 65], [94, 75], [65, 88]], 3);
       d.polygon([[40, 64], [63, 55], [87, 65], [64, 75]], 0);
       d.path([[36, 66], [63, 54], [94, 64]], 11);
-      d.use('lighting').rod(54, 55, 14, -14);
-      d.line(56, 56, 71, 41, 12);
-      d.star(80, 43, 12, 3); d.star(43, 40, 7, 2);
-      d.star(85, 78, 6, 1);
+      d.use('lighting').glow(64, 62, 23, 14, [null, 3, 4, 6], 0.6);
+      d.rod(53, 67, 18, -9);
       d.use('details').rect(58, 80, 5, 3, 11);
       d.line(44, 72, 54, 76, 5);
       d.use('foreground').ripples(65, 96, 14, 1, 4);
@@ -327,6 +390,7 @@ function draw(song, index) {
     }
     case 'cassette': {
       d.use('architecture').bricks([5, 18, 118, 66], 2, 1);
+      d.glow(67, 62, 47, 35, [null, 2, 3, 5], 0.7);
       d.path([[12, 64], [12, 32], [40, 32]], 7, 2);
       d.path([[35, 27], [41, 32], [35, 37]], 8);
       d.rect(7, 84, 116, 4, 5);
@@ -346,12 +410,15 @@ function draw(song, index) {
       }
       d.line(55, 59, 78, 59, 5); d.line(55, 65, 78, 65, 5);
       d.polygon([[48, 74], [86, 74], [91, 81], [43, 81]], 5);
+      d.rect(37, 80, 7, 5, 0); d.rect(89, 80, 7, 5, 0);
+      d.line(38, 84, 45, 84, 1); d.line(88, 84, 97, 84, 1);
       d.use('details').text('PLAY', 38, 47, 0);
       for (const x of [35, 96]) for (const y of [44, 75]) d.pixel(x, y, 13);
       d.use('foreground').path([[15, 94], [25, 90], [35, 93], [28, 96], [15, 94]], 5);
       break;
     }
     case 'ladder': {
+      d.use('atmosphere').beam(65, 22, 65, 102, 10, 40, [null, 1, 2, 3, 5], 0.8);
       d.use('architecture');
       d.polygon([[5, 18], [42, 18], [28, 102], [5, 102]], 2);
       d.polygon([[89, 18], [122, 18], [122, 102], [108, 102]], 2);
@@ -361,24 +428,38 @@ function draw(song, index) {
       }
       d.polygon([[54, 18], [76, 18], [73, 28], [57, 28]], 12);
       d.rect(58, 18, 13, 6, 14);
+      for (const y of [49, 86]) {
+        const left = 59 - 16 * (y - 25) / 76;
+        const right = 71 + 17 * (y - 25) / 76;
+        const wallLeft = 42 - 14 * (y - 18) / 84;
+        const wallRight = 89 + 19 * (y - 18) / 84;
+        d.line(wallLeft, y + 2, left, y, 5, 2);
+        d.line(right, y, wallRight, y + 2, 5, 2);
+        d.rect(Math.round(wallLeft) - 1, y, 3, 5, 10);
+        d.rect(Math.round(wallRight) - 1, y, 3, 5, 10);
+      }
       d.use('subject');
-      d.line(58, 29, 43, 101, 10, 3);
-      d.line(72, 29, 88, 101, 10, 3);
-      d.line(58, 29, 43, 101, 11);
-      d.line(72, 29, 88, 101, 12);
-      for (let y = 32; y < 103; y += 7) {
-        const half = 7 + (y - 29) * 0.21;
+      d.line(59, 25, 43, 101, 10, 3);
+      d.line(71, 25, 88, 101, 10, 3);
+      d.line(59, 25, 43, 101, 11);
+      d.line(71, 25, 88, 101, 12);
+      for (const y of [32, 37, 43, 49, 56, 64, 74, 86, 99]) {
+        const left = 59 - 16 * (y - 25) / 76;
+        const right = 71 + 17 * (y - 25) / 76;
         if (y === 74) {
-          d.line(65 - half, y, 62, y + 1, 5, 3);
-          d.line(65 - half, y, 62, y + 1, 11);
-          d.line(69, y, 73 + half - 7, y, 5, 3);
-          d.line(69, y, 73 + half - 7, y, 11);
+          d.line(left, y, 62, y + 1, 5, 3);
+          d.line(left, y, 62, y + 1, 11);
+          d.line(69, y, right, y, 5, 3);
+          d.line(69, y, right, y, 11);
         } else {
-          d.line(65 - half, y, 73 + half - 7, y, 5, 3);
-          d.line(65 - half, y, 73 + half - 7, y, 11);
+          d.line(left, y, right, y, 5, 3);
+          d.line(left, y, right, y, 11);
         }
       }
       d.use('details').line(77, 68, 81, 69, 10);
+      d.line(79, 72, 84, 72, 5); d.line(79, 76, 83, 76, 5);
+      d.rect(56, 26, 5, 2, 5); d.rect(72, 26, 5, 2, 5);
+      d.line(40, 101, 48, 101, 5); d.line(85, 101, 94, 101, 5);
       d.use('lighting').rod(81, 70, -1, 8);
       d.use('lighting').specks(21, [46, 29, 39, 46], 6);
       d.use('foreground').polygon([[5, 95], [20, 91], [33, 101], [5, 103]], 0);
@@ -391,6 +472,7 @@ function draw(song, index) {
       d.rect(50, 27, 44, 63, 0);
       d.rect(52, 29, 40, 59, 1);
       d.rect(54, 30, 36, 56, 0);
+      d.glow(71, 72, 18, 17, [null, 1, 2, 10], 0.7);
       d.line(53, 51, 90, 51, 5);
       d.line(53, 76, 90, 76, 5);
       d.line(94, 26, 94, 90, 7);
@@ -404,6 +486,7 @@ function draw(song, index) {
       d.rect(67, 68, 8, 8, 10);
       d.ellipse(71, 71, 3, 3, 11);
       d.pixel(70, 70, 12);
+      d.rect(51, 91, 4, 4, 1); d.rect(89, 91, 4, 4, 1);
       d.specks(12, [49, 25, 46, 3], 10);
       d.use('lighting').pixel(72, 71, 13);
       d.use('foreground').ripples(67, 98, 13, 1, 3);
@@ -411,9 +494,11 @@ function draw(song, index) {
     }
     case 'beam': {
       d.use('architecture').arch(94, 60, 43, 103, 4);
-      d.arch(94, 60, 39, 103, 1);
-      d.arch(94, 60, 26, 103, 3);
-      d.arch(94, 60, 22, 103, 0);
+      d.arch(94, 60, 39, 103, 1, 5);
+      d.arch(94, 60, 26, 103, 3, 3);
+      d.arch(94, 60, 22, 103, 0, 5);
+      d.polygon([[25, 82], [59, 82], [63, 91], [25, 99]], 2);
+      d.line(25, 82, 59, 82, 5);
       d.use('subject').path([[29, 62], [18, 69], [29, 77]], 5, 3);
       d.rect(30, 58, 29, 24, 0);
       d.rect(31, 59, 25, 20, 10);
@@ -421,10 +506,7 @@ function draw(song, index) {
       d.ellipse(57, 69, 8, 12, 5);
       d.ellipse(58, 69, 6, 9, 11);
       d.ellipse(59, 69, 4, 7, 12);
-      d.use('lighting').polygon([[65, 67], [117, 33], [117, 94], [65, 73]], 10);
-      d.polygon([[65, 68], [114, 45], [114, 84], [65, 72]], 5);
-      d.polygon([[65, 69], [111, 54], [111, 77], [65, 71]], 11);
-      d.line(65, 70, 90, 67, 12);
+      d.use('lighting').beam(64, 69, 126, 69, 6, 30, [null, 12], 0.72, true);
       d.pixel(60, 67, 14); d.pixel(60, 68, 14);
       d.specks(16, [74, 51, 36, 29], 12);
       d.use('foreground').polygon([[5, 97], [32, 87], [56, 91], [97, 94], [122, 88], [122, 103], [5, 103]], 1);
@@ -433,16 +515,15 @@ function draw(song, index) {
     }
     case 'current': {
       d.use('architecture').ellipse(66, 59, 44, 39, 5);
-      d.ellipse(66, 59, 39, 34, 0);
-      d.ellipse(66, 59, 33, 28, 4);
-      d.ellipse(66, 59, 29, 24, 1);
-      d.ellipse(66, 59, 21, 18, 3);
-      d.ellipse(66, 59, 18, 15, 0);
+      d.ellipse(66, 59, 39, 34, 0, true, 5);
+      d.rgbLightField((x, y) => {
+        const depth = Math.hypot((x - 66) / 38, (y - 59) / 33);
+        return depth < 1 ? depth * depth * 0.85 : 0;
+      }, 4);
       for (let a = 0; a < Math.PI * 2; a += Math.PI / 6) {
         d.ellipse(66 + Math.cos(a) * 41, 59 + Math.sin(a) * 36, 1, 1, 11);
       }
       d.rect(5, 26, 10, 65, 1); d.line(8, 27, 8, 81, 5, 2);
-      d.use('subject').rod(83, 69, -8, 8);
       d.use('foreground');
       d.polygon([[5, 79], [35, 71], [65, 76], [94, 70], [122, 75], [122, 104], [5, 104]], 2);
       for (let j = 0; j < 8; j++) {
@@ -454,16 +535,18 @@ function draw(song, index) {
         d.line(x, y, x + 9, y, 8);
         d.pixel(x + 11, y - 1, 6);
       }
+      d.line(77, 82, 92, 82, 1);
+      d.rod(79, 80, 9, 1);
+      d.line(82, 86, 90, 86, 6); d.line(80, 89, 86, 89, 4);
       break;
     }
     case 'roots': {
       d.use('architecture').arch(65, 45, 43, 105, 3);
-      d.arch(65, 45, 38, 105, 1);
-      d.ellipse(65, 23, 27, 13, 11); d.ellipse(65, 23, 20, 9, 13);
+      d.arch(65, 45, 38, 105, 1, 5);
+      d.ellipse(65, 23, 27, 13, 11, true, 4); d.ellipse(65, 23, 20, 9, 13, true, 3);
       d.use('lighting');
-      for (const [a, b, end] of [[51, 54, 27], [61, 67, 71], [76, 80, 109]]) {
-        d.polygon([[a, 26], [b, 26], [end + 11, 96], [end - 9, 96]], 4);
-        d.line(a, 30, end, 94, 6);
+      for (const x of [49, 65, 81]) {
+        d.beam(x, 29, x + 12, 100, 3, 8, [null, 8], 0.44, true);
       }
       d.use('details');
       for (const [x, depth] of [[12, 34], [23, 22], [35, 31], [93, 23], [107, 38], [120, 30]]) {
@@ -481,9 +564,9 @@ function draw(song, index) {
     }
     case 'surface': {
       d.use('atmosphere').rect(5, 18, 118, 83, 8);
-      d.rect(5, 57, 118, 44, 9);
-      d.ellipse(82, 34, 15, 14, 12);
-      d.ellipse(82, 34, 12, 11, 13);
+      for (let y = 53; y < 102; y++) for (let x = 5; x <= 122; x++) d.coverage(x, y, (y - 53) / 8, 9);
+      d.ellipse(82, 34, 17, 16, 9, true, 8);
+      d.ellipse(82, 34, 12, 11, 14, true, 3);
       d.rect(15, 32, 29, 5, 13); d.rect(22, 28, 15, 5, 13);
       d.rect(87, 45, 31, 4, 13); d.rect(101, 42, 13, 4, 13);
       d.use('architecture');
@@ -495,12 +578,15 @@ function draw(song, index) {
       d.line(22, 76, 8, 102, 10); d.line(102, 76, 122, 102, 10);
       d.use('subject').ellipse(65, 83, 25, 12, 5);
       d.ellipse(65, 82, 22, 10, 0);
-      d.ellipse(65, 81, 19, 8, 1);
+      d.ellipse(65, 81, 19, 8, 1, true, 3);
       d.line(46, 80, 55, 76, 6); d.line(59, 73, 72, 73, 13);
-      d.use('details').ellipse(29, 83, 10, 6, 10);
-      for (let y = 80; y < 87; y += 2) d.line(23, y, 34, y, 5);
-      d.use('lighting').rod(66, 59, -4, 10);
-      d.path([[80, 51], [73, 52], [69, 56]], 6);
+      d.use('details').ellipse(22, 82, 22, 10, 10);
+      for (let y = 75; y < 90; y += 2) {
+        const half = Math.sqrt(1 - ((y - 82) / 10) ** 2) * 18;
+        d.line(22 - half, y, 22 + half, y, 5);
+      }
+      d.use('details').line(91, 90, 104, 87, 10);
+      d.use('lighting').rod(92, 88, 10, -2);
       d.use('foreground').path([[109, 97], [108, 86], [112, 89], [116, 81]], 4);
       d.line(108, 92, 104, 88, 6);
       break;
@@ -508,10 +594,26 @@ function draw(song, index) {
     case 'journey': {
       d.use('architecture').polygon([[5, 18], [29, 18], [38, 103], [5, 103]], 1);
       d.polygon([[98, 18], [122, 18], [122, 103], [99, 103]], 1);
-      d.ellipse(67, 23, 18, 8, 11); d.ellipse(67, 22, 13, 5, 13);
-      const route = [[34, 95], [83, 81], [44, 67], [85, 52], [49, 39], [67, 28]];
-      d.use('subject').path(route, 10, 4);
-      d.path(route, 11);
+      d.ellipse(67, 23, 18, 8, 11, true, 5); d.ellipse(67, 22, 13, 5, 13, true, 3);
+      const route = [[34, 95], [83, 81], [44, 67], [85, 52], [49, 39], [67, 26]];
+      for (const [x, y, wall] of [[34, 95, 30], [83, 81, 102], [44, 67, 33], [85, 52, 101], [49, 39, 31]]) {
+        d.polygon([[wall, y], [x, y], [wall, y + 10]], 3);
+        d.line(wall, y, x, y, 5, 2);
+      }
+      d.use('subject');
+      for (let i = 1; i < route.length; i++) {
+        const [ax, ay] = route[i - 1], [bx, by] = route[i];
+        const steps = Math.ceil(Math.abs(bx - ax) / 5);
+        let previousX = ax, previousY = ay;
+        for (let step = 1; step <= steps; step++) {
+          const x = Math.round(ax + (bx - ax) * step / steps);
+          const y = Math.round(ay + (by - ay) * step / steps);
+          d.rect(Math.min(previousX, x), y + 1, Math.abs(x - previousX) + 1, 4, 10);
+          d.line(previousX, previousY, previousX, y, 5);
+          d.line(previousX, y, x, y, 11);
+          previousX = x; previousY = y;
+        }
+      }
       for (const [x, y] of route) {
         d.rect(x - 5, y + 1, 12, 3, 5);
         d.pixel(x, y - 1, 12);
@@ -530,10 +632,11 @@ function draw(song, index) {
     }
     case 'stillness': {
       d.use('atmosphere');
-      d.polygon([[35, 18], [39, 18], [19, 96], [8, 96]], 3);
-      d.polygon([[68, 18], [74, 18], [60, 101], [45, 101]], 4);
-      d.polygon([[102, 18], [105, 18], [109, 93], [98, 94]], 3);
+      for (const x of [37, 71, 104]) d.beam(x, 18, x - 12, 102, 3, 9, [null, 2, 3, 4], 0.9);
+      d.ellipse(64, 103, 64, 12, 1, true, 5);
       d.use('architecture');
+      d.line(82, 66, 84, 95, 1, 3);
+      d.line(83, 70, 85, 94, 4);
       for (const [x, y] of [[11, 94], [17, 97], [111, 97], [117, 93]]) {
         d.path([[x, y], [x - 3, y - 10], [x + 1, y - 18], [x - 2, y - 26]], 5);
         d.line(x, y - 11, x + 5, y - 15, 4);
@@ -547,37 +650,44 @@ function draw(song, index) {
       d.rect(39, 73, 40, 5, 13);
       for (let x = 43; x < 79; x += 4) d.line(x, 73, x, 77, 5);
       for (const x of [42, 46, 54, 58, 62, 70, 74]) d.rect(x, 73, 2, 3, 0);
-      d.rect(40, 80, 3, 11, 1); d.rect(76, 80, 3, 10, 1);
-      d.line(40, 81, 40, 89, 6); d.line(76, 81, 76, 87, 5);
+      d.rect(40, 80, 3, 16, 1); d.rect(76, 80, 3, 16, 1);
+      d.line(40, 81, 40, 94, 6); d.line(76, 81, 76, 94, 5);
       d.use('details').rect(55, 88, 12, 2, 3);
-      d.rect(56, 90, 2, 4, 1); d.rect(64, 90, 2, 4, 1);
+      d.rect(56, 90, 2, 6, 1); d.rect(64, 90, 2, 6, 1);
       d.use('lighting');
       d.ellipse(96, 49, 2, 2, 6, false); d.ellipse(91, 37, 1, 1, 7, false);
       d.ellipse(25, 53, 1, 1, 5, false);
-      d.use('foreground').ripples(62, 96, 25, 2, 4);
+      d.use('foreground').ellipse(64, 97, 29, 3, 0, true, 3);
+      for (const [x, y, width] of [[23, 98, 11], [87, 99, 15], [51, 100, 13]]) d.line(x, y, x + width, y, 4);
       d.specks(15, [20, 94, 89, 6], 5);
       break;
     }
     case 'pulse': {
       d.use('architecture');
+      d.rect(60, 77, 8, 11, 2); d.line(60, 85, 68, 85, 5);
       for (let x = 7; x < 120; x += 10) {
         const h = 8 + Math.floor(d.random() * 25);
         d.rect(x, 81 - h, 8, h, 1);
         d.line(x, 82 - h, x + 6, 82 - h, 5);
         for (let y = 86 - h; y < 77; y += 5) d.rect(x + 2, y, 2, 1, 6);
       }
-      d.use('subject').ellipse(64, 53, 34, 32, 10);
-      d.ellipse(64, 53, 31, 29, 11);
-      d.ellipse(64, 53, 28, 26, 0);
+      d.use('subject').ellipse(64, 53, 35, 33, 10, true, 6);
+      d.ellipse(64, 53, 31, 29, 11, true, 3);
+      d.ellipse(64, 53, 28, 26, 0, true, 3);
       for (const r of [24, 20, 16, 12]) d.ellipse(64, 53, r, r - 2, 5, false);
       d.ellipse(64, 53, 6, 6, 7); d.ellipse(64, 53, 2, 2, 0);
       d.use('lighting');
       const wave = [[16, 58], [36, 58], [44, 49], [49, 66], [57, 36], [67, 74], [77, 44], [85, 60], [94, 52], [103, 58], [115, 58]];
       d.path(wave, 6, 3); d.path(wave, 9);
+      d.glow(57, 36, 8, 8, [null, 6, 9], 0.4);
+      d.glow(67, 74, 8, 8, [null, 6, 9], 0.4);
       d.star(28, 29, 12, 2); d.star(102, 28, 7, 2);
       d.use('foreground').rect(5, 86, 118, 17, 0);
       for (const y of [86, 90, 96, 102]) d.line(5, y, 122, y, 6);
       for (let x = -40; x < 180; x += 22) d.line(64 + (x - 64) * 0.3, 86, x, 103, 5);
+      d.polygon([[46, 89], [50, 81], [55, 89]], 2);
+      d.polygon([[73, 89], [78, 81], [82, 89]], 2);
+      d.line(46, 89, 55, 89, 5); d.line(73, 89, 82, 89, 5);
       break;
     }
     default: throw new Error(`No cover composition for ${song.scene}`);
@@ -586,76 +696,46 @@ function draw(song, index) {
 }
 
 const drawings = songs.map(draw);
-const candidateInput = structuredClone(baseline);
-candidateInput.name = 'Subwoofer Lullabies - 14 static pixel covers';
-candidateInput.width = SIZE; candidateInput.height = SIZE;
-candidateInput.layers = layerNames.map(([id, name]) => ({
-  id: `cover-${id}`, name, visible: true, locked: false, opacity: 1,
-}));
-candidateInput.palette = [...new Set(drawings.flatMap((d) => d.colors))];
-candidateInput.frames = drawings.map((d) => ({
-  id: `cover-${d.song.title.toLowerCase()}`,
-  duration: 10000,
-  cels: Object.fromEntries(layerNames.map(([id]) => [`cover-${id}`, d.cels[id]])),
-}));
-const candidate = model.validateProject(candidateInput);
-assert.equal(candidate.id, baseline.id);
-assert.equal(candidate.frames.length, 14);
-assert.ok(SIZE * SIZE * candidate.layers.length * candidate.frames.length <= model.LIMITS.cells);
-assert.ok(candidate.palette.length <= 256);
-const candidateBytes = Buffer.from(JSON.stringify(candidate) + '\n');
-assert.ok(candidateBytes.length + handoffBytes.length < 30 * 1024 * 1024, 'Leave API request headroom.');
-writeFileSync(join(output, 'collection.spritecanvas.json'), candidateBytes);
-const records = [];
-const imageHashes = new Set();
-for (const [i, song] of songs.entries()) {
-  const folder = join(output, song.title);
-  mkdirSync(folder, { recursive: true });
-  const single = model.validateProject({
-    ...candidate, name: `${song.title} - editable pixel cover`,
-    palette: drawings[i].colors, frames: [candidate.frames[i]],
-  });
-  const bytes = Buffer.from(JSON.stringify(single) + '\n');
-  const native = encodePng(single, 0, 1);
-  const rendered = model.composite(single);
-  for (let j = 3; j < rendered.length; j += 4) assert.equal(rendered[j], 255, `${song.title} must have an opaque background.`);
-  const preview = encodePng(single, 0, 4);
-  const cover = encodePng(single, 0, 16);
-  const imageHash = hash(native);
-  assert.ok(!imageHashes.has(imageHash), `Duplicated cover: ${song.title}`);
-  imageHashes.add(imageHash);
-  writeFileSync(join(folder, `${song.title}.spritecanvas.json`), bytes);
-  writeFileSync(join(folder, 'native.png'), native);
-  writeFileSync(join(folder, 'preview.png'), preview);
-  writeFileSync(join(folder, 'cover.png'), cover);
-  records.push({
-    title: song.title, frame: i + 1, emotion: song.emotion, palette: single.palette,
-    editable: `${song.title}\\${song.title}.spritecanvas.json`,
-    project_sha256: hash(bytes), native_sha256: imageHash, export_sha256: hash(cover),
-    protected_existing_cover_sha256: hash(readFileSync(join(root, 'STRUDEL', song.title, 'cover.png'))),
-  });
+const previous = values.merge ? JSON.parse(readFileSync(values.merge)) : null;
+if (previous) {
+  assert.equal(previous.producer, producer);
+  assert.deepEqual(previous.songs.map((s) => s.title), songs.map((s) => s.title));
 }
-const manifest = {
-  producer, status: 'saved-local-artwork', native_size: [SIZE, SIZE], export_size: [2048, 2048],
-  description: 'Original editable SpriteCanvas pixel art; 128x128 native, exact 16x export to 2048x2048 opaque RGBA PNG.',
-  layers: candidate.layers, frames: 14, editable_cells: SIZE * SIZE * 7 * 14,
-  collection_frames: 'Independent static covers, not an animation; 10000 ms per frame for browsing.',
-  baseline_revision: handoff.revision, baseline_project_id: baseline.id, baseline_sha256: hash(handoffBytes),
-  candidate_sha256: hash(candidateBytes), candidate_bytes: candidateBytes.length,
-  studio_url: 'http://127.0.0.1:4180', songs: records,
-  revision_note: revisionNote,
-};
-writeFileSync(join(output, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
-const cards = songs.map((song, i) => `<article><img src="${song.title}/preview.png" width="512" height="512" alt="${song.title} pixel-art cover"><h2>${String(i + 1).padStart(2, '0')} / ${song.title}</h2><p>${song.emotion}</p><a href="${song.title}/${song.title}.spritecanvas.json">Editable source</a> <a href="${song.title}/native.png">128px native</a> <a href="${song.title}/cover.png">2048px PNG</a></article>`).join('\n');
-writeFileSync(join(output, 'index.html'), `<!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Subwoofer Lullabies - pixel cover collection</title>
-<style>:root{color-scheme:dark;font-family:system-ui;background:#10131d;color:#f0e9cd}body{max-width:1500px;margin:auto;padding:24px}h1{font-weight:400}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px}article{background:#1a2530;padding:12px}img{width:100%;height:auto;image-rendering:pixelated}h2{font-size:18px}p{line-height:1.5;color:#b5cacb}a{color:#83e6cb;font-size:13px;margin-right:8px}header{max-width:850px;margin-bottom:32px}</style>
-<header><h1>Fourteen small worlds.</h1><p>Original 128 x 128 pixel art. Seven editable layers per cover. The 2048px PNGs are exact 16x enlargements, not extra native detail. Each standalone project is editable in SpriteCanvas; the collection project holds the fourteen static covers as separate frames, not an animation. Character depictions and decorative droplet symbols have been removed; environmental water and reflections remain.</p></header>
-<main>${cards}</main></html>\n`);
-assert.deepEqual(readFileSync(values.handoff), handoffBytes, 'Never alter the protected handoff.');
-console.log(JSON.stringify({
-  output, native: `${SIZE}x${SIZE}`, covers: records.length, layers: candidate.layers.length,
-  editableCells: manifest.editable_cells, paletteSwatches: candidate.palette.length,
-  candidateBytes: candidateBytes.length, baselineRevision: handoff.revision,
-}, null, 2));
+const snapshots = [];
+const writes = [];
+const changes = [];
+for (const [index, song] of songs.entries()) {
+  const path = join(directory, manifest.songs[index].editable);
+  const bytes = readFileSync(path);
+  const project = model.validateProject(JSON.parse(bytes));
+  assert.equal(project.width, SIZE);
+  assert.equal(project.height, SIZE);
+  assert.equal(project.frames.length, 1);
+  assert.equal(project.layers.length, 7);
+  assert.ok(project.layers.every((l) => !l.locked), `${song.title}: locked content must be preserved.`);
+  const cels = Object.fromEntries(layerNames.map(([id]) => [`cover-${id}`, drawings[index].cels[id]]));
+  snapshots.push({ title: song.title, project_sha256: hash(bytes), cels });
+  if (values.check) assert.deepEqual(project.frames[0].cels, cels, `${song.title}: saved edits differ from the recipe.`);
+  if (!previous) continue;
+  const old = previous.songs[index];
+  assert.equal(hash(bytes), old.project_sha256, `${song.title}: saved source changed since the snapshot.`);
+  let changed = 0, preserved = 0;
+  for (const layer of project.layers) {
+    const saved = project.frames[0].cels[layer.id];
+    for (let pixel = 0; pixel < SIZE * SIZE; pixel++) {
+      const before = old.cels[layer.id][pixel], after = cels[layer.id][pixel];
+      if (before === after) { if (saved[pixel] !== before) preserved++; continue; }
+      assert.ok(saved[pixel] === before || saved[pixel] === after,
+        `${song.title}: recipe conflicts with saved edit at ${layer.id}:${pixel}.`);
+      if (saved[pixel] !== after) { saved[pixel] = after; changed++; }
+    }
+  }
+  project.palette = [...new Set([...project.palette, ...drawings[index].colors])];
+  model.validateProject(project);
+  if (changed) writes.push([path, JSON.stringify(project) + '\n']);
+  changes.push({ title: song.title, changed, preserved });
+}
+if (values.snapshot) writeFileSync(values.snapshot, JSON.stringify({ producer, songs: snapshots }) + '\n');
+for (const [path, bytes] of writes) writeFileSync(path, bytes);
+console.log(values.merge ? JSON.stringify(changes, null, 2) :
+  values.snapshot ? 'Saved recipe comparison snapshot; artwork unchanged.' : 'All 14 saved projects match the archival recipe.');

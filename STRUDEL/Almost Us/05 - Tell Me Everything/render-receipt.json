@@ -1,0 +1,18 @@
+{
+  "peak": 0.37116408348083496,
+  "rms": 0.03388721879885166,
+  "frames": 8832000,
+  "sampleRate": 48000,
+  "nonfinite": 0,
+  "events": 559,
+  "title": "Tell Me Everything",
+  "seconds": 184,
+  "rendered_at": "2026-10-12T21:12:39.206Z",
+  "file": "05 - Tell Me Everything.wav",
+  "score_sha256": "d5deeaa4861d742e7f68455831d1364fbbf790dcff320149c5c5810808aa1586",
+  "engine_sha256": "f2cdd64fd9295b482f5ae6f89d6b4f35be9d1aa1ec09e2016726d2d86f3ebb2e",
+  "bank_sha256": "a4ebea273902d44c5dee72f9e77a79e5a0337fe77f5747a500d590d906978c5c",
+  "wav_sha256": "8df9724a99a2317384070ace4de2a96160e985ed4de1d566af25c014fc5a345d",
+  "engine": "@strudel/core1.2.6 + superdough1.3.0",
+  "render": "Finite Strudel Haps through SuperDough, chunked48kHz stereo OfflineAudioContext; deterministic Web Audio room sends; no compressor/limiter."
+}

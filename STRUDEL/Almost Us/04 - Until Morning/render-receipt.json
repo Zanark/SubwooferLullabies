@@ -1,0 +1,18 @@
+{
+  "peak": 0.722398579120636,
+  "rms": 0.05878572620525509,
+  "frames": 9792000,
+  "sampleRate": 48000,
+  "nonfinite": 0,
+  "events": 879,
+  "title": "Until Morning",
+  "seconds": 204,
+  "rendered_at": "2026-10-12T21:11:44.480Z",
+  "file": "04 - Until Morning.wav",
+  "score_sha256": "891346014373512e055dd2b7a64d49994300b9a88317f9a4caee18eab3ba5b15",
+  "engine_sha256": "f2cdd64fd9295b482f5ae6f89d6b4f35be9d1aa1ec09e2016726d2d86f3ebb2e",
+  "bank_sha256": "a4ebea273902d44c5dee72f9e77a79e5a0337fe77f5747a500d590d906978c5c",
+  "wav_sha256": "dac931e247b2c88bd9c23d5349abffc58492bd19f0c653a2df978b22a2b8a49a",
+  "engine": "@strudel/core1.2.6 + superdough1.3.0",
+  "render": "Finite Strudel Haps through SuperDough, chunked48kHz stereo OfflineAudioContext; deterministic Web Audio room sends; no compressor/limiter."
+}

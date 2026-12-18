@@ -1,0 +1,37 @@
+SubwooferLullabies development ledger
+
+Status: IN_PROGRESS
+Milestone: Perpetual causal project history
+Dependencies: None
+Purpose: Preserve why major product and process decisions changed over time without pretending the ledger is a finite feature.
+
+Tasks:
+- [x] Record the original fourteen-song catalogue and rights boundary.
+- [x] Record the cover redesign and YeetThatGlowStick packaging.
+- [x] Record the shift from catalogue assets to a playable Pages archive.
+- [x] Record the PS1-style 3D room/player interaction milestone.
+- [x] Record the Almost Us import and cinematic production revision.
+- [x] Record cassette-back, messy-desk, and bounded-library refinements.
+- [x] Record final GitHub tracking pilot, backfill, and reconciliation evidence.
+- [ ] Continue appending future causal milestones without rewriting older entries.
+
+Acceptance criteria:
+- Entries explain cause, decision, observed result, and remaining boundary.
+- Historical reconstruction is labeled as backfill and cites repository evidence.
+- The ledger remains excluded from finite issue synchronization.
+- Product verification, deployment, publication, and user acceptance remain separate claims.
+
+Completion evidence:
+- Repository commits and current project documentation support the milestones summarized below.
+- Earlier milestones were reconstructed during tracking adoption rather than written contemporaneously.
+- Current production deployment remains commit `0c36f34584596dfbf183b3ba211da44c263c051c` on `deployment/pages`.
+- GitHub tracking began from zero issues/items. The `sl-01` pilot, explicit no-op rerun, seven-workstream historical backfill, and independent GraphQL reconciliation completed with stable backlinks and unique Project items.
+
+Completion log:
+- 2026-09-24: A finite authored song collection established the content base.
+- 2026-09-26: Cohesive artwork and YeetThatGlowStick established album navigation.
+- 2026-09-29: The archive became a deliberately pixelated 3D cassette experience.
+- 2026-10-01: Room, player, CRT, queue, and interaction refinements completed the primary experience.
+- 2026-10-13: Almost Us and cassette/library refinements brought production to 27 tracks.
+- 2026-11-06: Historical numbered workstreams backfilled before GitHub tracking migration.
+- 2026-11-06: A preview-first, pilot-first synchronization adopted permanent one-to-one TODO, issue and Project-item tracking without changing product publication.

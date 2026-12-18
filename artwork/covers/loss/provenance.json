@@ -3,11 +3,42 @@
   "baseline_revision": 3,
   "handoff_sha256": "5cb5aab8cfea938caed4423945c97dbc56aadf4b3797baeac340b4a4f227d3d2",
   "recipe": "../../../tools/pixel_cover_scenes.py",
-  "recipe_sha256": "b0a2ffd324f9899034efd1ccbff9cc1d94cf7f9349618e55ab12ed62c4a192e8",
+  "recipe_sha256": "aaecfc5dbb58611dead252fb2ab4073abe9bd1a77d3b8a86f24fdc1249501794",
   "native_pixels": [
     256,
     256
   ],
-  "editable_cells": 458752,
-  "live_studio_mutated": false
+  "editable_cells": 589824,
+  "live_studio_mutated": false,
+  "revision_note": "Dithered continuous-color illumination; corrected object support, perspective, physical contacts and light/reflection placement. Preserved project/layer/frame identity and separate typography.",
+  "previous_source_sha256": "c0f71d16776a16b53431a974cd551bb002ff01ff3fd4349096db84094075c22f",
+  "surface_texture": {
+    "recipe": "../../../tools/cover_texture.py",
+    "recipe_sha256": "80d8a3cb9bbaac81c4eb20af15baadd063ffe540d8cb4204475f781b6b7b461d",
+    "configuration": "texture.json",
+    "configuration_sha256": "449d8e0a1fda6e1572c54f071d02988b33368ac15609d63ae1a7b3571b1ce1b1",
+    "base_content_sha256": "ebefbb23c2a11187fa0c19723860d5a8f60cb6800bb2e3704147613ddf469771",
+    "generated_layers_sha256": {
+      "texture-dither": "b1998db9580702c44da2ec2134527ad1fc61b27254aa16285162be2b8961aab4",
+      "texture-hatching": "98a16a244f6fd7e5588074d689d2ac8ebe43d6efe03297ddb7abe07dbb2d4886"
+    },
+    "material_regions": [
+      {
+        "material": "quiet brick recess",
+        "eligible": 14789,
+        "hatch_cells": 1852,
+        "dither_cells": 2332
+      },
+      {
+        "material": "locker door painted steel",
+        "eligible": 3830,
+        "hatch_cells": 391,
+        "dither_cells": 870
+      }
+    ],
+    "original_art_layers_unchanged": true,
+    "typography_unchanged": true,
+    "live_studio_mutated": false,
+    "note": "Recipe replay is explicit and refuses modified art/effects. Normal export uses saved layers."
+  }
 }
